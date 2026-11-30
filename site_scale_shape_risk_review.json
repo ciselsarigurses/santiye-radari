@@ -1,6 +1,6 @@
 {
-  "rapor_tarihi": "2026-11-28",
-  "olusturma": "2026-11-28 19:51 +0300",
+  "rapor_tarihi": "2026-12-01",
+  "olusturma": "2026-12-01 00:02 +0300",
   "alarm": false,
   "saha_gorevi": false,
   "ana_sentinel_esigi_m2": 250,
@@ -21,25 +21,15 @@
   "bolgeler": {
     "cesme": {
       "bolge": "Çeşme merkez · Alaçatı · Ilıca",
-      "son_item": "S2A_T35SMC_20261124T090219_L2A",
-      "durum": "ok",
-      "latest_item": "S2A_T35SMC_20261124T090219_L2A",
-      "ham_sekil_riski": 0,
-      "nihai_sekil_riski": 0,
-      "nihai_cozulen_sekil_riski": 0,
-      "nihai_ornekler": [],
-      "nihai_cozulen_ornekler": []
+      "son_item": null,
+      "durum": "gunluk_uydu_hatasi",
+      "hata": "rapor_yok"
     },
     "uzunkuyu": {
       "bolge": "Uzunkuyu · Germiyan · Ildır · Gülbahçe",
-      "son_item": "S2A_T35SMC_20261124T090219_L2A",
-      "durum": "ok",
-      "latest_item": "S2A_T35SMC_20261124T090219_L2A",
-      "ham_sekil_riski": 0,
-      "nihai_sekil_riski": 0,
-      "nihai_cozulen_sekil_riski": 0,
-      "nihai_ornekler": [],
-      "nihai_cozulen_ornekler": []
+      "son_item": null,
+      "durum": "gunluk_uydu_hatasi",
+      "hata": "rapor_yok"
     }
   },
   "yorum": "Şekil riski tek başına yol, tarla veya yanlış pozitif kararı değildir. 800 m² üstü-10.000 m² bandındaki uzun-ince/düşük-kompakt kümeler silinmez; temporal/lokal değişim, saha geri bildirimi ve güvenilir ek kanıtla kalibre edilmek üzere koordinatlı arka-plan diagnostik olarak tutulur. 250 m² ana eşik ve 150-249 m² MİKRO politikası değişmez."
