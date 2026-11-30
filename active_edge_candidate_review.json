@@ -1,5 +1,5 @@
 {
-  "rapor_tarihi": "2026-11-28",
+  "rapor_tarihi": "2026-11-30",
   "amac": "Güncel 250 m²+ ana Sentinel adaylarının bağlı bileşeninin analiz bbox kenarına değip değmediğini ölçerek alan/merkez koordinatı kırpma riskini görünür kılmak.",
   "politika": "DIAGNOSTIK_ONLY: 250 m² ana eşik, alarm ve saha görevi değişmez. Kenar teması bbox genişletme/yeniden ölçüm kanıtıdır; tek başına yeni alarm değildir.",
   "ana_uretim_esigi_m2": 250,
@@ -10,7 +10,7 @@
   "kenar_yakin_esigi_piksel": 2,
   "alarm": false,
   "saha_gorevi": false,
-  "olculen_aday": 55,
+  "olculen_aday": 42,
   "kenara_temas_eden_aday": 3,
   "kenara_yakin_aday": 3,
   "dikkat_gerekiyor": true,
@@ -27,13 +27,13 @@
       "onceki_item": "S2A_T35SMC_20261114T090416_L2A",
       "son_item": "S2A_T35SMC_20261124T090219_L2A",
       "son_tarih": "24.11.2026",
-      "olculen_aday": 26,
+      "olculen_aday": 20,
       "kenara_temas_eden": 2,
       "kenara_yakin": 2,
       "adaylar": [
         {
-          "gorev_id": "U48FBF70B67",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Germiyan",
           "enlem": 38.334984,
           "boylam": 26.525936,
@@ -54,8 +54,8 @@
           "kenara_yakin": true
         },
         {
-          "gorev_id": "UD2DB6819D4",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Germiyan",
           "enlem": 38.32214,
           "boylam": 26.528798,
@@ -76,8 +76,8 @@
           "kenara_yakin": true
         },
         {
-          "gorev_id": "UA630A84110",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "NORMAL",
           "mahalle": "Çiftlikköy",
           "enlem": 38.280443,
           "boylam": 26.23368,
@@ -98,8 +98,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UB8339EF448",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "NORMAL",
           "mahalle": "Çiftlikköy",
           "enlem": 38.279358,
           "boylam": 26.233451,
@@ -120,8 +120,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U8061952231",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Çiftlikköy",
           "enlem": 38.282795,
           "boylam": 26.255888,
@@ -142,30 +142,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UFE2FDDC58B",
-          "oncelik": "GECİKEN",
-          "mahalle": "Ildır",
-          "enlem": 38.372339,
-          "boylam": 26.487472,
-          "alan_m2": 400,
-          "bilesen_alan_m2": 400,
-          "bilesen_piksel": 4,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 637,
-            "guney": 2125,
-            "bati": 2336,
-            "dogu": 370
-          },
-          "en_yakin_kenar": "dogu",
-          "en_yakin_kenar_piksel": 370,
-          "en_yakin_kenar_m": 3700.0,
-          "kenara_temas": false,
-          "kenara_yakin": false
-        },
-        {
-          "gorev_id": "U37476CDB05",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.229702,
           "boylam": 26.48026,
@@ -186,8 +164,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U0813EA3FFF",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "NORMAL",
           "mahalle": "Ildır",
           "enlem": 38.362842,
           "boylam": 26.473964,
@@ -208,96 +186,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U253C478EEC",
-          "oncelik": "GECİKEN",
-          "mahalle": "Mevki doğrulanmadı",
-          "enlem": 38.358229,
-          "boylam": 26.462059,
-          "alan_m2": 400,
-          "bilesen_alan_m2": 400,
-          "bilesen_piksel": 4,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 793,
-            "guney": 1969,
-            "bati": 2114,
-            "dogu": 592
-          },
-          "en_yakin_kenar": "dogu",
-          "en_yakin_kenar_piksel": 592,
-          "en_yakin_kenar_m": 5920.0,
-          "kenara_temas": false,
-          "kenara_yakin": false
-        },
-        {
-          "gorev_id": "U0F26A65012",
-          "oncelik": "GECİKEN",
-          "mahalle": "Mevki doğrulanmadı",
-          "enlem": 38.356601,
-          "boylam": 26.461715,
-          "alan_m2": 400,
-          "bilesen_alan_m2": 400,
-          "bilesen_piksel": 4,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 811,
-            "guney": 1951,
-            "bati": 2111,
-            "dogu": 595
-          },
-          "en_yakin_kenar": "dogu",
-          "en_yakin_kenar_piksel": 595,
-          "en_yakin_kenar_m": 5950.0,
-          "kenara_temas": false,
-          "kenara_yakin": false
-        },
-        {
-          "gorev_id": "UE8B358420D",
-          "oncelik": "GECİKEN",
-          "mahalle": "Mevki doğrulanmadı",
-          "enlem": 38.356058,
-          "boylam": 26.460799,
-          "alan_m2": 400,
-          "bilesen_alan_m2": 400,
-          "bilesen_piksel": 4,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 817,
-            "guney": 1945,
-            "bati": 2103,
-            "dogu": 603
-          },
-          "en_yakin_kenar": "dogu",
-          "en_yakin_kenar_piksel": 603,
-          "en_yakin_kenar_m": 6030.0,
-          "kenara_temas": false,
-          "kenara_yakin": false
-        },
-        {
-          "gorev_id": "U17ED814571",
-          "oncelik": "GECİKEN",
-          "mahalle": "Mevki doğrulanmadı",
-          "enlem": 38.356239,
-          "boylam": 26.460342,
-          "alan_m2": 400,
-          "bilesen_alan_m2": 400,
-          "bilesen_piksel": 4,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 815,
-            "guney": 1947,
-            "bati": 2099,
-            "dogu": 607
-          },
-          "en_yakin_kenar": "dogu",
-          "en_yakin_kenar_piksel": 607,
-          "en_yakin_kenar_m": 6070.0,
-          "kenara_temas": false,
-          "kenara_yakin": false
-        },
-        {
-          "gorev_id": "U661DADCF18",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.352983,
           "boylam": 26.454389,
@@ -318,8 +208,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U87F7757759",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.366731,
           "boylam": 26.452099,
@@ -340,8 +230,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U8CAD388004",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Şifne",
           "enlem": 38.348732,
           "boylam": 26.452557,
@@ -362,8 +252,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UD854C79782",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Musalla",
           "enlem": 38.304774,
           "boylam": 26.299847,
@@ -384,8 +274,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U20A75EB76E",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Şifne",
           "enlem": 38.347013,
           "boylam": 26.447406,
@@ -406,8 +296,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U223B4EDE78",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "NORMAL",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.363385,
           "boylam": 26.447864,
@@ -428,8 +318,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U7F1131E684",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.266243,
           "boylam": 26.30248,
@@ -450,8 +340,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UE05CE0FFC2",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.290935,
           "boylam": 26.441911,
@@ -472,30 +362,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U6097DE3C3D",
-          "oncelik": "GECİKEN",
-          "mahalle": "Mevki doğrulanmadı",
-          "enlem": 38.281257,
-          "boylam": 26.308089,
-          "alan_m2": 300,
-          "bilesen_alan_m2": 300,
-          "bilesen_piksel": 3,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 1644,
-            "guney": 1118,
-            "bati": 769,
-            "dogu": 1937
-          },
-          "en_yakin_kenar": "bati",
-          "en_yakin_kenar_piksel": 769,
-          "en_yakin_kenar_m": 7690.0,
-          "kenara_temas": false,
-          "kenara_yakin": false
-        },
-        {
-          "gorev_id": "U35BF8F45C0",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Ovacık",
           "enlem": 38.27782,
           "boylam": 26.332816,
@@ -516,8 +384,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U23C045E7B6",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.338783,
           "boylam": 26.39406,
@@ -538,8 +406,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U05D87733E6",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Reisdere",
           "enlem": 38.316804,
           "boylam": 26.416383,
@@ -560,8 +428,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U623FEC7B31",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Alaçatı",
           "enlem": 38.274112,
           "boylam": 26.380552,
@@ -582,8 +450,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U50BC1FBD18",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Alaçatı",
           "enlem": 38.27384,
           "boylam": 26.367387,
@@ -606,7 +474,7 @@
       ],
       "eslesmeyenler": [
         {
-          "gorev_id": "U5D8FEEAF84",
+          "gorev_id": null,
           "enlem": 38.363023,
           "boylam": 26.475681,
           "rapor_alan_m2": 2000,
@@ -616,7 +484,7 @@
           "neden": "postprocess_veya_yan_kume_birebir_kenar_olcumu_yapilmadi"
         },
         {
-          "gorev_id": "U2D83E768F3",
+          "gorev_id": null,
           "enlem": 38.349998,
           "boylam": 26.456907,
           "rapor_alan_m2": 1200,
@@ -624,55 +492,6 @@
           "alan_benzerligi": 0.001,
           "mevcut_geometrik_fark_m": 1217.8,
           "neden": "postprocess_veya_yan_kume_birebir_kenar_olcumu_yapilmadi"
-        },
-        {
-          "gorev_id": "U65EEF58CC8",
-          "enlem": 38.252133,
-          "boylam": 26.472934,
-          "alan_m2": 2000,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "UACD1FCE7A1",
-          "enlem": 38.259278,
-          "boylam": 26.488159,
-          "alan_m2": 2000,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "UBA01A43973",
-          "enlem": 38.263982,
-          "boylam": 26.439736,
-          "alan_m2": 2000,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "U35C99F1B94",
-          "enlem": 38.3746,
-          "boylam": 26.480947,
-          "alan_m2": 28603,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "U10CE1B4DD0",
-          "enlem": 38.365917,
-          "boylam": 26.479688,
-          "alan_m2": 48205,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "U3EE720E6BE",
-          "enlem": 38.371796,
-          "boylam": 26.477627,
-          "alan_m2": 74107,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "UD2E7D127F8",
-          "enlem": 38.22735,
-          "boylam": 26.478543,
-          "alan_m2": 79108,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
         }
       ]
     },
@@ -687,13 +506,13 @@
       "onceki_item": "S2A_T35SMC_20261114T090416_L2A",
       "son_item": "S2A_T35SMC_20261124T090219_L2A",
       "son_tarih": "24.11.2026",
-      "olculen_aday": 29,
+      "olculen_aday": 22,
       "kenara_temas_eden": 1,
       "kenara_yakin": 1,
       "adaylar": [
         {
-          "gorev_id": "UD78016767A",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.239199,
           "boylam": 26.677653,
@@ -714,8 +533,8 @@
           "kenara_yakin": true
         },
         {
-          "gorev_id": "U698DB4CF3B",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.309387,
           "boylam": 26.67937,
@@ -736,8 +555,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U180217381B",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Gülbahçe",
           "enlem": 38.332813,
           "boylam": 26.677424,
@@ -758,8 +577,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U9D303E5297",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.243812,
           "boylam": 26.674562,
@@ -780,8 +599,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UCBF6DCC39D",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.425342,
           "boylam": 26.533517,
@@ -802,8 +621,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UC4C3B93DC3",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.424528,
           "boylam": 26.548514,
@@ -824,8 +643,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UFDB09B5E30",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.423352,
           "boylam": 26.549659,
@@ -846,30 +665,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UE96A2A2648",
-          "oncelik": "GECİKEN",
-          "mahalle": "Mevki doğrulanmadı",
-          "enlem": 38.423262,
-          "boylam": 26.54714,
-          "alan_m2": 400,
-          "bilesen_alan_m2": 400,
-          "bilesen_piksel": 4,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 74,
-            "guney": 2688,
-            "bati": 848,
-            "dogu": 1159
-          },
-          "en_yakin_kenar": "kuzey",
-          "en_yakin_kenar_piksel": 74,
-          "en_yakin_kenar_m": 740.1,
-          "kenara_temas": false,
-          "kenara_yakin": false
-        },
-        {
-          "gorev_id": "U55A9C09617",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.207089,
           "boylam": 26.581257,
@@ -890,8 +687,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UFFAE8958EE",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.268956,
           "boylam": 26.641705,
@@ -912,8 +709,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U1F26FA6195",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.25756,
           "boylam": 26.637812,
@@ -934,8 +731,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U2784636113",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.351717,
           "boylam": 26.496538,
@@ -956,8 +753,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U9A6296726C",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.390429,
           "boylam": 26.623731,
@@ -978,8 +775,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UD39BE3529F",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.36845,
           "boylam": 26.631401,
@@ -1000,8 +797,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U4E732079C9",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.368631,
           "boylam": 26.622357,
@@ -1022,8 +819,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UD12052B3EC",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.241369,
           "boylam": 26.504323,
@@ -1044,30 +841,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U6E5D2D5AEC",
-          "oncelik": "GECİKEN",
-          "mahalle": "Mevki doğrulanmadı",
-          "enlem": 38.381113,
-          "boylam": 26.618579,
-          "alan_m2": 400,
-          "bilesen_alan_m2": 400,
-          "bilesen_piksel": 4,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 540,
-            "guney": 2222,
-            "bati": 1472,
-            "dogu": 535
-          },
-          "en_yakin_kenar": "dogu",
-          "en_yakin_kenar_piksel": 535,
-          "en_yakin_kenar_m": 5350.5,
-          "kenara_temas": false,
-          "kenara_yakin": false
-        },
-        {
-          "gorev_id": "U1D63611567",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Germiyan",
           "enlem": 38.300342,
           "boylam": 26.517145,
@@ -1088,8 +863,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UC7116EFE69",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.375505,
           "boylam": 26.56168,
@@ -1110,74 +885,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U6E18A0F86D",
-          "oncelik": "GECİKEN",
-          "mahalle": "Mevki doğrulanmadı",
-          "enlem": 38.374781,
-          "boylam": 26.559963,
-          "alan_m2": 400,
-          "bilesen_alan_m2": 400,
-          "bilesen_piksel": 4,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 610,
-            "guney": 2152,
-            "bati": 960,
-            "dogu": 1047
-          },
-          "en_yakin_kenar": "kuzey",
-          "en_yakin_kenar_piksel": 610,
-          "en_yakin_kenar_m": 6100.6,
-          "kenara_temas": false,
-          "kenara_yakin": false
-        },
-        {
-          "gorev_id": "UE3831098D2",
-          "oncelik": "GECİKEN",
-          "mahalle": "Mevki doğrulanmadı",
-          "enlem": 38.372701,
-          "boylam": 26.577593,
-          "alan_m2": 400,
-          "bilesen_alan_m2": 400,
-          "bilesen_piksel": 4,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 633,
-            "guney": 2129,
-            "bati": 1114,
-            "dogu": 893
-          },
-          "en_yakin_kenar": "kuzey",
-          "en_yakin_kenar_piksel": 633,
-          "en_yakin_kenar_m": 6330.6,
-          "kenara_temas": false,
-          "kenara_yakin": false
-        },
-        {
-          "gorev_id": "U95FF6C4762",
-          "oncelik": "GECİKEN",
-          "mahalle": "Mevki doğrulanmadı",
-          "enlem": 38.367997,
-          "boylam": 26.560993,
-          "alan_m2": 400,
-          "bilesen_alan_m2": 400,
-          "bilesen_piksel": 4,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 685,
-            "guney": 2077,
-            "bati": 969,
-            "dogu": 1038
-          },
-          "en_yakin_kenar": "kuzey",
-          "en_yakin_kenar_piksel": 685,
-          "en_yakin_kenar_m": 6850.6,
-          "kenara_temas": false,
-          "kenara_yakin": false
-        },
-        {
-          "gorev_id": "U9E5D4D47E7",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "YÜKSEK",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.35244,
           "boylam": 26.546568,
@@ -1198,8 +907,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U45FC79CBE3",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "NORMAL",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.323316,
           "boylam": 26.553552,
@@ -1220,30 +929,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UBEB06F241F",
-          "oncelik": "GECİKEN",
-          "mahalle": "Mevki doğrulanmadı",
-          "enlem": 38.323587,
-          "boylam": 26.554582,
-          "alan_m2": 400,
-          "bilesen_alan_m2": 400,
-          "bilesen_piksel": 4,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 1176,
-            "guney": 1586,
-            "bati": 913,
-            "dogu": 1094
-          },
-          "en_yakin_kenar": "bati",
-          "en_yakin_kenar_piksel": 913,
-          "en_yakin_kenar_m": 9130.8,
-          "kenara_temas": false,
-          "kenara_yakin": false
-        },
-        {
-          "gorev_id": "U98E5814D60",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "NORMAL",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.320964,
           "boylam": 26.556757,
@@ -1264,8 +951,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "UA071D02C3F",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "NORMAL",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.32205,
           "boylam": 26.557673,
@@ -1286,8 +973,8 @@
           "kenara_yakin": false
         },
         {
-          "gorev_id": "U38DFF179C8",
-          "oncelik": "GECİKEN",
+          "gorev_id": null,
+          "oncelik": "ORTA",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.344662,
           "boylam": 26.558589,
@@ -1306,95 +993,9 @@
           "en_yakin_kenar_m": 9420.9,
           "kenara_temas": false,
           "kenara_yakin": false
-        },
-        {
-          "gorev_id": "U401A80D705",
-          "oncelik": "GECİKEN",
-          "mahalle": "Mevki doğrulanmadı",
-          "enlem": 38.343848,
-          "boylam": 26.56065,
-          "alan_m2": 400,
-          "bilesen_alan_m2": 400,
-          "bilesen_piksel": 4,
-          "alan_benzerligi": 1.0,
-          "kenar_mesafeleri_piksel": {
-            "kuzey": 952,
-            "guney": 1810,
-            "bati": 966,
-            "dogu": 1041
-          },
-          "en_yakin_kenar": "kuzey",
-          "en_yakin_kenar_piksel": 952,
-          "en_yakin_kenar_m": 9520.9,
-          "kenara_temas": false,
-          "kenara_yakin": false
         }
       ],
-      "eslesmeyenler": [
-        {
-          "gorev_id": "U35C39BB822",
-          "enlem": 38.19117,
-          "boylam": 26.517603,
-          "alan_m2": 2000,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "U3417AE96F4",
-          "enlem": 38.227169,
-          "boylam": 26.463681,
-          "alan_m2": 2000,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "U120CBF80F6",
-          "enlem": 38.250052,
-          "boylam": 26.636324,
-          "alan_m2": 2000,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "U88F3BC399D",
-          "enlem": 38.256022,
-          "boylam": 26.48944,
-          "alan_m2": 2000,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "U2A060868FE",
-          "enlem": 38.364289,
-          "boylam": 26.621441,
-          "alan_m2": 2000,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "U673784BD8F",
-          "enlem": 38.34231,
-          "boylam": 26.62396,
-          "alan_m2": 163329,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "U9121DAC12A",
-          "enlem": 38.322954,
-          "boylam": 26.615946,
-          "alan_m2": 164129,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "U5EA9897F0C",
-          "enlem": 38.260454,
-          "boylam": 26.671814,
-          "alan_m2": 194434,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        },
-        {
-          "gorev_id": "U77266E25C3",
-          "enlem": 38.262896,
-          "boylam": 26.65842,
-          "alan_m2": 230340,
-          "neden": "rapor_noktasi_guncel_uretim_bilesenine_eslesmedi"
-        }
-      ]
+      "eslesmeyenler": []
     }
   },
   "hatalar": {}
