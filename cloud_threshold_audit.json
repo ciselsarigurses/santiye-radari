@@ -8,7 +8,7 @@
   "lokal_kara_min_yuzde": 50.0,
   "alarm_uretmez": true,
   "saha_gorevi_uretmez": true,
-  "dikkat_hedef_aday_sayisi": 0,
+  "dikkat_hedef_aday_sayisi": 3,
   "uyarilar": [],
   "hedefler": [
     {
@@ -25,6 +25,22 @@
       "production_item": "S2A_T35SMC_20261124T090219_L2A",
       "production_date": "24.11.2026 09:09Z",
       "newer_candidates": [
+        {
+          "item": "S2C_T35SMC_20261202T090525_L2A",
+          "tarih": "02.12.2026 09:09Z",
+          "global_bulut": 39.89,
+          "aoi_kapali": 42.16,
+          "aoi_yeterince_acik": false,
+          "lokal_kara_pencere": {
+            "kapali_yuzde": 0.0,
+            "kara_yuzde": 100.0,
+            "merkez_enlem": 38.203878,
+            "merkez_boylam": 26.506189,
+            "yaklasik_pencere_m": 2000,
+            "adim_m": 1000
+          },
+          "lokal_kara_pencere_yeterince_acik": true
+        },
         {
           "item": "S2B_T35SMC_20261127T090227_L2A",
           "tarih": "27.11.2026 09:09Z",
@@ -58,6 +74,22 @@
       "production_date": "24.11.2026 09:09Z",
       "newer_candidates": [
         {
+          "item": "S2C_T35SMC_20261202T090525_L2A",
+          "tarih": "02.12.2026 09:09Z",
+          "global_bulut": 39.89,
+          "aoi_kapali": 12.51,
+          "aoi_yeterince_acik": true,
+          "lokal_kara_pencere": {
+            "kapali_yuzde": 0.0,
+            "kara_yuzde": 100.0,
+            "merkez_enlem": 38.203878,
+            "merkez_boylam": 26.507271,
+            "yaklasik_pencere_m": 2000,
+            "adim_m": 1000
+          },
+          "lokal_kara_pencere_yeterince_acik": true
+        },
+        {
           "item": "S2B_T35SMC_20261127T090227_L2A",
           "tarih": "27.11.2026 09:09Z",
           "global_bulut": 95.17,
@@ -89,6 +121,22 @@
       "production_item": "S2A_T35SMC_20261124T090219_L2A",
       "production_date": "24.11.2026 09:09Z",
       "newer_candidates": [
+        {
+          "item": "S2C_T35SMC_20261202T090525_L2A",
+          "tarih": "02.12.2026 09:09Z",
+          "global_bulut": 39.89,
+          "aoi_kapali": 6.36,
+          "aoi_yeterince_acik": true,
+          "lokal_kara_pencere": {
+            "kapali_yuzde": 0.0,
+            "kara_yuzde": 97.68,
+            "merkez_enlem": 38.323736,
+            "merkez_boylam": 26.64556,
+            "yaklasik_pencere_m": 2000,
+            "adim_m": 1000
+          },
+          "lokal_kara_pencere_yeterince_acik": true
+        },
         {
           "item": "S2B_T35SMC_20261127T090227_L2A",
           "tarih": "27.11.2026 09:09Z",
