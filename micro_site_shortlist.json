@@ -11,10 +11,10 @@
   "tekil_aday": 250,
   "ortusme_tekrari_elendi": 35,
   "genis_hareket_kumesi_arka_plana_alindi": 57,
-  "ana_250plus_adaya_yakin_arka_plana_alindi": 12,
-  "250plus_yakinlik_referans_toplam_saha_adayi": 44,
-  "250plus_yakinlik_referans_guncel_sentinel": 44,
-  "250plus_yakinlik_referans_dislanan_eski_veya_250alti": 0,
+  "ana_250plus_adaya_yakin_arka_plana_alindi": 21,
+  "250plus_yakinlik_referans_toplam_saha_adayi": 552,
+  "250plus_yakinlik_referans_guncel_sentinel": 73,
+  "250plus_yakinlik_referans_dislanan_eski_veya_250alti": 479,
   "yakinlik_referans_sentinel_tarihleri": [
     "24.11.2026"
   ],
@@ -50,7 +50,7 @@
       "250m_mikro_komsu": 0,
       "genis_hareket_kumesi_riski": false,
       "250plus_yakinlik_kaynak_tarihi": "24.11.2026",
-      "en_yakin_250plus_m": 358,
+      "en_yakin_250plus_m": 212,
       "ana_adaya_yakin": false,
       "spektral_kisa_liste_kapisi": true
     },
@@ -204,7 +204,7 @@
       "250m_mikro_komsu": 0,
       "genis_hareket_kumesi_riski": false,
       "250plus_yakinlik_kaynak_tarihi": "24.11.2026",
-      "en_yakin_250plus_m": 2716,
+      "en_yakin_250plus_m": 2711,
       "ana_adaya_yakin": false,
       "spektral_kisa_liste_kapisi": true
     },
@@ -264,7 +264,7 @@
       "250m_mikro_komsu": 0,
       "genis_hareket_kumesi_riski": false,
       "250plus_yakinlik_kaynak_tarihi": "24.11.2026",
-      "en_yakin_250plus_m": 3493,
+      "en_yakin_250plus_m": 1764,
       "ana_adaya_yakin": false,
       "spektral_kisa_liste_kapisi": true
     },
@@ -294,7 +294,7 @@
       "250m_mikro_komsu": 0,
       "genis_hareket_kumesi_riski": false,
       "250plus_yakinlik_kaynak_tarihi": "24.11.2026",
-      "en_yakin_250plus_m": 1028,
+      "en_yakin_250plus_m": 858,
       "ana_adaya_yakin": false,
       "spektral_kisa_liste_kapisi": true
     },
@@ -324,7 +324,7 @@
       "250m_mikro_komsu": 0,
       "genis_hareket_kumesi_riski": false,
       "250plus_yakinlik_kaynak_tarihi": "24.11.2026",
-      "en_yakin_250plus_m": 1682,
+      "en_yakin_250plus_m": 259,
       "ana_adaya_yakin": false,
       "spektral_kisa_liste_kapisi": true
     },
@@ -357,7 +357,7 @@
       "250m_mikro_komsu": 0,
       "genis_hareket_kumesi_riski": false,
       "250plus_yakinlik_kaynak_tarihi": "24.11.2026",
-      "en_yakin_250plus_m": 1942,
+      "en_yakin_250plus_m": 1877,
       "ana_adaya_yakin": false,
       "spektral_kisa_liste_kapisi": true
     },
@@ -387,7 +387,7 @@
       "250m_mikro_komsu": 0,
       "genis_hareket_kumesi_riski": false,
       "250plus_yakinlik_kaynak_tarihi": "24.11.2026",
-      "en_yakin_250plus_m": 2548,
+      "en_yakin_250plus_m": 1105,
       "ana_adaya_yakin": false,
       "spektral_kisa_liste_kapisi": true
     }
