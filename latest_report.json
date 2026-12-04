@@ -17358,20 +17358,20 @@
       "gunluk_sira": 3
     }
   ],
-  "gunun_ilk_3_notu": "15 Eylül sonrası operasyon modu: yeni Sentinel görüntüsünde beliren güçlü 250 m²+ hafriyat/temel adayları ve görev kimliği daha eski olsa bile 15 Eylül sonrası güncel Sentinel kanıtıyla yeniden doğrulanan aynı adaylar en fazla 2 gün eski backlog'un önünde tutulur. TEKRAR_GIT her zaman en yüksek önceliktedir. 150–249 m² Mikro Şantiye diagnostikleri doğrudan saha görevine yükseltilmez. Üretim maskesi dışında kalan 250-900 m² kuru-zemin değişimi ancak yeni Sentinel sahnesinde izole + uzun-temporal ani başlangıç + lokal çevre kontrastı birlikte doğrulanırsa tek günlük DOĞRULAMA olarak eski backlog'un önüne girebilir; bu kayıt alarm veya kalıcı görev değildir. Sahada doğrulanmış yıkım/parsel temizliğiyle 25 m içinde çakışan, sonraki Sentinel sahnesine ait mevcut 250 m²+ eyleme dönük görev yeni inşaat devam sinyali olarak değerlendirilir. Önceden hesaplanan taze-kazı retention, MİKRO→ANA, temporal-lokal ve kuru-zemin öncelikleri korunur; yıkım takibi yalnız boş rota kapasitesini kullanır veya korunmayan eski/backlog kaydıyla yer değiştirir. Yeni alarm/görev üretmez ve MİKRO 150–249 m² bandını yükseltmez.",
+  "gunun_ilk_3_notu": "15 Eylül sonrası operasyon modu: yeni Sentinel görüntüsünde beliren 250 m²+ kompakt ERKEN/PARSEL ve küçük-güçlü hafriyat/temel sinyalleri eski backlog'un önüne alınır. Aynı küçük alanda daha eski güçlü 150–249 m² MİKRO izi veya sahada doğrulanmış yıkım/parsel temizliği varsa, bağımsız 250 m²+ taze aday kendi taze-kazı bandı içinde öne alınır. TEKRAR_GIT her zaman en yüksek önceliktedir; öncül kanıt tek başına saha görevine yükseltilmez.",
   "kuru_zemin_kalibrasyon_kontrolu": [
     {
-      "mahalle": "Mevki doğrulanmadı",
-      "enlem": 38.240194,
-      "boylam": 26.464119,
-      "alan_m2": 700,
-      "ortalama_bsi_degisim": 0.2927,
-      "ortalama_rgb_farki": 0.1225,
+      "mahalle": "Germiyan",
+      "enlem": 38.313005,
+      "boylam": 26.464921,
+      "alan_m2": 400,
+      "ortalama_bsi_degisim": 0.2115,
+      "ortalama_rgb_farki": 0.1605,
       "kiyi_su_tamponu_riski": false,
       "kiyi_su_tamponu_orani": 0.0,
       "uzun_kisa_orani": 1.0,
-      "kutu_doluluk_orani": 0.438,
-      "kompaktlik": 0.271,
+      "kutu_doluluk_orani": 1.0,
+      "kompaktlik": 0.785,
       "saha_benzeri_geometri": true,
       "lineer_geometri_riski": false,
       "yakindaki_kuru_degisim_120m": 0,
@@ -17380,21 +17380,33 @@
       "bolge": "Çeşme merkez · Alaçatı · Ilıca",
       "onceki_tarih": "14.11.2026",
       "son_tarih": "24.11.2026",
-      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.240194,26.464119",
-      "kalibrasyon_durumu": "ALARM_DEGIL"
+      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.313005,26.464921",
+      "kalibrasyon_durumu": "ALARM_DEGIL",
+      "zaman_serisi_ani_baslangic_destegi": false,
+      "zaman_serisi_ani_baslangic_orani": 0.8,
+      "zaman_serisi_onceki_bsi_degisim": 0.2686,
+      "zaman_serisi_gecerli_oran": 1.0,
+      "zaman_serisi_istikrarsiz_zemin_riski": true,
+      "yerellik_lokal_ani_baslangic_destegi": false,
+      "yerellik_yaygin_cevre_degisim_riski": true,
+      "yerellik_orani": 1.01,
+      "yerellik_cevre_halka_son_bsi_degisim": 0.2112,
+      "yerellik_cevre_halka_gecerli_oran": 1.0,
+      "kalibrasyon_rotasyon_gun": 10,
+      "kalibrasyon_rotasyon_havuzu": 4
     },
     {
       "mahalle": "Mevki doğrulanmadı",
-      "enlem": 38.221471,
-      "boylam": 26.677768,
-      "alan_m2": 700,
-      "ortalama_bsi_degisim": 0.2739,
-      "ortalama_rgb_farki": 0.1236,
+      "enlem": 38.338692,
+      "boylam": 26.570953,
+      "alan_m2": 1500,
+      "ortalama_bsi_degisim": 0.1824,
+      "ortalama_rgb_farki": 0.1712,
       "kiyi_su_tamponu_riski": false,
       "kiyi_su_tamponu_orani": 0.0,
-      "uzun_kisa_orani": 1.33,
-      "kutu_doluluk_orani": 0.583,
-      "kompaktlik": 0.344,
+      "uzun_kisa_orani": 1.0,
+      "kutu_doluluk_orani": 0.6,
+      "kompaktlik": 0.279,
       "saha_benzeri_geometri": true,
       "lineer_geometri_riski": false,
       "yakindaki_kuru_degisim_120m": 0,
@@ -17403,11 +17415,19 @@
       "bolge": "Uzunkuyu · Germiyan · Ildır · Gülbahçe",
       "onceki_tarih": "14.11.2026",
       "son_tarih": "24.11.2026",
-      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.221471,26.677768",
-      "kalibrasyon_durumu": "ALARM_DEGIL"
+      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.338692,26.570953",
+      "kalibrasyon_durumu": "ALARM_DEGIL",
+      "zaman_serisi_ani_baslangic_destegi": true,
+      "zaman_serisi_ani_baslangic_orani": 9.0,
+      "zaman_serisi_onceki_bsi_degisim": 0.0194,
+      "zaman_serisi_gecerli_oran": 1.0,
+      "zaman_serisi_istikrarsiz_zemin_riski": false,
+      "kalibrasyon_rotasyon_gun": 10,
+      "kalibrasyon_rotasyon_havuzu": 4,
+      "kalibrasyon_nedeni": "ZAMAN_SERISI_ANI_BASLANGIC_ROTASYON"
     }
   ],
-  "kuru_zemin_kalibrasyon_notu": "Alarm/görev değildir; üretim maskesinin dışında kalan izole, saha-benzeri kuru-zemin değişimlerinden aktif görevlerin en az 120 m dışında uydu bölgesi başına en fazla bir, toplam iki örnek seçilir.",
+  "kuru_zemin_kalibrasyon_notu": "Alarm/görev değildir; üretim maskesinin dışındaki izole, saha-benzeri kuru-zemin değişimlerinden aktif görevlerin dışında bölge başına en fazla bir, toplam iki örnek tutulur. Nihai Sentinel kör-alan devriyesi aynı mahalleyi de seçmişse güvenli bir kuru-zemin alternatifi tercih edilir; alternatif yoksa mevcut kalibrasyon korunur. Ana ilk-3 saha rotası veya nihai kör-alan devriyesiyle aynı mahallede kalan alarm-dışı kalibrasyon, temporal/yerellik kalite sınıfını düşürmeden güvenli alternatif varsa farklı mahalleye taşınır; eş kalite alternatif yoksa güçlü mevcut nokta korunur. Temporal ani-başlangıç desteği olan güvenli adaylar aynı Sentinel sahnesinde en güçlü dört mahalle-çeşitli aday arasında günlük döner; 250-900 m² adayda güvenilir yaygın çevre değişimi varsa temporal acil havuzdan çıkarılır. Aynı boyut sınıfında 3x3 merkez değişimi 5x5 çevre halkasına göre belirgin biçimde lokal kalan aday saha kalibrasyonunda önce gelir; bu yine alarm değildir.",
   "dogrulanmis_takip_sahalari": [
     {
       "gorev_id": "UEC44340AEC",
@@ -17439,10 +17459,7 @@
     "saha_oncul_azami_yas_gun": 60,
     "saha_oncul_eslesen_gorevler": [],
     "one_alinan_gorevler": [],
-    "not": "Yalnız mevcut aktif görevlerin sırasını değiştirir; alarm/görev üretmez. Daha eski güçlü MİKRO izi veya sahada doğrulanmış yıkım/parsel temizliği yalnız zaten bağımsız 250 m²+ taze ana adayda sıralama kanıtıdır. TEKRAR_GIT en yüksek öncelikte kalır.",
-    "temporal_lokal_oncul_esleme_mesafesi_m": 25.0,
-    "temporal_lokal_oncul_eslesen_gorevler": [],
-    "temporal_lokal_oncul_notu": "Daha eski güçlü 250-900 m² ani+lokal diagnostik yalnız zaten bağımsız taze 250 m²+ ana aday için sıralama kanıtıdır; alarm/görev üretmez."
+    "not": "Yalnız mevcut aktif görevlerin sırasını değiştirir; alarm/görev üretmez. Daha eski güçlü MİKRO izi veya sahada doğrulanmış yıkım/parsel temizliği yalnız zaten bağımsız 250 m²+ taze ana adayda sıralama kanıtıdır. TEKRAR_GIT en yüksek öncelikte kalır."
   },
   "postseason_fresh_evidence_retention": {
     "aktif": true,
@@ -17541,20 +17558,34 @@
   "ana_saha_geri_bildirim_notu": "Doğrulanmış negatif saha sonuçları aynı/eski Sentinel kanıtında günlük rota uygunluğunu kapatır; mevcut müşteriler pozitif şantiye referansı olarak korunur fakat müşteri statüsü değişmedikçe yeni-müşteri rotasına alınmaz. Alarm/görev silinmez.",
   "kor_alan_saha_devriyesi": [
     {
-      "bolge_anahtari": "cesme",
-      "bolge": "Çeşme merkez · Alaçatı · Ilıca",
-      "mahalle": "Ilıca",
-      "enlem": 38.304864,
-      "boylam": 26.365098,
+      "bolge_anahtari": "uzunkuyu",
+      "bolge": "Uzunkuyu · Germiyan · Ildır · Gülbahçe",
+      "mahalle": "Uzunkuyu",
+      "enlem": 38.292111,
+      "boylam": 26.558932,
       "alan_m2": 400,
       "neden": "BULUT_GOLGE_KALICI",
-      "referans_sahne_sayisi": 6,
-      "kalan_kor_yuzde": 2.0368,
+      "referans_sahne_sayisi": 5,
+      "kalan_kor_yuzde": 9.6649,
       "kaynak_tipi": "BILINEN_KARA_KORLUGU",
       "alarm": false,
       "durum": "KAPSAMA_KONTROLU",
-      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.304864,26.365098",
-      "saha_gorevi": false
+      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.292111,26.558932"
+    },
+    {
+      "bolge_anahtari": "cesme",
+      "bolge": "Çeşme merkez · Alaçatı · Ilıca",
+      "mahalle": "Ilıca",
+      "enlem": 38.301065,
+      "boylam": 26.359374,
+      "alan_m2": 400,
+      "neden": "BULUT_GOLGE_KALICI",
+      "referans_sahne_sayisi": 5,
+      "kalan_kor_yuzde": 2.0078,
+      "kaynak_tipi": "BILINEN_KARA_KORLUGU",
+      "alarm": false,
+      "durum": "KAPSAMA_KONTROLU",
+      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.301065,26.359374"
     }
   ],
   "operasyon_odak_disinda_devriye": [
@@ -17800,7 +17831,7 @@
   "mevcut_musteri_arka_plan_sayi": 1,
   "operasyon_odak_notu": "Günlük rota Çeşme yarımadası–Uzunkuyu odağındadır. Açıkça Gülbahçe etiketli adaylar ve doğrulanmış mevcut müşteri sahaları günlük yeni-müşteri rotasının dışında tutulur. Açık Gülbahçe kör-alan devriyeleri diagnostik arka planda korunur fakat saha rotasına girmez. Mevcut müşteri sinyali yanlış pozitif sayılmaz; model kalibrasyonunda gerçek şantiye olarak korunur. Doğrulanmamış mevki veya Gülbahçe kelimesi geçen karma doğu-bölgesi etiketi coğrafi tahminle elenmez.",
   "kor_alan_saha_devriyesi_rotasyon_tarihi": "2026-12-04",
-  "kor_alan_saha_devriyesi_notu": "Alarm/görev değildir. Gülbahçe duty gününde en yeni Sentinel sahnesinde tarihsel kara kanıtlı gerçek 250-6500 m² kalite körlüğü varsa doğu devriye slotu önce bu güncel körlüğe ayrılır. Yeni sahnenin ilk duty gününde küçük/kompakt güvenli körlük öne alınır; aynı sahne sürerse kalan güvenli kümeler iki günlük duty döngüsünde sırayla izlenir. Uygun güncel körlük yoksa mevcut tarihsel kör-alan rotasyonu korunur. Aktif radar görevlerinden >=150 m ve diğer bölge devriyesinden >=250 m ayrım korunur.",
+  "kor_alan_saha_devriyesi_notu": "Alarm/görev değildir; tarihsel Sentinel verisinde kara olduğu doğrulanmış kalıcı gözlem boşluklarından günlük en fazla iki insan kontrol noktası seçilir. Aktif radar görevlerinden >=150 m, birbirinden >=250 m uzakta tutulur. Çeşme ve Uzunkuyu çekirdekleri korunurken ortak Sentinel şeridi kalıcı biçimde aç kalmasın diye Çeşme yerel takvim gününe bağlı üç günlük dönüşüm uygulanır: bir gün Çeşme slotu ortak şeridi örnekler, bir gün iki çekirdek aynen korunur, bir gün Uzunkuyu slotu ortak şeridi örnekler. Güvenli örtüşme adayı yoksa mevcut çekirdek seçimine geri dönülür; kuru-zemin kalibrasyonunda temsil edilen mahalleler güvenli alternatif varsa tekrar seçilmez.",
   "gulbahce_kor_alan_devriye_korumasi": {
     "alarm": false,
     "saha_gorevi": false,
@@ -17854,5 +17885,32 @@
     "neden": "DEGISIKLIK_YOK"
   },
   "temporal_lokal_erken_izleme": [],
-  "temporal_lokal_erken_izleme_notu": "15 Eylül ve sonrasında güçlü temporal-lokal aday yüksek diagnostik ağırlık alır; bu katman yine alarm veya saha görevi üretmez."
+  "temporal_lokal_erken_izleme_notu": "15 Eylül ve sonrasında güçlü temporal-lokal aday yüksek diagnostik ağırlık alır; bu katman yine alarm veya saha görevi üretmez.",
+  "temporal_kalibrasyon_rotasyonu": {
+    "durum": "uygulandi",
+    "slot_sayisi": 2,
+    "kural": "Ani-baslangic destekli alarm-disi kalibrasyonlar ayni Sentinel sahnesinde en guclu dort mahalle-cesitli aday arasinda gunluk doner; 250-900 m2 adayda guvenilir yaygin cevre degisim riski temporal acil havuzundan dusurulur. Ayni boyut sinifinda merkez degisimi cevre halkasina gore belirgin lokal kalan adaylar saha kalibrasyonunda once gelir; normal guvenli rotasyon korunur."
+  },
+  "gecikmis_rota_rotasyonu": {
+    "durum": "uygulandi",
+    "kural": "Yalniz gecikmis kuyrukta, ayni guncel Sentinel kalite bandindaki kucuk-guclu adaylarda en guclu capa korunur; kalan slotlar Cesme yerel takvim gunune gore gunluk doner.",
+    "havuz": 13,
+    "rapor_tarihi": "2026-12-04",
+    "rotasyon_tarihi": "2026-12-04"
+  },
+  "kalibrasyon_katmanlar_arasi_cesitlilik": {
+    "durum": "uygulandi",
+    "engellenen_mahalleler": [
+      "alaçatı",
+      "ilıca",
+      "mevki doğrulanmadı",
+      "musalla",
+      "uzunkuyu"
+    ],
+    "secilen_mahalleler": [
+      "Germiyan",
+      "Mevki doğrulanmadı"
+    ],
+    "kural": "Ana ilk-3 veya kor-alan devriyesi mahallesini, ayni temporal/yerellik kalite sinifinda guvenli alternatif varsa alarm-disi kalibrasyonda tekrar etme."
+  }
 }
