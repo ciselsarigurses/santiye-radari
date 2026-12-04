@@ -345,7 +345,7 @@
           "temporal_oncul_destek": false,
           "temporal_oncul_esik_icinde": false,
           "temporal_oncul_mesafe_m": null,
-          "temporal_en_yakin_mesafe_m": 724.3,
+          "temporal_en_yakin_mesafe_m": 505.7,
           "temporal_iz_id": null,
           "temporal_oncul_tarih": null,
           "pozitif_kanit_kaynaklari": [
@@ -1119,7 +1119,7 @@
           "temporal_oncul_destek": false,
           "temporal_oncul_esik_icinde": false,
           "temporal_oncul_mesafe_m": null,
-          "temporal_en_yakin_mesafe_m": 2424.1,
+          "temporal_en_yakin_mesafe_m": 2083.9,
           "temporal_iz_id": null,
           "temporal_oncul_tarih": null,
           "pozitif_kanit_kaynaklari": [
@@ -2323,7 +2323,7 @@
           "temporal_oncul_destek": false,
           "temporal_oncul_esik_icinde": false,
           "temporal_oncul_mesafe_m": null,
-          "temporal_en_yakin_mesafe_m": 2892.8,
+          "temporal_en_yakin_mesafe_m": 2690.5,
           "temporal_iz_id": null,
           "temporal_oncul_tarih": null,
           "pozitif_kanit_kaynaklari": [
@@ -4774,7 +4774,7 @@
           "temporal_oncul_destek": false,
           "temporal_oncul_esik_icinde": false,
           "temporal_oncul_mesafe_m": null,
-          "temporal_en_yakin_mesafe_m": 1448.1,
+          "temporal_en_yakin_mesafe_m": 1100.4,
           "temporal_iz_id": null,
           "temporal_oncul_tarih": null,
           "pozitif_kanit_kaynaklari": [],
