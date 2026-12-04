@@ -13,19 +13,110 @@
   "bolgeler": {
     "cesme": {
       "bolge": "Çeşme merkez · Alaçatı · Ilıca",
-      "son_item": "S2A_T35SMC_20261124T090219_L2A",
-      "son_tarih": "24.11.2026",
-      "guclu_golge_aday": 0,
+      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "son_tarih": "04.12.2026",
+      "guclu_golge_aday": 3,
       "ana_goreve_yakin_oldugu_icin_atlanan": 0
     },
     "uzunkuyu": {
       "bolge": "Uzunkuyu · Germiyan · Ildır · Gülbahçe",
-      "son_item": "S2A_T35SMC_20261124T090219_L2A",
-      "son_tarih": "24.11.2026",
-      "guclu_golge_aday": 0,
+      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "son_tarih": "04.12.2026",
+      "guclu_golge_aday": 3,
       "ana_goreve_yakin_oldugu_icin_atlanan": 0
     }
   },
-  "guclu_golge_aday_sayisi": 0,
-  "adaylar": []
+  "guclu_golge_aday_sayisi": 6,
+  "adaylar": [
+    {
+      "mahalle": "Çeşme",
+      "enlem": 38.324944,
+      "boylam": 26.305113,
+      "alan_m2": 400,
+      "bolge": "Çeşme merkez · Alaçatı · Ilıca",
+      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "yerellik_orani": 1.71,
+      "uzun_temporal_ani_baslangic_orani": 7.56,
+      "son_cift_bsi_degisim": 0.1982,
+      "alarm": false,
+      "saha_gorevi": false,
+      "gölge_kalibrasyon": true,
+      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.324944,26.305113"
+    },
+    {
+      "mahalle": "Germiyan",
+      "enlem": 38.299076,
+      "boylam": 26.494341,
+      "alan_m2": 600,
+      "bolge": "Çeşme merkez · Alaçatı · Ilıca",
+      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "yerellik_orani": 1.61,
+      "uzun_temporal_ani_baslangic_orani": 2.3,
+      "son_cift_bsi_degisim": 0.1102,
+      "alarm": false,
+      "saha_gorevi": false,
+      "gölge_kalibrasyon": true,
+      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.299076,26.494341"
+    },
+    {
+      "mahalle": "Mevki doğrulanmadı",
+      "enlem": 38.285327,
+      "boylam": 26.502033,
+      "alan_m2": 300,
+      "bolge": "Uzunkuyu · Germiyan · Ildır · Gülbahçe",
+      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "yerellik_orani": 1.6,
+      "uzun_temporal_ani_baslangic_orani": 4.78,
+      "son_cift_bsi_degisim": 0.1582,
+      "alarm": false,
+      "saha_gorevi": false,
+      "gölge_kalibrasyon": true,
+      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.285327,26.502033"
+    },
+    {
+      "mahalle": "Germiyan",
+      "enlem": 38.299076,
+      "boylam": 26.494363,
+      "alan_m2": 800,
+      "bolge": "Uzunkuyu · Germiyan · Ildır · Gülbahçe",
+      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "yerellik_orani": 1.59,
+      "uzun_temporal_ani_baslangic_orani": 2.13,
+      "son_cift_bsi_degisim": 0.109,
+      "alarm": false,
+      "saha_gorevi": false,
+      "gölge_kalibrasyon": true,
+      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.299076,26.494363"
+    },
+    {
+      "mahalle": "Mevki doğrulanmadı",
+      "enlem": 38.285327,
+      "boylam": 26.502011,
+      "alan_m2": 300,
+      "bolge": "Çeşme merkez · Alaçatı · Ilıca",
+      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "yerellik_orani": 1.56,
+      "uzun_temporal_ani_baslangic_orani": 5.08,
+      "son_cift_bsi_degisim": 0.1614,
+      "alarm": false,
+      "saha_gorevi": false,
+      "gölge_kalibrasyon": true,
+      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.285327,26.502011"
+    },
+    {
+      "mahalle": "Mevki doğrulanmadı",
+      "enlem": 38.34638,
+      "boylam": 26.54176,
+      "alan_m2": 600,
+      "bolge": "Uzunkuyu · Germiyan · Ildır · Gülbahçe",
+      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "yerellik_orani": 1.53,
+      "uzun_temporal_ani_baslangic_orani": 3.48,
+      "son_cift_bsi_degisim": 0.1416,
+      "alarm": false,
+      "saha_gorevi": false,
+      "gölge_kalibrasyon": true,
+      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.346380,26.541760"
+    }
+  ]
 }
