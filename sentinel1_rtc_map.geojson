@@ -6,14 +6,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.528684,
-          38.206728
+          26.525364,
+          38.196326
         ],
         "type": "Point"
       },
-      "id": "cesme:38.206728:26.528684",
+      "id": "cesme:38.196326:26.525364",
       "properties": {
-        "alan_m2": 142214,
+        "alan_m2": 127712,
         "alarm": false,
         "arka_plan": true,
         "bolge": "cesme",
@@ -30,12 +30,50 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.673,
-        "sar_cevre_degisim_tepe_db": 1.81,
+        "sar_cevre_degisim_konservatif_db": 0.799,
+        "sar_cevre_degisim_tepe_db": 0.852,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.077,
+        "sar_lokal_degisim_skor_db": 0.2,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
+        "temporal_durum": null,
+        "yeni_tarih": "2026-11-23"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.528569,
+          38.206908
+        ],
+        "type": "Point"
+      },
+      "id": "cesme:38.206908:26.528569",
+      "properties": {
+        "alan_m2": 171016,
+        "alarm": false,
+        "arka_plan": true,
+        "bolge": "cesme",
+        "eski_tarih": "2026-11-17",
+        "harita_katmani": "SAR_DUSUK_KANIT_ARKA_PLAN",
+        "hedef_katmani": "ANA_250_PLUS",
+        "kaynak": "coverage_blind_area_audit.json",
+        "mahalle_yaklasik": "Mevki doğrulanmadı",
+        "mikro_guclu_diagnostik": false,
+        "mikro_saha_dogrulandi": false,
+        "neden": "BULUT_GOLGE_KALICI",
+        "onceki_sar_lokal_degisim_skor_db": null,
+        "saha_dogrulanmis_yikim_onculu": false,
+        "saha_gorevi": false,
+        "saha_oncul_gorev_id": null,
+        "saha_oncul_son_tarih": null,
+        "sar_cevre_degisim_konservatif_db": 0.548,
+        "sar_cevre_degisim_tepe_db": 1.943,
+        "sar_kaynak_tipi": "BOLGESEL_RTC",
+        "sar_lokal_degisim_skor_db": 1.758,
+        "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
+        "sar_polarizasyon_uyumu": "CIFT_POL_ORTA",
         "temporal_durum": null,
         "yeni_tarih": "2026-11-23"
       },
@@ -72,82 +110,6 @@
         "sar_cevre_degisim_tepe_db": 0.822,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
         "sar_lokal_degisim_skor_db": 0.346,
-        "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
-        "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
-        "temporal_durum": null,
-        "yeni_tarih": "2026-11-23"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          26.411575,
-          38.257017
-        ],
-        "type": "Point"
-      },
-      "id": "cesme:38.257017:26.411575",
-      "properties": {
-        "alan_m2": 179817,
-        "alarm": false,
-        "arka_plan": true,
-        "bolge": "cesme",
-        "eski_tarih": "2026-11-17",
-        "harita_katmani": "SAR_DUSUK_KANIT_ARKA_PLAN",
-        "hedef_katmani": "ANA_250_PLUS",
-        "kaynak": "coverage_blind_area_audit.json",
-        "mahalle_yaklasik": "Mevki doğrulanmadı",
-        "mikro_guclu_diagnostik": false,
-        "mikro_saha_dogrulandi": false,
-        "neden": "BULUT_GOLGE_KALICI",
-        "onceki_sar_lokal_degisim_skor_db": null,
-        "saha_dogrulanmis_yikim_onculu": false,
-        "saha_gorevi": false,
-        "saha_oncul_gorev_id": null,
-        "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.267,
-        "sar_cevre_degisim_tepe_db": 0.539,
-        "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.112,
-        "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
-        "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
-        "temporal_durum": null,
-        "yeni_tarih": "2026-11-23"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          26.469385,
-          38.263168
-        ],
-        "type": "Point"
-      },
-      "id": "cesme:38.263168:26.469385",
-      "properties": {
-        "alan_m2": 179617,
-        "alarm": false,
-        "arka_plan": true,
-        "bolge": "cesme",
-        "eski_tarih": "2026-11-17",
-        "harita_katmani": "SAR_DUSUK_KANIT_ARKA_PLAN",
-        "hedef_katmani": "ANA_250_PLUS",
-        "kaynak": "coverage_blind_area_audit.json",
-        "mahalle_yaklasik": "Mevki doğrulanmadı",
-        "mikro_guclu_diagnostik": false,
-        "mikro_saha_dogrulandi": false,
-        "neden": "BULUT_GOLGE_KALICI",
-        "onceki_sar_lokal_degisim_skor_db": null,
-        "saha_dogrulanmis_yikim_onculu": false,
-        "saha_gorevi": false,
-        "saha_oncul_gorev_id": null,
-        "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.4,
-        "sar_cevre_degisim_tepe_db": 0.678,
-        "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.203,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
@@ -234,37 +196,37 @@
     {
       "geometry": {
         "coordinates": [
-          26.426571,
-          38.305045
+          26.330297,
+          38.27366
         ],
         "type": "Point"
       },
-      "id": "cesme:38.305045:26.426571",
+      "id": "cesme:38.273660:26.330297",
       "properties": {
-        "alan_m2": 163616,
+        "alan_m2": 200,
         "alarm": false,
-        "arka_plan": true,
+        "arka_plan": false,
         "bolge": "cesme",
         "eski_tarih": "2026-11-17",
-        "harita_katmani": "SAR_DUSUK_KANIT_ARKA_PLAN",
-        "hedef_katmani": "ANA_250_PLUS",
-        "kaynak": "coverage_blind_area_audit.json",
-        "mahalle_yaklasik": "Reisdere",
-        "mikro_guclu_diagnostik": false,
+        "harita_katmani": "SAR_MIKRO_DIAGNOSTIK",
+        "hedef_katmani": "MIKRO_DIAGNOSTIK",
+        "kaynak": "micro_site_decision_review.json",
+        "mahalle_yaklasik": "Ovacık",
+        "mikro_guclu_diagnostik": true,
         "mikro_saha_dogrulandi": false,
-        "neden": "BULUT_GOLGE_KALICI",
-        "onceki_sar_lokal_degisim_skor_db": null,
+        "neden": "MIKRO_GUCLU_DIAGNOSTIK",
+        "onceki_sar_lokal_degisim_skor_db": 0.541,
         "saha_dogrulanmis_yikim_onculu": false,
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.818,
-        "sar_cevre_degisim_tepe_db": 1.676,
+        "sar_cevre_degisim_konservatif_db": 0.209,
+        "sar_cevre_degisim_tepe_db": 0.969,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.813,
-        "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
-        "sar_polarizasyon_uyumu": "TEK_POL_BASKIN",
-        "temporal_durum": null,
+        "sar_lokal_degisim_skor_db": 2.717,
+        "sar_mekansal_ayrim": "KOMPAKT_LOKAL_DESTEKLI",
+        "sar_polarizasyon_uyumu": "CIFT_POL_GUCLU",
+        "temporal_durum": "ANI_YENI_LOKAL_BASLANGIC_DESTEKLI",
         "yeni_tarih": "2026-11-23"
       },
       "type": "Feature"
@@ -272,14 +234,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.464463,
-          38.418287
+          26.513229,
+          38.284513
         ],
         "type": "Point"
       },
-      "id": "cesme:38.418287:26.464463",
+      "id": "cesme:38.284513:26.513229",
       "properties": {
-        "alan_m2": 281927,
+        "alan_m2": 178017,
         "alarm": false,
         "arka_plan": true,
         "bolge": "cesme",
@@ -296,10 +258,48 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.133,
-        "sar_cevre_degisim_tepe_db": 0.788,
+        "sar_cevre_degisim_konservatif_db": 0.722,
+        "sar_cevre_degisim_tepe_db": 1.35,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.634,
+        "sar_lokal_degisim_skor_db": 1.217,
+        "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
+        "sar_polarizasyon_uyumu": "CIFT_POL_ORTA",
+        "temporal_durum": null,
+        "yeni_tarih": "2026-11-23"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.418558,
+          38.306131
+        ],
+        "type": "Point"
+      },
+      "id": "cesme:38.306131:26.418558",
+      "properties": {
+        "alan_m2": 200,
+        "alarm": false,
+        "arka_plan": false,
+        "bolge": "cesme",
+        "eski_tarih": "2026-11-17",
+        "harita_katmani": "SAR_MIKRO_DIAGNOSTIK",
+        "hedef_katmani": "MIKRO_DIAGNOSTIK",
+        "kaynak": "micro_site_decision_review.json",
+        "mahalle_yaklasik": "Reisdere",
+        "mikro_guclu_diagnostik": true,
+        "mikro_saha_dogrulandi": false,
+        "neden": "MIKRO_GUCLU_DIAGNOSTIK",
+        "onceki_sar_lokal_degisim_skor_db": null,
+        "saha_dogrulanmis_yikim_onculu": false,
+        "saha_gorevi": false,
+        "saha_oncul_gorev_id": null,
+        "saha_oncul_son_tarih": null,
+        "sar_cevre_degisim_konservatif_db": 0.064,
+        "sar_cevre_degisim_tepe_db": 0.915,
+        "sar_kaynak_tipi": "BOLGESEL_RTC",
+        "sar_lokal_degisim_skor_db": 0.346,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
@@ -310,36 +310,36 @@
     {
       "geometry": {
         "coordinates": [
-          26.657504,
-          38.328652
+          26.292749,
+          38.345838
         ],
         "type": "Point"
       },
-      "id": "gulbahce:38.328652:26.657504",
+      "id": "cesme:38.345838:26.292749",
       "properties": {
-        "alan_m2": 1200,
+        "alan_m2": 243523,
         "alarm": false,
         "arka_plan": true,
-        "bolge": "gulbahce",
+        "bolge": "cesme",
         "eski_tarih": "2026-11-17",
         "harita_katmani": "SAR_DUSUK_KANIT_ARKA_PLAN",
         "hedef_katmani": "ANA_250_PLUS",
-        "kaynak": "gulbahce_latest_state_blind_review.json",
-        "mahalle_yaklasik": "Gulbahce",
+        "kaynak": "coverage_blind_area_audit.json",
+        "mahalle_yaklasik": "Dalyan",
         "mikro_guclu_diagnostik": false,
         "mikro_saha_dogrulandi": false,
-        "neden": "BULUT",
+        "neden": "BULUT_GOLGE_KALICI",
         "onceki_sar_lokal_degisim_skor_db": null,
         "saha_dogrulanmis_yikim_onculu": false,
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.266,
-        "sar_cevre_degisim_tepe_db": 0.669,
+        "sar_cevre_degisim_konservatif_db": 0.084,
+        "sar_cevre_degisim_tepe_db": 0.462,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.29,
+        "sar_lokal_degisim_skor_db": 0.443,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
-        "sar_polarizasyon_uyumu": "TEK_POL_BASKIN",
+        "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
         "yeni_tarih": "2026-11-23"
       },
@@ -348,62 +348,57 @@
     {
       "geometry": {
         "coordinates": [
-          26.657962,
-          38.328833
+          26.52502,
+          38.358681
         ],
         "type": "Point"
       },
-      "id": "gulbahce:38.328833:26.657962",
+      "id": "cesme:38.358681:26.525020",
+      "properties": {
+        "alan_m2": 222821,
+        "alarm": false,
+        "arka_plan": true,
+        "bolge": "cesme",
+        "eski_tarih": "2026-11-17",
+        "harita_katmani": "SAR_DUSUK_KANIT_ARKA_PLAN",
+        "hedef_katmani": "ANA_250_PLUS",
+        "kaynak": "coverage_blind_area_audit.json",
+        "mahalle_yaklasik": "Mevki doğrulanmadı",
+        "mikro_guclu_diagnostik": false,
+        "mikro_saha_dogrulandi": false,
+        "neden": "BULUT_GOLGE_KALICI",
+        "onceki_sar_lokal_degisim_skor_db": null,
+        "saha_dogrulanmis_yikim_onculu": false,
+        "saha_gorevi": false,
+        "saha_oncul_gorev_id": null,
+        "saha_oncul_son_tarih": null,
+        "sar_cevre_degisim_konservatif_db": 0.17,
+        "sar_cevre_degisim_tepe_db": 0.916,
+        "sar_kaynak_tipi": "BOLGESEL_RTC",
+        "sar_lokal_degisim_skor_db": 0.629,
+        "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
+        "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
+        "temporal_durum": null,
+        "yeni_tarih": "2026-11-23"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.642392,
+          38.34231
+        ],
+        "type": "Point"
+      },
+      "id": "gulbahce:38.342310:26.642392",
       "properties": {
         "alan_m2": 400,
         "alarm": false,
-        "arka_plan": false,
-        "bolge": "gulbahce",
-        "eski_tarih": "2026-11-17",
-        "harita_aciklamasi": "Orta kuvvette cift-pol lokal SAR degisimi ucuncu sahne temporal destegi aldi; erken zemin diagnostigi, alarm degil.",
-        "harita_katmani": "SAR_ORTA_TEMPORAL_DESTEKLI",
-        "hedef_katmani": "ANA_250_PLUS",
-        "kaynak": "gulbahce_latest_state_blind_review.json",
-        "mahalle_yaklasik": "Gulbahce",
-        "mikro_guclu_diagnostik": false,
-        "mikro_saha_dogrulandi": false,
-        "neden": "BULUT",
-        "onceki_sar_lokal_degisim_skor_db": null,
-        "orta_temporal_durum": "ARDISIK_ORTA_LOKAL_HAREKET_DIAGNOSTIK",
-        "orta_temporal_kontrol": true,
-        "orta_temporal_onceki_mekansal_ayrim": "KOMPAKT_LOKAL_DESTEKLI",
-        "orta_temporal_onceki_skor_db": 2.769,
-        "saha_dogrulanmis_yikim_onculu": false,
-        "saha_gorevi": false,
-        "saha_oncul_gorev_id": null,
-        "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.346,
-        "sar_cevre_degisim_tepe_db": 0.64,
-        "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 1.718,
-        "sar_mekansal_ayrim": "LOKAL_AYRIM_DESTEKLI",
-        "sar_polarizasyon_uyumu": "CIFT_POL_ORTA",
-        "temporal_durum": null,
-        "yeni_tarih": "2026-11-23"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          26.654184,
-          38.333537
-        ],
-        "type": "Point"
-      },
-      "id": "gulbahce:38.333537:26.654184",
-      "properties": {
-        "alan_m2": 800,
-        "alarm": false,
         "arka_plan": true,
         "bolge": "gulbahce",
         "eski_tarih": "2026-11-17",
-        "harita_katmani": "SAR_GENIS_YUZEY_ARKA_PLAN",
+        "harita_katmani": "SAR_DUSUK_KANIT_ARKA_PLAN",
         "hedef_katmani": "ANA_250_PLUS",
         "kaynak": "gulbahce_latest_state_blind_review.json",
         "mahalle_yaklasik": "Gulbahce",
@@ -415,12 +410,12 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.464,
-        "sar_cevre_degisim_tepe_db": 6.206,
+        "sar_cevre_degisim_konservatif_db": 0.693,
+        "sar_cevre_degisim_tepe_db": 0.816,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 1.121,
-        "sar_mekansal_ayrim": "TEK_POL_CEVRE_DEGISIMI",
-        "sar_polarizasyon_uyumu": "CIFT_POL_ORTA",
+        "sar_lokal_degisim_skor_db": 0.972,
+        "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
+        "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
         "yeni_tarih": "2026-11-23"
       },
@@ -429,14 +424,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.623731,
-          38.201482
+          26.62396,
+          38.201391
         ],
         "type": "Point"
       },
-      "id": "uzunkuyu:38.201482:26.623731",
+      "id": "uzunkuyu:38.201391:26.623960",
       "properties": {
-        "alan_m2": 6376121,
+        "alan_m2": 6175286,
         "alarm": false,
         "arka_plan": true,
         "bolge": "uzunkuyu",
@@ -453,10 +448,10 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.203,
-        "sar_cevre_degisim_tepe_db": 0.282,
+        "sar_cevre_degisim_konservatif_db": 0.078,
+        "sar_cevre_degisim_tepe_db": 0.604,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.891,
+        "sar_lokal_degisim_skor_db": 0.495,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
@@ -467,14 +462,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.580226,
-          38.328562
+          26.531685,
+          38.20917
         ],
         "type": "Point"
       },
-      "id": "uzunkuyu:38.328562:26.580226",
+      "id": "uzunkuyu:38.209170:26.531685",
       "properties": {
-        "alan_m2": 2454932,
+        "alan_m2": 447379,
         "alarm": false,
         "arka_plan": true,
         "bolge": "uzunkuyu",
@@ -491,10 +486,10 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.137,
-        "sar_cevre_degisim_tepe_db": 0.98,
+        "sar_cevre_degisim_konservatif_db": 0.712,
+        "sar_cevre_degisim_tepe_db": 1.003,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.369,
+        "sar_lokal_degisim_skor_db": 0.307,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
@@ -505,14 +500,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.599345,
-          38.328562
+          26.574502,
+          38.263801
         ],
         "type": "Point"
       },
-      "id": "uzunkuyu:38.328562:26.599345",
+      "id": "uzunkuyu:38.263801:26.574502",
       "properties": {
-        "alan_m2": 1257621,
+        "alan_m2": 482785,
         "alarm": false,
         "arka_plan": true,
         "bolge": "uzunkuyu",
@@ -529,10 +524,10 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.42,
-        "sar_cevre_degisim_tepe_db": 0.535,
+        "sar_cevre_degisim_konservatif_db": 0.05,
+        "sar_cevre_degisim_tepe_db": 0.086,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.092,
+        "sar_lokal_degisim_skor_db": 0.64,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
@@ -543,14 +538,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.644223,
-          38.335255
+          26.668036,
+          38.264343
         ],
         "type": "Point"
       },
-      "id": "uzunkuyu:38.335255:26.644223",
+      "id": "uzunkuyu:38.264343:26.668036",
       "properties": {
-        "alan_m2": 1894333,
+        "alan_m2": 446779,
         "alarm": false,
         "arka_plan": true,
         "bolge": "uzunkuyu",
@@ -558,7 +553,45 @@
         "harita_katmani": "SAR_DUSUK_KANIT_ARKA_PLAN",
         "hedef_katmani": "ANA_250_PLUS",
         "kaynak": "coverage_blind_area_audit.json",
-        "mahalle_yaklasik": "Gülbahçe",
+        "mahalle_yaklasik": "Mevki doğrulanmadı",
+        "mikro_guclu_diagnostik": false,
+        "mikro_saha_dogrulandi": false,
+        "neden": "BULUT_GOLGE_KALICI",
+        "onceki_sar_lokal_degisim_skor_db": null,
+        "saha_dogrulanmis_yikim_onculu": false,
+        "saha_gorevi": false,
+        "saha_oncul_gorev_id": null,
+        "saha_oncul_son_tarih": null,
+        "sar_cevre_degisim_konservatif_db": 0.573,
+        "sar_cevre_degisim_tepe_db": 0.624,
+        "sar_kaynak_tipi": "BOLGESEL_RTC",
+        "sar_lokal_degisim_skor_db": 0.642,
+        "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
+        "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
+        "temporal_durum": null,
+        "yeni_tarih": "2026-11-23"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          26.652695,
+          38.268233
+        ],
+        "type": "Point"
+      },
+      "id": "uzunkuyu:38.268233:26.652695",
+      "properties": {
+        "alan_m2": 774936,
+        "alarm": false,
+        "arka_plan": true,
+        "bolge": "uzunkuyu",
+        "eski_tarih": "2026-11-17",
+        "harita_katmani": "SAR_DUSUK_KANIT_ARKA_PLAN",
+        "hedef_katmani": "ANA_250_PLUS",
+        "kaynak": "coverage_blind_area_audit.json",
+        "mahalle_yaklasik": "Mevki doğrulanmadı",
         "mikro_guclu_diagnostik": false,
         "mikro_saha_dogrulandi": false,
         "neden": "BULUT_GOLGE_KALICI",
@@ -568,47 +601,9 @@
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
         "sar_cevre_degisim_konservatif_db": 0.049,
-        "sar_cevre_degisim_tepe_db": 0.521,
+        "sar_cevre_degisim_tepe_db": 0.124,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.965,
-        "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
-        "sar_polarizasyon_uyumu": "TEK_POL_BASKIN",
-        "temporal_durum": null,
-        "yeni_tarih": "2026-11-23"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          26.597743,
-          38.34023
-        ],
-        "type": "Point"
-      },
-      "id": "uzunkuyu:38.340230:26.597743",
-      "properties": {
-        "alan_m2": 1734505,
-        "alarm": false,
-        "arka_plan": true,
-        "bolge": "uzunkuyu",
-        "eski_tarih": "2026-11-17",
-        "harita_katmani": "SAR_DUSUK_KANIT_ARKA_PLAN",
-        "hedef_katmani": "ANA_250_PLUS",
-        "kaynak": "coverage_blind_area_audit.json",
-        "mahalle_yaklasik": "Mevki doğrulanmadı",
-        "mikro_guclu_diagnostik": false,
-        "mikro_saha_dogrulandi": false,
-        "neden": "BULUT_GOLGE_KALICI",
-        "onceki_sar_lokal_degisim_skor_db": null,
-        "saha_dogrulanmis_yikim_onculu": false,
-        "saha_gorevi": false,
-        "saha_oncul_gorev_id": null,
-        "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.181,
-        "sar_cevre_degisim_tepe_db": 0.357,
-        "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.151,
+        "sar_lokal_degisim_skor_db": 0.231,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
@@ -619,14 +614,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.624761,
-          38.369897
+          26.561451,
+          38.3282
         ],
         "type": "Point"
       },
-      "id": "uzunkuyu:38.369897:26.624761",
+      "id": "uzunkuyu:38.328200:26.561451",
       "properties": {
-        "alan_m2": 6767290,
+        "alan_m2": 3863879,
         "alarm": false,
         "arka_plan": true,
         "bolge": "uzunkuyu",
@@ -643,10 +638,10 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.216,
-        "sar_cevre_degisim_tepe_db": 0.368,
+        "sar_cevre_degisim_konservatif_db": 0.328,
+        "sar_cevre_degisim_tepe_db": 0.851,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.77,
+        "sar_lokal_degisim_skor_db": 0.099,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
@@ -657,14 +652,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.609535,
-          38.395403
+          26.542446,
+          38.328381
         ],
         "type": "Point"
       },
-      "id": "uzunkuyu:38.395403:26.609535",
+      "id": "uzunkuyu:38.328381:26.542446",
       "properties": {
-        "alan_m2": 1645989,
+        "alan_m2": 395770,
         "alarm": false,
         "arka_plan": true,
         "bolge": "uzunkuyu",
@@ -681,10 +676,10 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.022,
-        "sar_cevre_degisim_tepe_db": 0.393,
+        "sar_cevre_degisim_konservatif_db": 0.204,
+        "sar_cevre_degisim_tepe_db": 0.36,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.393,
+        "sar_lokal_degisim_skor_db": 0.541,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
@@ -695,14 +690,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.564199,
-          38.416568
+          26.621784,
+          38.352621
         ],
         "type": "Point"
       },
-      "id": "uzunkuyu:38.416568:26.564199",
+      "id": "uzunkuyu:38.352621:26.621784",
       "properties": {
-        "alan_m2": 1923438,
+        "alan_m2": 390469,
         "alarm": false,
         "arka_plan": true,
         "bolge": "uzunkuyu",
@@ -719,10 +714,10 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.182,
-        "sar_cevre_degisim_tepe_db": 0.503,
+        "sar_cevre_degisim_konservatif_db": 0.25,
+        "sar_cevre_degisim_tepe_db": 0.718,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.048,
+        "sar_lokal_degisim_skor_db": 0.269,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
@@ -733,8 +728,7 @@
   ],
   "layer_counts": {
     "SAR_DUSUK_KANIT_ARKA_PLAN": 17,
-    "SAR_GENIS_YUZEY_ARKA_PLAN": 1,
-    "SAR_LOKAL_ORTA": 1
+    "SAR_MIKRO_DIAGNOSTIK": 2
   },
   "mikro_aralik_m2": [
     150,
@@ -743,8 +737,8 @@
   "name": "sentinel1_rtc_ground_diagnostics",
   "not": "Harita katmani diagnostiktir; Sentinel-1 geri sacilim degisimi tek basina insaat/kazi kaniti, alarm, saha gorevi, adres veya parsel dogrulamasi degildir.",
   "region_counts": {
-    "cesme": 8,
-    "gulbahce": 3,
+    "cesme": 10,
+    "gulbahce": 1,
     "uzunkuyu": 8
   },
   "rtc_pair_dates": {
