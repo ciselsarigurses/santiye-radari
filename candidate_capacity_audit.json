@@ -1,6 +1,6 @@
 {
-  "rapor_tarihi": "2026-12-04",
-  "olusturma": "2026-12-04 19:48 +03",
+  "rapor_tarihi": "2026-12-05",
+  "olusturma": "2026-12-05 19:56 +03",
   "amac": "24 aday tavanının ve 8-komşu piksel geometrisinin 250 m²+ geçerli Sentinel kümelerini gizleyip gizlemediğini ölçmek; bu dosya alarm veya saha görevi üretmez.",
   "diagnostik_santiye_olcegi_m2": [
     800,
@@ -16,9 +16,9 @@
       "aday_tavani": 24,
       "ham_uygun_aday": 495,
       "tavan_sonrasi_aday": 24,
-      "raporda_kalan_aday": 32,
+      "raporda_kalan_aday": 21,
       "tavan_disinda_kalan": 471,
-      "ham_secimden_farkli": 18,
+      "ham_secimden_farkli": 17,
       "tavana_ulasti": true,
       "ham_olcek_dagilimi": {
         "kucuk_250_800": 19,
@@ -31,9 +31,9 @@
         "genis_10000_ustu": 16
       },
       "raporda_olcek_dagilimi": {
-        "kucuk_250_800": 9,
-        "santiye_olcegi_800_10000": 11,
-        "genis_10000_ustu": 12
+        "kucuk_250_800": 8,
+        "santiye_olcegi_800_10000": 6,
+        "genis_10000_ustu": 7
       },
       "tavan_disinda_olcek_dagilimi": {
         "kucuk_250_800": 11,
@@ -41,7 +41,7 @@
         "genis_10000_ustu": 76
       },
       "ham_secimden_farkli_olcek_dagilimi": {
-        "kucuk_250_800": 4,
+        "kucuk_250_800": 3,
         "santiye_olcegi_800_10000": 0,
         "genis_10000_ustu": 14
       },
@@ -118,7 +118,7 @@
       "aday_tavani": 24,
       "ham_uygun_aday": 630,
       "tavan_sonrasi_aday": 24,
-      "raporda_kalan_aday": 35,
+      "raporda_kalan_aday": 23,
       "tavan_disinda_kalan": 606,
       "ham_secimden_farkli": 17,
       "tavana_ulasti": true,
@@ -133,9 +133,9 @@
         "genis_10000_ustu": 17
       },
       "raporda_olcek_dagilimi": {
-        "kucuk_250_800": 10,
-        "santiye_olcegi_800_10000": 10,
-        "genis_10000_ustu": 15
+        "kucuk_250_800": 6,
+        "santiye_olcegi_800_10000": 6,
+        "genis_10000_ustu": 11
       },
       "tavan_disinda_olcek_dagilimi": {
         "kucuk_250_800": 0,

@@ -1,6 +1,6 @@
 {
-  "rapor_tarihi": "2026-12-04",
-  "olusturma": "2026-12-04 19:51 +03",
+  "rapor_tarihi": "2026-12-05",
+  "olusturma": "2026-12-05 19:58 +03",
   "amac": "Üretim alarmını değiştirmeden 250 m²+ Sentinel kümelerinde uzun-ince ve düşük-kompaktlık geometrisini ölçmek; ham motor seçimini ve rebalance + dedupe sonrası gerçekten sahaya kalabilen nihai adayları ayrı izlemek.",
   "esikler": {
     "uzun_ince_min_uzun_kisa_orani": 5.0,
@@ -139,17 +139,17 @@
           "dusuk_kompaktlik": true
         }
       ],
-      "nihai_rapor_secimi": 32,
-      "nihai_rapor_eslesen_geometri": 22,
+      "nihai_rapor_secimi": 21,
+      "nihai_rapor_eslesen_geometri": 21,
       "nihai_rapor_diyagonal_yan_kume_eslesen_geometri": 0,
       "nihai_rapor_yaklasik_eslesen_geometri": 0,
-      "nihai_rapor_cozulen_geometri": 22,
-      "nihai_rapor_cozulemeyen_geometri": 10,
+      "nihai_rapor_cozulen_geometri": 21,
+      "nihai_rapor_cozulemeyen_geometri": 0,
       "nihai_rapor_yaklasik_esleme_esigi_m": 25,
       "nihai_rapor_yaklasik_min_alan_benzerligi": 0.6,
       "nihai_rapor_secimi_sekil_dagilimi": {
         "kucuk_250_800": {
-          "toplam": 9,
+          "toplam": 8,
           "uzun_ince": 0,
           "dusuk_kompaktlik": 0
         },
@@ -166,7 +166,7 @@
       },
       "nihai_rapor_secimi_sekil_dagilimi_yaklasik_dahil": {
         "kucuk_250_800": {
-          "toplam": 9,
+          "toplam": 8,
           "uzun_ince": 0,
           "dusuk_kompaktlik": 0
         },
@@ -184,62 +184,7 @@
       "nihai_secili_genis_sekil_isaretli": 0,
       "nihai_secili_genis_sekil_isaretli_yaklasik_dahil": 0,
       "nihai_secili_genis_sekil_ornekleri": [],
-      "nihai_cozulemeyen_geometri_ornekleri": [
-        {
-          "enlem": 38.344933,
-          "boylam": 26.294924,
-          "alan_m2": 37604,
-          "durum": "eslesmedi",
-          "geometri_kaynagi": null,
-          "en_yakin_mesafe_m": 235.3,
-          "en_yakin_alan_benzerligi": 0.08
-        },
-        {
-          "enlem": 38.3585,
-          "boylam": 26.52067,
-          "alan_m2": 19802,
-          "durum": "eslesmedi",
-          "geometri_kaynagi": null,
-          "en_yakin_mesafe_m": 184.4,
-          "en_yakin_alan_benzerligi": 0.207
-        },
-        {
-          "enlem": 38.334712,
-          "boylam": 26.522616,
-          "alan_m2": 15601,
-          "durum": "eslesmedi",
-          "geometri_kaynagi": null,
-          "en_yakin_mesafe_m": 90.6,
-          "en_yakin_alan_benzerligi": 0.092
-        },
-        {
-          "enlem": 38.306312,
-          "boylam": 26.502354,
-          "alan_m2": 14701,
-          "durum": "eslesmedi",
-          "geometri_kaynagi": null,
-          "en_yakin_mesafe_m": 82.4,
-          "en_yakin_alan_benzerligi": 0.068
-        },
-        {
-          "enlem": 38.244264,
-          "boylam": 26.312897,
-          "alan_m2": 13501,
-          "durum": "eslesmedi",
-          "geometri_kaynagi": null,
-          "en_yakin_mesafe_m": 121.8,
-          "en_yakin_alan_benzerligi": 0.637
-        },
-        {
-          "enlem": 38.317798,
-          "boylam": 26.347927,
-          "alan_m2": 2000,
-          "durum": "eslesmedi",
-          "geometri_kaynagi": null,
-          "en_yakin_mesafe_m": 540.8,
-          "en_yakin_alan_benzerligi": 0.2
-        }
-      ]
+      "nihai_cozulemeyen_geometri_ornekleri": []
     },
     "uzunkuyu": {
       "bolge": "Uzunkuyu · Germiyan · Ildır · Gülbahçe",
@@ -370,12 +315,12 @@
           "dusuk_kompaktlik": true
         }
       ],
-      "nihai_rapor_secimi": 35,
+      "nihai_rapor_secimi": 23,
       "nihai_rapor_eslesen_geometri": 23,
       "nihai_rapor_diyagonal_yan_kume_eslesen_geometri": 1,
       "nihai_rapor_yaklasik_eslesen_geometri": 0,
       "nihai_rapor_cozulen_geometri": 23,
-      "nihai_rapor_cozulemeyen_geometri": 12,
+      "nihai_rapor_cozulemeyen_geometri": 0,
       "nihai_rapor_yaklasik_esleme_esigi_m": 25,
       "nihai_rapor_yaklasik_min_alan_benzerligi": 0.6,
       "nihai_rapor_secimi_sekil_dagilimi": {
@@ -415,62 +360,7 @@
       "nihai_secili_genis_sekil_isaretli": 0,
       "nihai_secili_genis_sekil_isaretli_yaklasik_dahil": 0,
       "nihai_secili_genis_sekil_ornekleri": [],
-      "nihai_cozulemeyen_geometri_ornekleri": [
-        {
-          "enlem": 38.320421,
-          "boylam": 26.577593,
-          "alan_m2": 400,
-          "durum": "eslesmedi",
-          "geometri_kaynagi": null,
-          "en_yakin_mesafe_m": 1549.9,
-          "en_yakin_alan_benzerligi": 0.2
-        },
-        {
-          "enlem": 38.394228,
-          "boylam": 26.619838,
-          "alan_m2": 1900,
-          "durum": "eslesmedi",
-          "geometri_kaynagi": null,
-          "en_yakin_mesafe_m": 164.8,
-          "en_yakin_alan_benzerligi": 0.632
-        },
-        {
-          "enlem": 38.38473,
-          "boylam": 26.612397,
-          "alan_m2": 1900,
-          "durum": "eslesmedi",
-          "geometri_kaynagi": null,
-          "en_yakin_mesafe_m": 156.2,
-          "en_yakin_alan_benzerligi": 0.526
-        },
-        {
-          "enlem": 38.3121,
-          "boylam": 26.555269,
-          "alan_m2": 205136,
-          "durum": "eslesmedi",
-          "geometri_kaynagi": null,
-          "en_yakin_mesafe_m": 442.0,
-          "en_yakin_alan_benzerligi": 0.118
-        },
-        {
-          "enlem": 38.38473,
-          "boylam": 26.613656,
-          "alan_m2": 1900,
-          "durum": "eslesmedi",
-          "geometri_kaynagi": null,
-          "en_yakin_mesafe_m": 100.6,
-          "en_yakin_alan_benzerligi": 0.526
-        },
-        {
-          "enlem": 38.361847,
-          "boylam": 26.624532,
-          "alan_m2": 1900,
-          "durum": "eslesmedi",
-          "geometri_kaynagi": null,
-          "en_yakin_mesafe_m": 308.0,
-          "en_yakin_alan_benzerligi": 0.017
-        }
-      ]
+      "nihai_cozulemeyen_geometri_ornekleri": []
     }
   }
 }
