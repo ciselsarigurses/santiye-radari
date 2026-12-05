@@ -11,10 +11,10 @@
   "tekil_aday": 87,
   "ortusme_tekrari_elendi": 11,
   "genis_hareket_kumesi_arka_plana_alindi": 4,
-  "ana_250plus_adaya_yakin_arka_plana_alindi": 10,
-  "250plus_yakinlik_referans_toplam_saha_adayi": 613,
-  "250plus_yakinlik_referans_guncel_sentinel": 67,
-  "250plus_yakinlik_referans_dislanan_eski_veya_250alti": 546,
+  "ana_250plus_adaya_yakin_arka_plana_alindi": 12,
+  "250plus_yakinlik_referans_toplam_saha_adayi": 616,
+  "250plus_yakinlik_referans_guncel_sentinel": 71,
+  "250plus_yakinlik_referans_dislanan_eski_veya_250alti": 545,
   "yakinlik_referans_sentinel_tarihleri": [
     "04.12.2026"
   ],
