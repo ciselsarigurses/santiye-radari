@@ -6,14 +6,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.525364,
-          38.196326
+          26.525135,
+          38.196236
         ],
         "type": "Point"
       },
-      "id": "cesme:38.196326:26.525364",
+      "id": "cesme:38.196236:26.525135",
       "properties": {
-        "alan_m2": 127712,
+        "alan_m2": 118911,
         "alarm": false,
         "arka_plan": true,
         "bolge": "cesme",
@@ -30,10 +30,10 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.739,
-        "sar_cevre_degisim_tepe_db": 1.21,
+        "sar_cevre_degisim_konservatif_db": 0.287,
+        "sar_cevre_degisim_tepe_db": 1.78,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.45,
+        "sar_lokal_degisim_skor_db": 0.238,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
@@ -51,7 +51,7 @@
       },
       "id": "cesme:38.206908:26.528569",
       "properties": {
-        "alan_m2": 171016,
+        "alan_m2": 169016,
         "alarm": false,
         "arka_plan": true,
         "bolge": "cesme",
@@ -424,14 +424,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.62396,
+          26.625219,
           38.201391
         ],
         "type": "Point"
       },
-      "id": "uzunkuyu:38.201391:26.623960",
+      "id": "uzunkuyu:38.201391:26.625219",
       "properties": {
-        "alan_m2": 6175286,
+        "alan_m2": 5630890,
         "alarm": false,
         "arka_plan": true,
         "bolge": "uzunkuyu",
@@ -448,12 +448,12 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.695,
-        "sar_cevre_degisim_tepe_db": 0.889,
+        "sar_cevre_degisim_konservatif_db": 0.595,
+        "sar_cevre_degisim_tepe_db": 0.688,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.239,
-        "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
-        "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
+        "sar_lokal_degisim_skor_db": 1.215,
+        "sar_mekansal_ayrim": "LOKAL_AYRIM_DESTEKLI",
+        "sar_polarizasyon_uyumu": "CIFT_POL_ORTA",
         "temporal_durum": null,
         "yeni_tarih": "2026-12-05"
       },
@@ -462,14 +462,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.531685,
-          38.20917
+          26.532372,
+          38.209079
         ],
         "type": "Point"
       },
-      "id": "uzunkuyu:38.209170:26.531685",
+      "id": "uzunkuyu:38.209079:26.532372",
       "properties": {
-        "alan_m2": 447379,
+        "alan_m2": 426875,
         "alarm": false,
         "arka_plan": true,
         "bolge": "uzunkuyu",
@@ -486,10 +486,10 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 1.152,
-        "sar_cevre_degisim_tepe_db": 2.77,
+        "sar_cevre_degisim_konservatif_db": 0.715,
+        "sar_cevre_degisim_tepe_db": 3.004,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.159,
+        "sar_lokal_degisim_skor_db": 0.828,
         "sar_mekansal_ayrim": "TEK_POL_CEVRE_DEGISIMI",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
@@ -500,14 +500,14 @@
     {
       "geometry": {
         "coordinates": [
-          26.574502,
-          38.263801
+          26.669525,
+          38.256836
         ],
         "type": "Point"
       },
-      "id": "uzunkuyu:38.263801:26.574502",
+      "id": "uzunkuyu:38.256836:26.669525",
       "properties": {
-        "alan_m2": 482785,
+        "alan_m2": 314855,
         "alarm": false,
         "arka_plan": true,
         "bolge": "uzunkuyu",
@@ -524,10 +524,10 @@
         "saha_gorevi": false,
         "saha_oncul_gorev_id": null,
         "saha_oncul_son_tarih": null,
-        "sar_cevre_degisim_konservatif_db": 0.631,
-        "sar_cevre_degisim_tepe_db": 0.775,
+        "sar_cevre_degisim_konservatif_db": 0.164,
+        "sar_cevre_degisim_tepe_db": 0.971,
         "sar_kaynak_tipi": "BOLGESEL_RTC",
-        "sar_lokal_degisim_skor_db": 0.998,
+        "sar_lokal_degisim_skor_db": 0.565,
         "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
         "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
         "temporal_durum": null,
@@ -621,7 +621,7 @@
       },
       "id": "uzunkuyu:38.328200:26.561451",
       "properties": {
-        "alan_m2": 3863879,
+        "alan_m2": 3862679,
         "alarm": false,
         "arka_plan": true,
         "bolge": "uzunkuyu",
