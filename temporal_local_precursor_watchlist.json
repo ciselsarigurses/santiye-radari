@@ -10,6 +10,44 @@
   "amac": "15 Eylül öncesi güçlü 250-900 m² temporal-lokal ani zemin izini saklamak; sonraki bağımsız taze 250 m²+ ana adaya yalnız sıralama kanıtı sağlamak.",
   "adaylar": [
     {
+      "temporal_iz_id": "TL-20261217-38.29790-26.49606",
+      "alarm": false,
+      "saha_gorevi": false,
+      "enlem": 38.2979,
+      "boylam": 26.496058,
+      "alan_m2": 400,
+      "bolge_anahtari": "cesme",
+      "bolge": "Çeşme merkez · Alaçatı · Ilıca",
+      "mahalle": "Germiyan",
+      "ilk_guclu_tarih": "17.12.2026",
+      "son_guclu_tarih": "17.12.2026",
+      "son_guclu_sentinel_item": "S2B_T35SMC_20261217T090406_L2A",
+      "sentinel_sahneleri": [
+        "S2B_T35SMC_20261217T090406_L2A"
+      ],
+      "maks_yerellik_orani": 2.47,
+      "maks_ic_bsi_degisim": 0.1166
+    },
+    {
+      "temporal_iz_id": "TL-20261217-38.30640-26.41409",
+      "alarm": false,
+      "saha_gorevi": false,
+      "enlem": 38.306402,
+      "boylam": 26.414093,
+      "alan_m2": 300,
+      "bolge_anahtari": "cesme",
+      "bolge": "Çeşme merkez · Alaçatı · Ilıca",
+      "mahalle": "Reisdere",
+      "ilk_guclu_tarih": "17.12.2026",
+      "son_guclu_tarih": "17.12.2026",
+      "son_guclu_sentinel_item": "S2B_T35SMC_20261217T090406_L2A",
+      "sentinel_sahneleri": [
+        "S2B_T35SMC_20261217T090406_L2A"
+      ],
+      "maks_yerellik_orani": 2.1,
+      "maks_ic_bsi_degisim": 0.1149
+    },
+    {
       "temporal_iz_id": "TL-20261204-38.32494-26.30511",
       "alarm": false,
       "saha_gorevi": false,
@@ -523,6 +561,6 @@
       "maks_ic_bsi_degisim": 0.107
     }
   ],
-  "guclu_iz_sayisi": 27,
-  "guncelleme_tarihi": "2026-12-04 19:57 +0300"
+  "guclu_iz_sayisi": 29,
+  "guncelleme_tarihi": "2026-12-17 18:04 +0300"
 }
