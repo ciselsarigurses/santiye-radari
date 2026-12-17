@@ -1,5 +1,5 @@
 {
-  "olusturma": "2026-12-17 16:55 +0300",
+  "olusturma": "2026-12-17 18:17 +0300",
   "alarm": false,
   "saha_gorevi": false,
   "ana_uretim_esigi_m2": 250,
@@ -326,8 +326,8 @@
   "yakinlik_referans_sentinel_tarihleri": [
     "17.12.2026"
   ],
-  "250plus_yakinlik_referans_toplam_saha_adayi": 682,
-  "250plus_yakinlik_referans_guncel_sentinel": 68,
+  "250plus_yakinlik_referans_toplam_saha_adayi": 657,
+  "250plus_yakinlik_referans_guncel_sentinel": 43,
   "250plus_yakinlik_referans_dislanan_eski_veya_250alti": 614,
   "baglam_notu": "Spektral sınır yakınlık filtresi yalnız MİKRO taramasının güncel Sentinel tarihindeki 250+ adayları kullanır; eski açık saha backlog'u near-miss MİKRO sinyalini bastırmaz. Alarm/görev/250 m² eşiği değişmez."
 }
