@@ -1,6 +1,6 @@
 {
-  "rapor_tarihi": "2026-12-16",
-  "olusturma": "2026-12-16 21:47 +03",
+  "rapor_tarihi": "2026-12-17",
+  "olusturma": "2026-12-17 16:51 +03",
   "alarm": false,
   "saha_gorevi": false,
   "ana_uretim_esigi_m2": 250,
@@ -9,140 +9,27 @@
   "bolgeler": {
     "cesme": {
       "bolge": "Çeşme merkez · Alaçatı · Ilıca",
-      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "son_item": "S2B_T35SMC_20261217T090406_L2A",
       "durum": "ok",
       "ebeveynler": [
         {
-          "ebeveyn_enlem": 38.314723,
-          "ebeveyn_boylam": 26.398868,
-          "sekiz_komsu_alan_m2": 802877,
+          "ebeveyn_enlem": 38.294644,
+          "ebeveyn_boylam": 26.50659,
+          "sekiz_komsu_alan_m2": 10301,
           "dort_komsu_alt_aday_sayisi": 2,
           "alt_adaylar": [
             {
-              "enlem": 38.31201,
-              "boylam": 26.395892,
-              "alan_m2": 1600,
-              "piksel_sayisi": 16,
+              "enlem": 38.294644,
+              "boylam": 26.506704,
+              "alan_m2": 9001,
+              "piksel_sayisi": 90,
               "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
             },
             {
-              "enlem": 38.31807,
-              "boylam": 26.40402,
+              "enlem": 38.29401,
+              "boylam": 26.506017,
               "alan_m2": 1200,
               "piksel_sayisi": 12,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.352712,
-          "ebeveyn_boylam": 26.462402,
-          "sekiz_komsu_alan_m2": 457144,
-          "dort_komsu_alt_aday_sayisi": 4,
-          "alt_adaylar": [
-            {
-              "enlem": 38.35244,
-              "boylam": 26.457823,
-              "alan_m2": 8001,
-              "piksel_sayisi": 80,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.351355,
-              "boylam": 26.462402,
-              "alan_m2": 1300,
-              "piksel_sayisi": 13,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.349998,
-              "boylam": 26.456907,
-              "alan_m2": 1200,
-              "piksel_sayisi": 12,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.351807,
-              "boylam": 26.457823,
-              "alan_m2": 1000,
-              "piksel_sayisi": 10,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.344933,
-          "ebeveyn_boylam": 26.385475,
-          "sekiz_komsu_alan_m2": 53605,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.346199,
-              "boylam": 26.384101,
-              "alan_m2": 3400,
-              "piksel_sayisi": 34,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.343486,
-              "boylam": 26.385818,
-              "alan_m2": 1100,
-              "piksel_sayisi": 11,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.408609,
-          "ebeveyn_boylam": 26.483008,
-          "sekiz_komsu_alan_m2": 18702,
-          "dort_komsu_alt_aday_sayisi": 3,
-          "alt_adaylar": [
-            {
-              "enlem": 38.408609,
-              "boylam": 26.483466,
-              "alan_m2": 9401,
-              "piksel_sayisi": 94,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.408428,
-              "boylam": 26.482893,
-              "alan_m2": 7601,
-              "piksel_sayisi": 76,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.410237,
-              "boylam": 26.482092,
-              "alan_m2": 1700,
-              "piksel_sayisi": 17,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.343576,
-          "ebeveyn_boylam": 26.503384,
-          "sekiz_komsu_alan_m2": 13701,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.343757,
-              "boylam": 26.503728,
-              "alan_m2": 8501,
-              "piksel_sayisi": 85,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.342853,
-              "boylam": 26.502812,
-              "alan_m2": 5200,
-              "piksel_sayisi": 52,
               "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
             }
           ],
@@ -151,14 +38,21 @@
         {
           "ebeveyn_enlem": 38.353345,
           "ebeveyn_boylam": 26.300648,
-          "sekiz_komsu_alan_m2": 8701,
-          "dort_komsu_alt_aday_sayisi": 2,
+          "sekiz_komsu_alan_m2": 8001,
+          "dort_komsu_alt_aday_sayisi": 3,
           "alt_adaylar": [
             {
-              "enlem": 38.353435,
-              "boylam": 26.300648,
-              "alan_m2": 7701,
-              "piksel_sayisi": 77,
+              "enlem": 38.353254,
+              "boylam": 26.300992,
+              "alan_m2": 5401,
+              "piksel_sayisi": 54,
+              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
+            },
+            {
+              "enlem": 38.353707,
+              "boylam": 26.299847,
+              "alan_m2": 1600,
+              "piksel_sayisi": 16,
               "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
             },
             {
@@ -170,752 +64,28 @@
             }
           ],
           "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.284061,
-          "ebeveyn_boylam": 26.509223,
-          "sekiz_komsu_alan_m2": 8301,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.283971,
-              "boylam": 26.508765,
-              "alan_m2": 4700,
-              "piksel_sayisi": 47,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.284061,
-              "boylam": 26.510367,
-              "alan_m2": 2500,
-              "piksel_sayisi": 25,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.367364,
-          "ebeveyn_boylam": 26.489991,
-          "sekiz_komsu_alan_m2": 7301,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.367636,
-              "boylam": 26.489876,
-              "alan_m2": 4100,
-              "piksel_sayisi": 41,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.367003,
-              "boylam": 26.490334,
-              "alan_m2": 3200,
-              "piksel_sayisi": 32,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.404539,
-          "ebeveyn_boylam": 26.482206,
-          "sekiz_komsu_alan_m2": 7301,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.404539,
-              "boylam": 26.481863,
-              "alan_m2": 5000,
-              "piksel_sayisi": 50,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.404539,
-              "boylam": 26.482435,
-              "alan_m2": 2300,
-              "piksel_sayisi": 23,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.353254,
-          "ebeveyn_boylam": 26.456564,
-          "sekiz_komsu_alan_m2": 7101,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.353345,
-              "boylam": 26.456335,
-              "alan_m2": 5901,
-              "piksel_sayisi": 59,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.353073,
-              "boylam": 26.457251,
-              "alan_m2": 1200,
-              "piksel_sayisi": 12,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.366008,
-          "ebeveyn_boylam": 26.51426,
-          "sekiz_komsu_alan_m2": 5000,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.365917,
-              "boylam": 26.514145,
-              "alan_m2": 3100,
-              "piksel_sayisi": 31,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.366098,
-              "boylam": 26.514603,
-              "alan_m2": 1800,
-              "piksel_sayisi": 18,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.354792,
-          "ebeveyn_boylam": 26.458281,
-          "sekiz_komsu_alan_m2": 4700,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.354882,
-              "boylam": 26.458281,
-              "alan_m2": 3400,
-              "piksel_sayisi": 34,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.354521,
-              "boylam": 26.458167,
-              "alan_m2": 1200,
-              "piksel_sayisi": 12,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.323497,
-          "ebeveyn_boylam": 26.506246,
-          "sekiz_komsu_alan_m2": 2800,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.323587,
-              "boylam": 26.506361,
-              "alan_m2": 2000,
-              "piksel_sayisi": 20,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.323316,
-              "boylam": 26.505788,
-              "alan_m2": 800,
-              "piksel_sayisi": 8,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.268414,
-          "ebeveyn_boylam": 26.306486,
-          "sekiz_komsu_alan_m2": 800,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.268323,
-              "boylam": 26.306257,
-              "alan_m2": 400,
-              "piksel_sayisi": 4,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.268504,
-              "boylam": 26.306486,
-              "alan_m2": 400,
-              "piksel_sayisi": 4,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
         }
       ],
-      "latest_item": "S2A_T35SMC_20261204T090418_L2A",
-      "diyagonal_birlesmis_ebeveyn": 14,
-      "alt_kume_koordinat_sayisi": 31
+      "latest_item": "S2B_T35SMC_20261217T090406_L2A",
+      "diyagonal_birlesmis_ebeveyn": 2,
+      "alt_kume_koordinat_sayisi": 5
     },
     "uzunkuyu": {
       "bolge": "Uzunkuyu · Germiyan · Ildır · Gülbahçe",
-      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "son_item": "S2B_T35SMC_20261217T090406_L2A",
       "durum": "ok",
       "ebeveynler": [
         {
-          "ebeveyn_enlem": 38.392419,
-          "ebeveyn_boylam": 26.563741,
-          "sekiz_komsu_alan_m2": 5676698,
+          "ebeveyn_enlem": 38.340501,
+          "ebeveyn_boylam": 26.544965,
+          "sekiz_komsu_alan_m2": 10702,
           "dort_komsu_alt_aday_sayisi": 2,
           "alt_adaylar": [
             {
-              "enlem": 38.42706,
-              "boylam": 26.546797,
-              "alan_m2": 9202,
-              "piksel_sayisi": 92,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.395946,
-              "boylam": 26.568549,
-              "alan_m2": 1600,
-              "piksel_sayisi": 16,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.294644,
-          "ebeveyn_boylam": 26.575304,
-          "sekiz_komsu_alan_m2": 5491265,
-          "dort_komsu_alt_aday_sayisi": 10,
-          "alt_adaylar": [
-            {
-              "enlem": 38.281348,
-              "boylam": 26.58057,
-              "alan_m2": 6701,
-              "piksel_sayisi": 67,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.298985,
-              "boylam": 26.575647,
-              "alan_m2": 6301,
-              "piksel_sayisi": 63,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.297809,
-              "boylam": 26.551147,
-              "alan_m2": 3701,
-              "piksel_sayisi": 37,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.307035,
-              "boylam": 26.58286,
-              "alan_m2": 2000,
-              "piksel_sayisi": 20,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.281167,
-              "boylam": 26.579425,
-              "alan_m2": 1400,
-              "piksel_sayisi": 14,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.283157,
-              "boylam": 26.565114,
-              "alan_m2": 1400,
-              "piksel_sayisi": 14,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.285689,
-              "boylam": 26.56397,
-              "alan_m2": 1200,
-              "piksel_sayisi": 12,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.290031,
-              "boylam": 26.576563,
-              "alan_m2": 800,
-              "piksel_sayisi": 8,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.293739,
-              "boylam": 26.588011,
-              "alan_m2": 800,
-              "piksel_sayisi": 8,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.304503,
-              "boylam": 26.576563,
-              "alan_m2": 800,
-              "piksel_sayisi": 8,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.352712,
-          "ebeveyn_boylam": 26.462422,
-          "sekiz_komsu_alan_m2": 461481,
-          "dort_komsu_alt_aday_sayisi": 3,
-          "alt_adaylar": [
-            {
-              "enlem": 38.35244,
-              "boylam": 26.457842,
-              "alan_m2": 7801,
-              "piksel_sayisi": 78,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.356782,
-              "boylam": 26.466429,
-              "alan_m2": 1800,
-              "piksel_sayisi": 18,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.349998,
-              "boylam": 26.456926,
-              "alan_m2": 1200,
-              "piksel_sayisi": 12,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.360219,
-          "ebeveyn_boylam": 26.609993,
-          "sekiz_komsu_alan_m2": 149926,
-          "dort_komsu_alt_aday_sayisi": 3,
-          "alt_adaylar": [
-            {
-              "enlem": 38.3604,
-              "boylam": 26.607359,
-              "alan_m2": 1300,
-              "piksel_sayisi": 13,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.359495,
-              "boylam": 26.609993,
-              "alan_m2": 1200,
-              "piksel_sayisi": 12,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.363023,
-              "boylam": 26.616175,
-              "alan_m2": 1200,
-              "piksel_sayisi": 12,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.343938,
-          "ebeveyn_boylam": 26.539584,
-          "sekiz_komsu_alan_m2": 48308,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.343305,
-              "boylam": 26.538897,
-              "alan_m2": 2400,
-              "piksel_sayisi": 24,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.346109,
-              "boylam": 26.541531,
-              "alan_m2": 1300,
-              "piksel_sayisi": 13,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.408518,
-          "ebeveyn_boylam": 26.482914,
-          "sekiz_komsu_alan_m2": 23904,
-          "dort_komsu_alt_aday_sayisi": 4,
-          "alt_adaylar": [
-            {
-              "enlem": 38.408518,
-              "boylam": 26.483487,
-              "alan_m2": 9202,
-              "piksel_sayisi": 92,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.408518,
-              "boylam": 26.4828,
-              "alan_m2": 7601,
-              "piksel_sayisi": 76,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.408247,
-              "boylam": 26.482342,
-              "alan_m2": 4901,
-              "piksel_sayisi": 49,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.410237,
-              "boylam": 26.481999,
-              "alan_m2": 1800,
-              "piksel_sayisi": 18,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.294734,
-          "ebeveyn_boylam": 26.678569,
-          "sekiz_komsu_alan_m2": 16403,
-          "dort_komsu_alt_aday_sayisi": 4,
-          "alt_adaylar": [
-            {
-              "enlem": 38.295367,
-              "boylam": 26.679027,
-              "alan_m2": 7901,
-              "piksel_sayisi": 79,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.294101,
-              "boylam": 26.677882,
-              "alan_m2": 4201,
-              "piksel_sayisi": 42,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.294463,
-              "boylam": 26.678912,
-              "alan_m2": 2500,
-              "piksel_sayisi": 25,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.293468,
-              "boylam": 26.67731,
-              "alan_m2": 1100,
-              "piksel_sayisi": 11,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.302332,
-          "ebeveyn_boylam": 26.568892,
-          "sekiz_komsu_alan_m2": 15803,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.301789,
-              "boylam": 26.568206,
-              "alan_m2": 1300,
-              "piksel_sayisi": 13,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.301427,
-              "boylam": 26.568778,
-              "alan_m2": 1000,
-              "piksel_sayisi": 10,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.343576,
-          "ebeveyn_boylam": 26.503293,
-          "sekiz_komsu_alan_m2": 13602,
-          "dort_komsu_alt_aday_sayisi": 3,
-          "alt_adaylar": [
-            {
-              "enlem": 38.343667,
-              "boylam": 26.503636,
-              "alan_m2": 9202,
-              "piksel_sayisi": 92,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.342672,
-              "boylam": 26.502606,
-              "alan_m2": 3501,
-              "piksel_sayisi": 35,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.343034,
-              "boylam": 26.503178,
-              "alan_m2": 800,
-              "piksel_sayisi": 8,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.361576,
-          "ebeveyn_boylam": 26.539126,
-          "sekiz_komsu_alan_m2": 13502,
-          "dort_komsu_alt_aday_sayisi": 3,
-          "alt_adaylar": [
-            {
-              "enlem": 38.361666,
-              "boylam": 26.539126,
-              "alan_m2": 9802,
-              "piksel_sayisi": 98,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.360762,
-              "boylam": 26.53947,
-              "alan_m2": 2800,
-              "piksel_sayisi": 28,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.362028,
-              "boylam": 26.53844,
-              "alan_m2": 900,
-              "piksel_sayisi": 9,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.228707,
-          "ebeveyn_boylam": 26.672616,
-          "sekiz_komsu_alan_m2": 13002,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.228526,
-              "boylam": 26.672158,
-              "alan_m2": 7501,
-              "piksel_sayisi": 75,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.228797,
-              "boylam": 26.673303,
-              "alan_m2": 5501,
-              "piksel_sayisi": 55,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.30188,
-          "ebeveyn_boylam": 26.549201,
-          "sekiz_komsu_alan_m2": 8702,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.30188,
-              "boylam": 26.549316,
-              "alan_m2": 7901,
-              "piksel_sayisi": 79,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.302332,
-              "boylam": 26.548629,
-              "alan_m2": 800,
-              "piksel_sayisi": 8,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.338421,
-          "ebeveyn_boylam": 26.533631,
-          "sekiz_komsu_alan_m2": 8602,
-          "dort_komsu_alt_aday_sayisi": 3,
-          "alt_adaylar": [
-            {
-              "enlem": 38.338421,
-              "boylam": 26.533631,
-              "alan_m2": 7101,
-              "piksel_sayisi": 71,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.338692,
-              "boylam": 26.532486,
-              "alan_m2": 700,
-              "piksel_sayisi": 7,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.338511,
-              "boylam": 26.535348,
-              "alan_m2": 600,
-              "piksel_sayisi": 6,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.284061,
-          "ebeveyn_boylam": 26.509246,
-          "sekiz_komsu_alan_m2": 8501,
-          "dort_komsu_alt_aday_sayisi": 3,
-          "alt_adaylar": [
-            {
-              "enlem": 38.283971,
-              "boylam": 26.508788,
-              "alan_m2": 4901,
-              "piksel_sayisi": 49,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.284061,
-              "boylam": 26.510162,
-              "alan_m2": 1700,
-              "piksel_sayisi": 17,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.28388,
-              "boylam": 26.510734,
-              "alan_m2": 800,
-              "piksel_sayisi": 8,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.367364,
-          "ebeveyn_boylam": 26.490012,
-          "sekiz_komsu_alan_m2": 7401,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.367636,
-              "boylam": 26.489898,
-              "alan_m2": 4101,
-              "piksel_sayisi": 41,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.367003,
-              "boylam": 26.490241,
-              "alan_m2": 3301,
-              "piksel_sayisi": 33,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.353254,
-          "ebeveyn_boylam": 26.456468,
-          "sekiz_komsu_alan_m2": 6901,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.353254,
-              "boylam": 26.456354,
-              "alan_m2": 5701,
-              "piksel_sayisi": 57,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.353073,
-              "boylam": 26.45727,
-              "alan_m2": 1200,
-              "piksel_sayisi": 12,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.319969,
-          "ebeveyn_boylam": 26.624074,
-          "sekiz_komsu_alan_m2": 6801,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.319879,
-              "boylam": 26.623616,
-              "alan_m2": 3401,
-              "piksel_sayisi": 34,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.319969,
-              "boylam": 26.624532,
-              "alan_m2": 3401,
-              "piksel_sayisi": 34,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.335798,
-          "ebeveyn_boylam": 26.547942,
-          "sekiz_komsu_alan_m2": 6501,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.335707,
-              "boylam": 26.548171,
-              "alan_m2": 5001,
-              "piksel_sayisi": 50,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            },
-            {
-              "enlem": 38.336069,
-              "boylam": 26.547369,
-              "alan_m2": 1400,
-              "piksel_sayisi": 14,
-              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
-            }
-          ],
-          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
-        },
-        {
-          "ebeveyn_enlem": 38.340682,
-          "ebeveyn_boylam": 26.544507,
-          "sekiz_komsu_alan_m2": 5601,
-          "dort_komsu_alt_aday_sayisi": 2,
-          "alt_adaylar": [
-            {
-              "enlem": 38.340592,
-              "boylam": 26.544736,
-              "alan_m2": 4401,
-              "piksel_sayisi": 44,
+              "enlem": 38.340411,
+              "boylam": 26.54508,
+              "alan_m2": 9502,
+              "piksel_sayisi": 95,
               "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
             },
             {
@@ -929,90 +99,113 @@
           "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
         },
         {
-          "ebeveyn_enlem": 38.391876,
-          "ebeveyn_boylam": 26.497339,
-          "sekiz_komsu_alan_m2": 4301,
+          "ebeveyn_enlem": 38.294644,
+          "ebeveyn_boylam": 26.506727,
+          "sekiz_komsu_alan_m2": 10602,
           "dort_komsu_alt_aday_sayisi": 2,
           "alt_adaylar": [
             {
-              "enlem": 38.391695,
-              "boylam": 26.497225,
-              "alan_m2": 3401,
-              "piksel_sayisi": 34,
+              "enlem": 38.294644,
+              "boylam": 26.506727,
+              "alan_m2": 9402,
+              "piksel_sayisi": 94,
               "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
             },
             {
-              "enlem": 38.392419,
-              "boylam": 26.497225,
-              "alan_m2": 900,
-              "piksel_sayisi": 9,
+              "enlem": 38.29401,
+              "boylam": 26.50604,
+              "alan_m2": 1200,
+              "piksel_sayisi": 12,
               "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
             }
           ],
           "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
         },
         {
-          "ebeveyn_enlem": 38.359224,
-          "ebeveyn_boylam": 26.518061,
-          "sekiz_komsu_alan_m2": 4101,
+          "ebeveyn_enlem": 38.329285,
+          "ebeveyn_boylam": 26.561451,
+          "sekiz_komsu_alan_m2": 8702,
           "dort_komsu_alt_aday_sayisi": 2,
           "alt_adaylar": [
             {
-              "enlem": 38.359224,
-              "boylam": 26.518061,
-              "alan_m2": 3201,
-              "piksel_sayisi": 32,
+              "enlem": 38.328833,
+              "boylam": 26.560764,
+              "alan_m2": 3901,
+              "piksel_sayisi": 39,
               "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
             },
             {
-              "enlem": 38.359586,
-              "boylam": 26.518634,
-              "alan_m2": 900,
-              "piksel_sayisi": 9,
+              "enlem": 38.329557,
+              "boylam": 26.56168,
+              "alan_m2": 3601,
+              "piksel_sayisi": 36,
               "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
             }
           ],
           "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
         },
         {
-          "ebeveyn_enlem": 38.381927,
-          "ebeveyn_boylam": 26.676508,
-          "sekiz_komsu_alan_m2": 3901,
+          "ebeveyn_enlem": 38.331456,
+          "ebeveyn_boylam": 26.552865,
+          "sekiz_komsu_alan_m2": 4201,
           "dort_komsu_alt_aday_sayisi": 2,
           "alt_adaylar": [
             {
-              "enlem": 38.382107,
-              "boylam": 26.676508,
-              "alan_m2": 2000,
-              "piksel_sayisi": 20,
+              "enlem": 38.331275,
+              "boylam": 26.552865,
+              "alan_m2": 2400,
+              "piksel_sayisi": 24,
               "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
             },
             {
-              "enlem": 38.381474,
-              "boylam": 26.676852,
-              "alan_m2": 1400,
-              "piksel_sayisi": 14,
+              "enlem": 38.331818,
+              "boylam": 26.552979,
+              "alan_m2": 1700,
+              "piksel_sayisi": 17,
               "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
             }
           ],
           "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
         },
         {
-          "ebeveyn_enlem": 38.323497,
-          "ebeveyn_boylam": 26.506155,
+          "ebeveyn_enlem": 38.332542,
+          "ebeveyn_boylam": 26.554467,
+          "sekiz_komsu_alan_m2": 4001,
+          "dort_komsu_alt_aday_sayisi": 2,
+          "alt_adaylar": [
+            {
+              "enlem": 38.33227,
+              "boylam": 26.554238,
+              "alan_m2": 2100,
+              "piksel_sayisi": 21,
+              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
+            },
+            {
+              "enlem": 38.332994,
+              "boylam": 26.554696,
+              "alan_m2": 1700,
+              "piksel_sayisi": 17,
+              "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
+            }
+          ],
+          "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
+        },
+        {
+          "ebeveyn_enlem": 38.314181,
+          "ebeveyn_boylam": 26.572098,
           "sekiz_komsu_alan_m2": 2800,
           "dort_komsu_alt_aday_sayisi": 2,
           "alt_adaylar": [
             {
-              "enlem": 38.323497,
-              "boylam": 26.506384,
+              "enlem": 38.31409,
+              "boylam": 26.572098,
               "alan_m2": 2000,
               "piksel_sayisi": 20,
               "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
             },
             {
-              "enlem": 38.323316,
-              "boylam": 26.505811,
+              "enlem": 38.314542,
+              "boylam": 26.572327,
               "alan_m2": 800,
               "piksel_sayisi": 8,
               "koordinat_tipi": "4-komsu_degisim_pikseli_temsil_noktasi"
@@ -1021,9 +214,9 @@
           "geometri_nedeni": "yalniz_kose_temasi_8_komsuda_birlestiriyor"
         }
       ],
-      "latest_item": "S2A_T35SMC_20261204T090418_L2A",
-      "diyagonal_birlesmis_ebeveyn": 23,
-      "alt_kume_koordinat_sayisi": 64
+      "latest_item": "S2B_T35SMC_20261217T090406_L2A",
+      "diyagonal_birlesmis_ebeveyn": 6,
+      "alt_kume_koordinat_sayisi": 12
     }
   }
 }

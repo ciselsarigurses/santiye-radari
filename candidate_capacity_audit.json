@@ -1,6 +1,6 @@
 {
-  "rapor_tarihi": "2026-12-16",
-  "olusturma": "2026-12-16 21:46 +03",
+  "rapor_tarihi": "2026-12-17",
+  "olusturma": "2026-12-17 16:50 +03",
   "amac": "24 aday tavanının ve 8-komşu piksel geometrisinin 250 m²+ geçerli Sentinel kümelerini gizleyip gizlemediğini ölçmek; bu dosya alarm veya saha görevi üretmez.",
   "diagnostik_santiye_olcegi_m2": [
     800,
@@ -10,20 +10,20 @@
   "bolgeler": {
     "cesme": {
       "bolge": "Çeşme merkez · Alaçatı · Ilıca",
-      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "son_item": "S2B_T35SMC_20261217T090406_L2A",
       "durum": "ok",
-      "latest_item": "S2A_T35SMC_20261204T090418_L2A",
+      "latest_item": "S2B_T35SMC_20261217T090406_L2A",
       "aday_tavani": 24,
-      "ham_uygun_aday": 495,
+      "ham_uygun_aday": 203,
       "tavan_sonrasi_aday": 24,
-      "raporda_kalan_aday": 21,
-      "tavan_disinda_kalan": 471,
-      "ham_secimden_farkli": 17,
+      "raporda_kalan_aday": 32,
+      "tavan_disinda_kalan": 179,
+      "ham_secimden_farkli": 11,
       "tavana_ulasti": true,
       "ham_olcek_dagilimi": {
-        "kucuk_250_800": 19,
-        "santiye_olcegi_800_10000": 384,
-        "genis_10000_ustu": 92
+        "kucuk_250_800": 9,
+        "santiye_olcegi_800_10000": 175,
+        "genis_10000_ustu": 19
       },
       "tavan_sonrasi_olcek_dagilimi": {
         "kucuk_250_800": 8,
@@ -32,78 +32,46 @@
       },
       "raporda_olcek_dagilimi": {
         "kucuk_250_800": 8,
-        "santiye_olcegi_800_10000": 6,
-        "genis_10000_ustu": 7
+        "santiye_olcegi_800_10000": 16,
+        "genis_10000_ustu": 8
       },
       "tavan_disinda_olcek_dagilimi": {
-        "kucuk_250_800": 11,
-        "santiye_olcegi_800_10000": 384,
-        "genis_10000_ustu": 76
+        "kucuk_250_800": 1,
+        "santiye_olcegi_800_10000": 175,
+        "genis_10000_ustu": 3
       },
       "ham_secimden_farkli_olcek_dagilimi": {
-        "kucuk_250_800": 3,
+        "kucuk_250_800": 1,
         "santiye_olcegi_800_10000": 0,
-        "genis_10000_ustu": 14
+        "genis_10000_ustu": 10
       },
       "baglanti_geometrisi": {
-        "sekiz_komsu_gecerli_aday": 495,
-        "dort_komsu_gecerli_aday": 522,
-        "diyagonal_birlesmis_ebeveyn": 22,
-        "ayrisan_kucuk_250_800": 3,
-        "ayrisan_santiye_olcegi_800_10000": 35,
-        "genis_ebeveynden_ayrisan_250_10000": 20,
+        "sekiz_komsu_gecerli_aday": 203,
+        "dort_komsu_gecerli_aday": 205,
+        "diyagonal_birlesmis_ebeveyn": 2,
+        "ayrisan_kucuk_250_800": 0,
+        "ayrisan_santiye_olcegi_800_10000": 5,
+        "genis_ebeveynden_ayrisan_250_10000": 2,
         "ornekler": [
           {
-            "enlem": 38.408609,
-            "boylam": 26.483008,
-            "sekiz_komsu_alan_m2": 18702,
+            "enlem": 38.353345,
+            "boylam": 26.300648,
+            "sekiz_komsu_alan_m2": 8001,
             "dort_komsu_alt_aday_sayisi": 3,
             "dort_komsu_alt_alanlar_m2": [
-              1700,
-              7601,
-              9401
+              1000,
+              1600,
+              5401
             ]
           },
           {
-            "enlem": 38.404539,
-            "boylam": 26.482206,
-            "sekiz_komsu_alan_m2": 7301,
+            "enlem": 38.294644,
+            "boylam": 26.50659,
+            "sekiz_komsu_alan_m2": 10301,
             "dort_komsu_alt_aday_sayisi": 2,
-            "dort_komsu_alt_alanlar_m2": [
-              2300,
-              5000
-            ]
-          },
-          {
-            "enlem": 38.3765,
-            "boylam": 26.492624,
-            "sekiz_komsu_alan_m2": 1547948,
-            "dort_komsu_alt_aday_sayisi": 3,
             "dort_komsu_alt_alanlar_m2": [
               1200,
-              47305,
-              1498443
-            ]
-          },
-          {
-            "enlem": 38.367364,
-            "boylam": 26.489991,
-            "sekiz_komsu_alan_m2": 7301,
-            "dort_komsu_alt_aday_sayisi": 2,
-            "dort_komsu_alt_alanlar_m2": [
-              3200,
-              4100
-            ]
-          },
-          {
-            "enlem": 38.361576,
-            "boylam": 26.475567,
-            "sekiz_komsu_alan_m2": 405239,
-            "dort_komsu_alt_aday_sayisi": 3,
-            "dort_komsu_alt_alanlar_m2": [
-              2000,
-              10701,
-              392037
+              9001
             ]
           }
         ],
@@ -112,101 +80,98 @@
     },
     "uzunkuyu": {
       "bolge": "Uzunkuyu · Germiyan · Ildır · Gülbahçe",
-      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "son_item": "S2B_T35SMC_20261217T090406_L2A",
       "durum": "ok",
-      "latest_item": "S2A_T35SMC_20261204T090418_L2A",
+      "latest_item": "S2B_T35SMC_20261217T090406_L2A",
       "aday_tavani": 24,
-      "ham_uygun_aday": 630,
+      "ham_uygun_aday": 225,
       "tavan_sonrasi_aday": 24,
-      "raporda_kalan_aday": 23,
-      "tavan_disinda_kalan": 606,
-      "ham_secimden_farkli": 17,
+      "raporda_kalan_aday": 36,
+      "tavan_disinda_kalan": 201,
+      "ham_secimden_farkli": 18,
       "tavana_ulasti": true,
       "ham_olcek_dagilimi": {
-        "kucuk_250_800": 7,
-        "santiye_olcegi_800_10000": 447,
-        "genis_10000_ustu": 176
+        "kucuk_250_800": 3,
+        "santiye_olcegi_800_10000": 170,
+        "genis_10000_ustu": 52
       },
       "tavan_sonrasi_olcek_dagilimi": {
-        "kucuk_250_800": 7,
+        "kucuk_250_800": 3,
         "santiye_olcegi_800_10000": 0,
-        "genis_10000_ustu": 17
+        "genis_10000_ustu": 21
       },
       "raporda_olcek_dagilimi": {
-        "kucuk_250_800": 6,
-        "santiye_olcegi_800_10000": 6,
-        "genis_10000_ustu": 11
+        "kucuk_250_800": 3,
+        "santiye_olcegi_800_10000": 11,
+        "genis_10000_ustu": 22
       },
       "tavan_disinda_olcek_dagilimi": {
         "kucuk_250_800": 0,
-        "santiye_olcegi_800_10000": 447,
-        "genis_10000_ustu": 159
+        "santiye_olcegi_800_10000": 170,
+        "genis_10000_ustu": 31
       },
       "ham_secimden_farkli_olcek_dagilimi": {
-        "kucuk_250_800": 1,
+        "kucuk_250_800": 0,
         "santiye_olcegi_800_10000": 0,
-        "genis_10000_ustu": 16
+        "genis_10000_ustu": 18
       },
       "baglanti_geometrisi": {
-        "sekiz_komsu_gecerli_aday": 630,
-        "dort_komsu_gecerli_aday": 699,
-        "diyagonal_birlesmis_ebeveyn": 47,
-        "ayrisan_kucuk_250_800": 4,
-        "ayrisan_santiye_olcegi_800_10000": 81,
-        "genis_ebeveynden_ayrisan_250_10000": 59,
+        "sekiz_komsu_gecerli_aday": 225,
+        "dort_komsu_gecerli_aday": 239,
+        "diyagonal_birlesmis_ebeveyn": 14,
+        "ayrisan_kucuk_250_800": 0,
+        "ayrisan_santiye_olcegi_800_10000": 18,
+        "genis_ebeveynden_ayrisan_250_10000": 10,
         "ornekler": [
           {
-            "enlem": 38.392419,
-            "boylam": 26.563741,
-            "sekiz_komsu_alan_m2": 5676698,
-            "dort_komsu_alt_aday_sayisi": 4,
-            "dort_komsu_alt_alanlar_m2": [
-              1600,
-              9202,
-              321557,
-              5341139
-            ]
-          },
-          {
-            "enlem": 38.425251,
-            "boylam": 26.554582,
-            "sekiz_komsu_alan_m2": 44608,
+            "enlem": 38.348551,
+            "boylam": 26.541302,
+            "sekiz_komsu_alan_m2": 13002,
             "dort_komsu_alt_aday_sayisi": 2,
             "dort_komsu_alt_alanlar_m2": [
-              6401,
-              38207
+              800,
+              12202
             ]
           },
           {
-            "enlem": 38.408518,
-            "boylam": 26.482914,
-            "sekiz_komsu_alan_m2": 23904,
-            "dort_komsu_alt_aday_sayisi": 4,
-            "dort_komsu_alt_alanlar_m2": [
-              1800,
-              4901,
-              7601,
-              9202
-            ]
-          },
-          {
-            "enlem": 38.397846,
-            "boylam": 26.619495,
-            "sekiz_komsu_alan_m2": 29405,
+            "enlem": 38.346923,
+            "boylam": 26.530884,
+            "sekiz_komsu_alan_m2": 25104,
             "dort_komsu_alt_aday_sayisi": 2,
             "dort_komsu_alt_alanlar_m2": [
-              1600,
-              27805
+              1500,
+              23504
             ]
           },
           {
-            "enlem": 38.391876,
-            "boylam": 26.497339,
-            "sekiz_komsu_alan_m2": 4301,
+            "enlem": 38.343757,
+            "boylam": 26.539355,
+            "sekiz_komsu_alan_m2": 45008,
+            "dort_komsu_alt_aday_sayisi": 3,
+            "dort_komsu_alt_alanlar_m2": [
+              2400,
+              20704,
+              21204
+            ]
+          },
+          {
+            "enlem": 38.340501,
+            "boylam": 26.544965,
+            "sekiz_komsu_alan_m2": 10702,
             "dort_komsu_alt_aday_sayisi": 2,
             "dort_komsu_alt_alanlar_m2": [
-              900,
-              3401
+              1200,
+              9502
+            ]
+          },
+          {
+            "enlem": 38.338602,
+            "boylam": 26.53386,
+            "sekiz_komsu_alan_m2": 16803,
+            "dort_komsu_alt_aday_sayisi": 2,
+            "dort_komsu_alt_alanlar_m2": [
+              800,
+              16003
             ]
           }
         ],
