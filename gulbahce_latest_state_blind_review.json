@@ -6,52 +6,73 @@
     150,
     249
   ],
-  "durum": "ok",
+  "durum": "veri_tarihi_uyusmuyor",
   "amac": "Gülbahçe 2 km operasyon alanında yalnız EN YENİ Sentinel SCL sahnesinde kalite nedeniyle görülemeyen pikselleri, son açık tarihlerde SCL=4/5 ile bağımsız olarak kara olduğu kanıtlanmış yüzeylerde ölçmek; iki-sahne temporal körlüğünü güncel-sahne körlüğüyle karıştırmamak.",
-  "kaynak_son_tarih": "04.12.2026",
-  "kaynak_son_item": "S2A_T35SMC_20261204T090418_L2A",
+  "kaynak_son_tarih": "17.12.2026",
+  "kaynak_son_item": "S2B_T35SMC_20261217T090406_L2A",
   "coverage_son_tarih": "04.12.2026",
   "coverage_son_item": "S2A_T35SMC_20261204T090418_L2A",
-  "ayni_sentinel_sahnesi": true,
-  "kara_referans_sahne_sayisi": 5,
+  "ayni_sentinel_sahnesi": false,
+  "kara_referans_sahne_sayisi": 6,
   "kara_referans_tarihleri": [
+    "04.12.2026",
     "24.11.2026",
     "14.11.2026",
     "07.11.2026",
     "23.10.2026",
     "18.10.2026"
   ],
-  "ikili_sahne_korlugu_250plus_diagnostik": 1,
+  "ikili_sahne_korlugu_250plus_diagnostik": 0,
   "guncel_sahne_mikro_kor_150_249": 0,
   "guncel_sahne_kor_250_6500": 1,
-  "guncel_sahne_kor_6500ustu": 0,
-  "secilen_devriye_eslesen_kor_kume": 1,
-  "secilen_devriye_guncel_korlugu_kapsiyor": true,
+  "guncel_sahne_kor_6500ustu": 1,
+  "secilen_devriye_eslesen_kor_kume": 0,
+  "secilen_devriye_guncel_korlugu_kapsiyor": false,
   "guncel_sahne_mikro_kor_kumeleri": [],
   "guncel_sahne_kor_kumeleri": [
     {
-      "enlem": 38.34231,
-      "boylam": 26.642392,
+      "enlem": 38.33833,
+      "boylam": 26.648116,
       "alan_m2": 400,
       "neden": "BULUT",
       "yuzey_kaniti": "TARIHSEL_KARA",
       "alarm": false,
       "saha_gorevi": false,
-      "secilen_devriyeye_mesafe_m": 0,
-      "secilen_devriye_kapsiyor": true,
+      "secilen_devriyeye_mesafe_m": null,
+      "secilen_devriye_kapsiyor": false,
       "secilen_devriyeye_yakin_ek_kontrol": false
     }
   ],
-  "guncel_sahne_buyuk_kor_kumeleri": [],
+  "guncel_sahne_buyuk_kor_kumeleri": [
+    {
+      "enlem": 38.324401,
+      "boylam": 26.625791,
+      "alan_m2": 9602,
+      "neden": "GOLGE",
+      "yuzey_kaniti": "TARIHSEL_KARA",
+      "alarm": false,
+      "saha_gorevi": false
+    }
+  ],
   "tarihsel_su_kalite_kor_150plus": 0,
-  "cozulmemis_yuzey_kalite_kor_150plus": 0,
-  "tarihsel_kara_guncel_su_150plus": 19,
+  "cozulmemis_yuzey_kalite_kor_150plus": 1,
+  "tarihsel_kara_guncel_su_150plus": 20,
   "tarihsel_su_ornekleri": [],
-  "cozulmemis_yuzey_ornekleri": [],
+  "cozulmemis_yuzey_ornekleri": [
+    {
+      "enlem": 38.341225,
+      "boylam": 26.643308,
+      "alan_m2": 400,
+      "neden": "BULUT",
+      "yuzey_kaniti": "COZULMEMIS_YUZEY",
+      "alarm": false,
+      "saha_gorevi": false
+    }
+  ],
   "tarihsel_kara_guncel_su_ornekleri": [
     {
-      "enlem": 38.329014,
-      "boylam": 26.657504,
+      "enlem": 38.333808,
+      "boylam": 26.646742,
       "alan_m2": 400,
       "neden": "GUNCEL_SCL_SU",
       "yuzey_kaniti": "TARIHSEL_KARA_GUNCEL_SU",
@@ -77,6 +98,15 @@
       "saha_gorevi": false
     },
     {
+      "enlem": 38.337969,
+      "boylam": 26.651322,
+      "alan_m2": 400,
+      "neden": "GUNCEL_SCL_SU",
+      "yuzey_kaniti": "TARIHSEL_KARA_GUNCEL_SU",
+      "alarm": false,
+      "saha_gorevi": false
+    },
+    {
       "enlem": 38.339054,
       "boylam": 26.645597,
       "alan_m2": 400,
@@ -86,18 +116,9 @@
       "saha_gorevi": false
     },
     {
-      "enlem": 38.350179,
-      "boylam": 26.641132,
-      "alan_m2": 400,
-      "neden": "GUNCEL_SCL_SU",
-      "yuzey_kaniti": "TARIHSEL_KARA_GUNCEL_SU",
-      "alarm": false,
-      "saha_gorevi": false
-    },
-    {
-      "enlem": 38.350541,
-      "boylam": 26.64159,
-      "alan_m2": 400,
+      "enlem": 38.346471,
+      "boylam": 26.641476,
+      "alan_m2": 600,
       "neden": "GUNCEL_SCL_SU",
       "yuzey_kaniti": "TARIHSEL_KARA_GUNCEL_SU",
       "alarm": false,
@@ -113,8 +134,8 @@
       "saha_gorevi": false
     },
     {
-      "enlem": 38.337878,
-      "boylam": 26.651207,
+      "enlem": 38.349003,
+      "boylam": 26.640789,
       "alan_m2": 800,
       "neden": "GUNCEL_SCL_SU",
       "yuzey_kaniti": "TARIHSEL_KARA_GUNCEL_SU",
