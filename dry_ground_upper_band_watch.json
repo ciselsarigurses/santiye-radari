@@ -1,6 +1,6 @@
 {
-  "rapor_tarihi": "2026-12-16",
-  "olusturma": "2026-12-16 06:48 +0300",
+  "rapor_tarihi": "2026-12-17",
+  "olusturma": "2026-12-17 18:05 +0300",
   "amac": "Mevcut 250-900 m² kuru-zemin teyit geçidinin üstünde kalan 901-2.000 m² güçlü temporal/izole adayları yalnız kalibrasyon için görünür kılmak.",
   "ana_uretim_esigi_m2": 250,
   "mevcut_kuru_zemin_dogrulama_ust_siniri_m2": 900,
@@ -15,14 +15,14 @@
   "bolgeler": {
     "cesme": {
       "bolge": "Çeşme merkez · Alaçatı · Ilıca",
-      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "son_item": "S2B_T35SMC_20261217T090406_L2A",
       "guclu_temporal_ust_bant": 0,
       "ana_gorevle_zaten_kapsanan": 0,
       "yerellik_testi_gereken": 0
     },
     "uzunkuyu": {
       "bolge": "Uzunkuyu · Germiyan · Ildır · Gülbahçe",
-      "son_item": "S2A_T35SMC_20261204T090418_L2A",
+      "son_item": "S2B_T35SMC_20261217T090406_L2A",
       "guclu_temporal_ust_bant": 0,
       "ana_gorevle_zaten_kapsanan": 0,
       "yerellik_testi_gereken": 0
