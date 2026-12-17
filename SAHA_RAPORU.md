@@ -11,11 +11,9 @@
 
 ## Günün ilk 3 kontrolü
 
-> Bu bölüm yeni alarm üretmez. Taze ERKEN/PARSEL sinyalini gecikmiş backlog'un önünde tutar; gecikenlerde küçük-güçlü ve parsel ölçeğini geniş yüzey hareketlerinden önce kontrol ettirir. İki uydu bölgesi dengesi yalnız daha yüksek öncelikli adayı düşürmeden uygulanır.
+> **Temel/kepçe çoklu-kanıt kapısı aktif.** Genel BSI/toprak değişimi tek başına saha rotası üretmez; 250 m²+ aynı-sahne temel/kepçe desteği gerekir. TEKRAR_GIT insan kararı korunur.
 
-1. **ERKEN — Özbek** · yaklaşık 700 m² · Görev `UAD01A13F7D` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.379032,26.679256) · [Parsel Sorgu'da aç](https://parselsorgu.tkgm.gov.tr/#ara/cografi/38.379032/26.679256)
-2. **ERKEN — Ovacık** · yaklaşık 600 m² · Görev `U1D216DE2D9` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.264524,26.361664) · [Parsel Sorgu'da aç](https://parselsorgu.tkgm.gov.tr/#ara/cografi/38.264524/26.361664)
-3. **ERKEN — Çiftlikköy** · yaklaşık 600 m² · Görev `U8A11A9BE7E` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.274383,26.269167) · [Parsel Sorgu'da aç](https://parselsorgu.tkgm.gov.tr/#ara/cografi/38.274383/26.269167)
+Bugün çoklu-kanıt kapısını geçen operasyonel temel/kepçe noktası yok.
 
 ## Ek kuru zemin kalibrasyon kontrolü
 
