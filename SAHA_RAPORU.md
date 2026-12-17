@@ -11,8 +11,17 @@
 
 ## Günün ilk 3 kontrolü
 
-> 15 Eylül sonrası operasyon modu: yeni Sentinel görüntüsünde beliren güçlü 250 m²+ hafriyat/temel adayları ve görev kimliği daha eski olsa bile 15 Eylül sonrası güncel Sentinel kanıtıyla yeniden doğrulanan aynı adaylar en fazla 2 gün eski backlog'un önünde tutulur. TEKRAR_GIT her zaman en yüksek önceliktedir. 150–249 m² Mikro Şantiye diagnostikleri doğrudan saha görevine yükseltilmez. Üretim maskesi dışında kalan 250-900 m² kuru-zemin değişimi ancak yeni Sentinel sahnesinde izole + uzun-temporal ani başlangıç + lokal çevre kontrastı birlikte doğrulanırsa tek günlük DOĞRULAMA olarak eski backlog'un önüne girebilir; bu kayıt alarm veya kalıcı görev değildir. Sahada doğrulanmış yıkım/parsel temizliğiyle 25 m içinde çakışan, sonraki Sentinel sahnesine ait mevcut 250 m²+ eyleme dönük görev yeni inşaat devam sinyali olarak değerlendirilir. Önceden hesaplanan taze-kazı retention, MİKRO→ANA, temporal-lokal ve kuru-zemin öncelikleri korunur; yıkım takibi yalnız boş rota kapasitesini kullanır veya korunmayan eski/backlog kaydıyla yer değiştirir. Yeni alarm/görev üretmez ve MİKRO 150–249 m² bandını yükseltmez.
+> Bu bölüm yeni alarm üretmez. Taze ERKEN/PARSEL sinyalini gecikmiş backlog'un önünde tutar; gecikenlerde küçük-güçlü ve parsel ölçeğini geniş yüzey hareketlerinden önce kontrol ettirir. İki uydu bölgesi dengesi yalnız daha yüksek öncelikli adayı düşürmeden uygulanır.
 
-1. **ERKEN — Özbek** · yaklaşık 700 m² · **TAZE KAZI ÖNCELİĞİ** · Görev `UAD01A13F7D` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.379032,26.679256)
-2. **ERKEN — Ovacık** · yaklaşık 600 m² · **TAZE KAZI ÖNCELİĞİ** · Görev `U1D216DE2D9` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.264524,26.361664)
-3. **ERKEN — Çiftlikköy** · yaklaşık 600 m² · **TAZE KAZI ÖNCELİĞİ** · Görev `U8A11A9BE7E` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.274383,26.269167)
+1. **ERKEN — Özbek** · yaklaşık 700 m² · Görev `UAD01A13F7D` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.379032,26.679256)
+2. **ERKEN — Ovacık** · yaklaşık 600 m² · Görev `U1D216DE2D9` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.264524,26.361664)
+3. **ERKEN — Çiftlikköy** · yaklaşık 600 m² · Görev `U8A11A9BE7E` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.274383,26.269167)
+
+## Ek kuru zemin kalibrasyon kontrolü
+
+> **Alarm veya görev değildir.** Mevcut Sentinel üretim maskesinin dışında kalan kuru-zemin diagnostiklerinden, aktif radar görevlerinden en az 120 m uzakta olan ve uydu bölgesi başına en fazla bir tane seçilen güçlü örneklerdir. Toplam en fazla iki nokta gösterilir; amaç sahada bakıp gerçek hafriyat mı yanlış pozitif mi olduğunu öğrenerek algoritmayı iki bölgede de kalibre etmektir.
+
+1. **KALİBRASYON — Uzunkuyu** · yaklaşık 300 m² · 04.12.2026 → 17.12.2026 · BSI Δ 0.157 · RGB Δ 0.179 · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.298352,26.576220)
+   - Saha notu: Kazı/temel/şantiye varsa fotoğraf ve kısa not al; tarla sürümü, yol, bahçe temizliği veya başka bir neden ise onu yaz.
+2. **KALİBRASYON — Germiyan** · yaklaşık 800 m² · 04.12.2026 → 17.12.2026 · BSI Δ 0.144 · RGB Δ 0.176 · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.299076,26.497203)
+   - Saha notu: Kazı/temel/şantiye varsa fotoğraf ve kısa not al; tarla sürümü, yol, bahçe temizliği veya başka bir neden ise onu yaz.
