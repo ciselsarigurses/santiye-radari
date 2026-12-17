@@ -1,9 +1,9 @@
 # Şantiye Radarı — Günlük Saha Raporu
 
 **Rapor tarihi:** 2026-12-17
-**Hazırlanma:** 2026-12-17 16:50 +03
+**Hazırlanma:** 2026-12-17 17:57 +03
 
-**Özet:** İnternet: 1 yeni aktif bulgu, 0 güncellendi. Instagram: 0 yeni indekslenmiş sonuç. Belediye: 0 yeni açık sonuç. Çeşme merkez · Alaçatı · Ilıca: 32 hareket bölgesi adayı · Uzunkuyu · Germiyan · Ildır · Gülbahçe: 36 hareket bölgesi adayı · Aktif saha görevi: 682 · Geciken kontrol: 615 · Tekrar gidilecek: 1 · Saha sonucu: 3 kontrol (0 şantiye/kazı, 1 yıkım/temizlik öncülü, 0 yol/altyapı, 1 tarla/bitki, 1 yanlış pozitif)
+**Özet:** İnternet: 1 yeni aktif bulgu, 0 güncellendi. Instagram: 0 yeni indekslenmiş sonuç. Belediye: 0 yeni açık sonuç. · Tarama uyarısı: 2 kaynak/arama hatası Çeşme merkez · Alaçatı · Ilıca: 21 hareket bölgesi adayı · Uzunkuyu · Germiyan · Ildır · Gülbahçe: 24 hareket bölgesi adayı · Aktif saha görevi: 659 · Geciken kontrol: 615 · Tekrar gidilecek: 1 · Saha sonucu: 3 kontrol (0 şantiye/kazı, 1 yıkım/temizlik öncülü, 0 yol/altyapı, 1 tarla/bitki, 1 yanlış pozitif)
 
 > **Konum kuralı:** Uydu noktası değişim kümesinin yaklaşık merkezidir. Kesin adres veya ada/parsel doğrulanmadıkça yazılmaz.
 
@@ -77,7 +77,17 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.283518,26.261955)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 7. ERKEN — Dalyan
+### 7. ERKEN — Mevki doğrulanmadı
+- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Mevki doğrulanmadı
+- **Koordinat:** `38.29401, 26.321826`
+- **Değişim alanı:** yaklaşık 600 m²
+- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
+- **Sinyal:** Küçük, güçlü yüzey/toprak değişimi adayı
+- **Öncelik nedeni:** Erken hafriyat hedefi: 250–800 m² güçlü küçük-saha sinyali ve uydu kanıtı en fazla 2 günlük. Küçük alan; daha sert çoklu-spektral uydu filtresini geçti.
+- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.294010,26.321826)
+- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
+
+### 8. ERKEN — Dalyan
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Dalyan
 - **Koordinat:** `38.353254, 26.304426`
 - **Değişim alanı:** yaklaşık 600 m²
@@ -87,7 +97,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.353254,26.304426)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 8. ERKEN — Uzunkuyu
+### 9. ERKEN — Uzunkuyu
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Uzunkuyu
 - **Koordinat:** `38.285418, 26.568549`
 - **Değişim alanı:** yaklaşık 600 m²
@@ -97,7 +107,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.285418,26.568549)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 9. ERKEN — Mevki doğrulanmadı
+### 10. ERKEN — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.329738, 26.578967`
 - **Değişim alanı:** yaklaşık 600 m²
@@ -107,7 +117,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.329738,26.578967)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 10. ERKEN — Alaçatı
+### 11. ERKEN — Alaçatı
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Alaçatı
 - **Koordinat:** `38.297809, 26.38639`
 - **Değişim alanı:** yaklaşık 400 m²
@@ -117,7 +127,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.297809,26.386390)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 11. ERKEN — Alaçatı
+### 12. ERKEN — Alaçatı
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Alaçatı
 - **Koordinat:** `38.299166, 26.380895`
 - **Değişim alanı:** yaklaşık 400 m²
@@ -125,16 +135,6 @@
 - **Sinyal:** Küçük, güçlü yüzey/toprak değişimi adayı
 - **Öncelik nedeni:** Erken hafriyat hedefi: 250–800 m² güçlü küçük-saha sinyali ve uydu kanıtı en fazla 2 günlük. Küçük alan; daha sert çoklu-spektral uydu filtresini geçti.
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.299166,26.380895)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 12. ERKEN — Çeşme
-- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Çeşme
-- **Koordinat:** `38.33616, 26.304998`
-- **Değişim alanı:** yaklaşık 300 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Küçük, güçlü yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Erken hafriyat hedefi: 250–800 m² güçlü küçük-saha sinyali ve uydu kanıtı en fazla 2 günlük. Küçük alan; daha sert çoklu-spektral uydu filtresini geçti.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.336160,26.304998)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
 ### 13. GECİKEN — Musalla
@@ -6308,16 +6308,6 @@
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
 ### 630. PARSEL — Mevki doğrulanmadı
-- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Mevki doğrulanmadı
-- **Koordinat:** `38.355968, 26.528111`
-- **Değişim alanı:** yaklaşık 1.000 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→17.12.2026; ana eski görüntüde bulut/gölge boşluğu · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Taze 800–2.000 m² parsel ölçeği: güçlü küçük-saha sınıfı kadar kesin değil; ancak erken hafriyat hedefi için çok geniş arazi hareketlerinden önce saha kontrolüne alınır. Eşik üstü uydu değişimi; normal saha sırası.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.355968,26.528111)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 631. PARSEL — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.315628, 26.577708`
 - **Değişim alanı:** yaklaşık 1.000 m²
@@ -6327,17 +6317,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.315628,26.577708)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 632. PARSEL — Mevki doğrulanmadı
-- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Mevki doğrulanmadı
-- **Koordinat:** `38.358953, 26.521815`
-- **Değişim alanı:** yaklaşık 1.300 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→17.12.2026; ana eski görüntüde bulut/gölge boşluğu · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Taze 800–2.000 m² parsel ölçeği: güçlü küçük-saha sınıfı kadar kesin değil; ancak erken hafriyat hedefi için çok geniş arazi hareketlerinden önce saha kontrolüne alınır. Eşik üstü uydu değişimi; normal saha sırası.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.358953,26.521815)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 633. PARSEL — Çiftlikköy
+### 631. PARSEL — Çiftlikköy
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Çiftlikköy
 - **Koordinat:** `38.273569, 26.269625`
 - **Değişim alanı:** yaklaşık 1.400 m²
@@ -6347,17 +6327,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.273569,26.269625)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 634. PARSEL — Dalyan
-- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Dalyan
-- **Koordinat:** `38.353616, 26.309463`
-- **Değişim alanı:** yaklaşık 1.400 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→17.12.2026; ana eski görüntüde bulut/gölge boşluğu · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Taze 800–2.000 m² parsel ölçeği: güçlü küçük-saha sınıfı kadar kesin değil; ancak erken hafriyat hedefi için çok geniş arazi hareketlerinden önce saha kontrolüne alınır. Eşik üstü uydu değişimi; normal saha sırası.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.353616,26.309463)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 635. PARSEL — Ildır
+### 632. PARSEL — Ildır
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Ildır
 - **Koordinat:** `38.383374, 26.496882`
 - **Değişim alanı:** yaklaşık 1.400 m²
@@ -6367,7 +6337,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.383374,26.496882)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 636. PARSEL — Ovacık
+### 633. PARSEL — Ovacık
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Ovacık
 - **Koordinat:** `38.262987, 26.361549`
 - **Değişim alanı:** yaklaşık 1.600 m²
@@ -6377,47 +6347,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.262987,26.361549)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 637. PARSEL — Dalyan
-- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Dalyan
-- **Koordinat:** `38.342039, 26.29481`
-- **Değişim alanı:** yaklaşık 1.700 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→17.12.2026; ana eski görüntüde bulut/gölge boşluğu · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Taze 800–2.000 m² parsel ölçeği: güçlü küçük-saha sınıfı kadar kesin değil; ancak erken hafriyat hedefi için çok geniş arazi hareketlerinden önce saha kontrolüne alınır. Eşik üstü uydu değişimi; normal saha sırası.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.342039,26.294810)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 638. PARSEL — Germiyan
-- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Germiyan
-- **Koordinat:** `38.297086, 26.499263`
-- **Değişim alanı:** yaklaşık 1.700 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→17.12.2026; ana eski görüntüde bulut/gölge boşluğu · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Taze 800–2.000 m² parsel ölçeği: güçlü küçük-saha sınıfı kadar kesin değil; ancak erken hafriyat hedefi için çok geniş arazi hareketlerinden önce saha kontrolüne alınır. Eşik üstü uydu değişimi; normal saha sırası.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.297086,26.499263)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 639. PARSEL — Mevki doğrulanmadı
-- **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
-- **Koordinat:** `38.355696, 26.535119`
-- **Değişim alanı:** yaklaşık 1.800 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→17.12.2026; ana eski görüntüde bulut/gölge boşluğu · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Taze 800–2.000 m² parsel ölçeği: güçlü küçük-saha sınıfı kadar kesin değil; ancak erken hafriyat hedefi için çok geniş arazi hareketlerinden önce saha kontrolüne alınır. Eşik üstü uydu değişimi; normal saha sırası.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.355696,26.535119)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 640. YÜKSEK — Mevki doğrulanmadı
-- **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
-- **Koordinat:** `38.333717, 26.543706`
-- **Değişim alanı:** yaklaşık 949.167 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→17.12.2026; ana eski görüntüde bulut/gölge boşluğu · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Çok geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.333717,26.543706)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 641. YÜKSEK — Germiyan
+### 634. YÜKSEK — Germiyan
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Germiyan
 - **Koordinat:** `38.335617, 26.526508`
 - **Değişim alanı:** yaklaşık 196.219 m²
@@ -6427,7 +6357,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.335617,26.526508)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 642. YÜKSEK — Mevki doğrulanmadı
+### 635. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Mevki doğrulanmadı
 - **Koordinat:** `38.286684, 26.503842`
 - **Değişim alanı:** yaklaşık 109.010 m²
@@ -6437,37 +6367,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.286684,26.503842)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 643. YÜKSEK — Germiyan
-- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Germiyan
-- **Koordinat:** `38.300704, 26.502125`
-- **Değişim alanı:** yaklaşık 98.209 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→17.12.2026; ana eski görüntüde bulut/gölge boşluğu · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Çok geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.300704,26.502125)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 644. YÜKSEK — Mevki doğrulanmadı
-- **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
-- **Koordinat:** `38.389886, 26.581829`
-- **Değişim alanı:** yaklaşık 52.109 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→04.12.2026; en yeni 17.12.2026 görüntüsünde bulut/gölge, son açık kanıt · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Çok geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.389886,26.581829)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 645. YÜKSEK — Mevki doğrulanmadı
-- **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
-- **Koordinat:** `38.373153, 26.602894`
-- **Değişim alanı:** yaklaşık 51.609 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→04.12.2026; en yeni 17.12.2026 görüntüsünde bulut/gölge, son açık kanıt · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Çok geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.373153,26.602894)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 646. YÜKSEK — Mevki doğrulanmadı
+### 636. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.33634, 26.53718`
 - **Değişim alanı:** yaklaşık 40.107 m²
@@ -6477,7 +6377,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.336340,26.537180)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 647. YÜKSEK — Mevki doğrulanmadı
+### 637. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.326301, 26.537066`
 - **Değişim alanı:** yaklaşık 33.406 m²
@@ -6487,7 +6387,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.326301,26.537066)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 648. YÜKSEK — Mevki doğrulanmadı
+### 638. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.334984, 26.567061`
 - **Değişim alanı:** yaklaşık 31.606 m²
@@ -6497,7 +6397,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.334984,26.567061)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 649. YÜKSEK — Mevki doğrulanmadı
+### 639. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.316261, 26.569579`
 - **Değişim alanı:** yaklaşık 29.605 m²
@@ -6507,7 +6407,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.316261,26.569579)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 650. YÜKSEK — Çeşme
+### 640. YÜKSEK — Çeşme
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Çeşme
 - **Koordinat:** `38.333537, 26.305685`
 - **Değişim alanı:** yaklaşık 29.203 m²
@@ -6517,7 +6417,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.333537,26.305685)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 651. YÜKSEK — Mevki doğrulanmadı
+### 641. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.27972, 26.508559`
 - **Değişim alanı:** yaklaşık 28.805 m²
@@ -6527,7 +6427,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.279720,26.508559)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 652. YÜKSEK — Uzunkuyu
+### 642. YÜKSEK — Uzunkuyu
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Uzunkuyu
 - **Koordinat:** `38.289307, 26.567748`
 - **Değişim alanı:** yaklaşık 28.205 m²
@@ -6537,7 +6437,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.289307,26.567748)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 653. YÜKSEK — Mevki doğrulanmadı
+### 643. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.342853, 26.530082`
 - **Değişim alanı:** yaklaşık 24.604 m²
@@ -6547,27 +6447,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.342853,26.530082)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 654. YÜKSEK — Mevki doğrulanmadı
-- **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
-- **Koordinat:** `38.375414, 26.604841`
-- **Değişim alanı:** yaklaşık 23.104 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→04.12.2026; en yeni 17.12.2026 görüntüsünde bulut/gölge, son açık kanıt · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Çok geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.375414,26.604841)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 655. YÜKSEK — Mevki doğrulanmadı
-- **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
-- **Koordinat:** `38.249781, 26.637812`
-- **Değişim alanı:** yaklaşık 22.804 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→04.12.2026; en yeni 17.12.2026 görüntüsünde bulut/gölge, son açık kanıt · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Çok geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.249781,26.637812)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 656. YÜKSEK — Mevki doğrulanmadı
+### 644. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.281619, 26.513825`
 - **Değişim alanı:** yaklaşık 20.804 m²
@@ -6577,7 +6457,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.281619,26.513825)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 657. YÜKSEK — Mevki doğrulanmadı
+### 645. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.381565, 26.615144`
 - **Değişim alanı:** yaklaşık 19.203 m²
@@ -6587,7 +6467,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.381565,26.615144)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 658. YÜKSEK — Uzunkuyu
+### 646. YÜKSEK — Uzunkuyu
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Uzunkuyu
 - **Koordinat:** `38.281257, 26.580341`
 - **Değişim alanı:** yaklaşık 18.603 m²
@@ -6597,7 +6477,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.281257,26.580341)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 659. YÜKSEK — Mevki doğrulanmadı
+### 647. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.334893, 26.53386`
 - **Değişim alanı:** yaklaşık 16.503 m²
@@ -6607,7 +6487,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.334893,26.533860)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 660. YÜKSEK — Mevki doğrulanmadı
+### 648. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.324853, 26.54382`
 - **Değişim alanı:** yaklaşık 16.303 m²
@@ -6617,7 +6497,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.324853,26.543820)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 661. YÜKSEK — Mevki doğrulanmadı
+### 649. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.341948, 26.523099`
 - **Değişim alanı:** yaklaşık 16.203 m²
@@ -6627,7 +6507,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.341948,26.523099)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 662. YÜKSEK — Uzunkuyu
+### 650. YÜKSEK — Uzunkuyu
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Uzunkuyu
 - **Koordinat:** `38.291568, 26.518381`
 - **Değişim alanı:** yaklaşık 16.102 m²
@@ -6637,27 +6517,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.291568,26.518381)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 663. YÜKSEK — Mevki doğrulanmadı
-- **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
-- **Koordinat:** `38.376771, 26.606558`
-- **Değişim alanı:** yaklaşık 16.003 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→04.12.2026; en yeni 17.12.2026 görüntüsünde bulut/gölge, son açık kanıt · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Çok geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.376771,26.606558)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 664. YÜKSEK — Germiyan
-- **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Germiyan
-- **Koordinat:** `38.334079, 26.521267`
-- **Değişim alanı:** yaklaşık 15.503 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→04.12.2026; en yeni 17.12.2026 görüntüsünde bulut/gölge, son açık kanıt · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Çok geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.334079,26.521267)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 665. YÜKSEK — Mevki doğrulanmadı
+### 651. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.340772, 26.533402`
 - **Değişim alanı:** yaklaşık 14.903 m²
@@ -6667,7 +6527,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.340772,26.533402)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 666. YÜKSEK — Mevki doğrulanmadı
+### 652. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Mevki doğrulanmadı
 - **Koordinat:** `38.3443, 26.520785`
 - **Değişim alanı:** yaklaşık 13.301 m²
@@ -6677,7 +6537,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.344300,26.520785)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 667. YÜKSEK — Çeşme
+### 653. YÜKSEK — Çeşme
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Çeşme
 - **Koordinat:** `38.333446, 26.300305`
 - **Değişim alanı:** yaklaşık 10.701 m²
@@ -6687,7 +6547,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.333446,26.300305)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 668. YÜKSEK — Çeşme
+### 654. YÜKSEK — Çeşme
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Çeşme
 - **Koordinat:** `38.328833, 26.302251`
 - **Değişim alanı:** yaklaşık 10.601 m²
@@ -6697,27 +6557,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.328833,26.302251)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 669. YÜKSEK — Mevki doğrulanmadı
-- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Mevki doğrulanmadı
-- **Koordinat:** `38.337245, 26.525593`
-- **Değişim alanı:** yaklaşık 7.901 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→04.12.2026; en yeni 17.12.2026 görüntüsünde bulut/gölge, son açık kanıt · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Çok geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.337245,26.525593)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 670. YÜKSEK — Mevki doğrulanmadı
-- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Mevki doğrulanmadı
-- **Koordinat:** `38.337607, 26.526737`
-- **Değişim alanı:** yaklaşık 6.901 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→04.12.2026; en yeni 17.12.2026 görüntüsünde bulut/gölge, son açık kanıt · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Çok geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.337607,26.526737)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 671. YÜKSEK — Çiftlikköy
+### 655. YÜKSEK — Çiftlikköy
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Çiftlikköy
 - **Koordinat:** `38.272936, 26.27844`
 - **Değişim alanı:** yaklaşık 6.701 m²
@@ -6727,7 +6567,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.272936,26.278440)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 672. YÜKSEK — Mevki doğrulanmadı
+### 656. YÜKSEK — Mevki doğrulanmadı
 - **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Mevki doğrulanmadı
 - **Koordinat:** `38.265519, 26.300992`
 - **Değişim alanı:** yaklaşık 5.501 m²
@@ -6737,27 +6577,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.265519,26.300992)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 673. ORTA — Mevki doğrulanmadı
-- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Mevki doğrulanmadı
-- **Koordinat:** `38.363927, 26.527653`
-- **Değişim alanı:** yaklaşık 4.400 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→04.12.2026; en yeni 17.12.2026 görüntüsünde bulut/gölge, son açık kanıt · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.363927,26.527653)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 674. ORTA — Germiyan
-- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Germiyan
-- **Koordinat:** `38.334712, 26.523761`
-- **Değişim alanı:** yaklaşık 4.400 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→04.12.2026; en yeni 17.12.2026 görüntüsünde bulut/gölge, son açık kanıt · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.334712,26.523761)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 675. ORTA — Uzunkuyu
+### 657. ORTA — Uzunkuyu
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Uzunkuyu
 - **Koordinat:** `38.300975, 26.560993`
 - **Değişim alanı:** yaklaşık 3.701 m²
@@ -6767,7 +6587,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.300975,26.560993)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 676. ORTA — Mevki doğrulanmadı
+### 658. ORTA — Mevki doğrulanmadı
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
 - **Koordinat:** `38.427603, 26.577135`
 - **Değişim alanı:** yaklaşık 2.200 m²
@@ -6777,7 +6597,7 @@
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.427603,26.577135)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
-### 677. ORTA — Gülbahçe
+### 659. ORTA — Gülbahçe
 - **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Gülbahçe
 - **Koordinat:** `38.323768, 26.65052`
 - **Değişim alanı:** yaklaşık 2.000 m²
@@ -6785,56 +6605,6 @@
 - **Sinyal:** Bitişik yüzey/toprak değişimi adayı
 - **Öncelik nedeni:** Geniş bitişik zemin/yüzey değişimi.
 - **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.323768,26.650520)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 678. ORTA — Mevki doğrulanmadı
-- **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
-- **Koordinat:** `38.330099, 26.533059`
-- **Değişim alanı:** yaklaşık 2.000 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→17.12.2026; ana eski görüntüde bulut/gölge boşluğu · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.330099,26.533059)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 679. ORTA — Mevki doğrulanmadı
-- **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
-- **Koordinat:** `38.326482, 26.535577`
-- **Değişim alanı:** yaklaşık 2.000 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→17.12.2026; ana eski görüntüde bulut/gölge boşluğu · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.326482,26.535577)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 680. ORTA — Mevki doğrulanmadı
-- **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Mevki doğrulanmadı
-- **Koordinat:** `38.324401, 26.554467`
-- **Değişim alanı:** yaklaşık 2.000 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→17.12.2026; ana eski görüntüde bulut/gölge boşluğu · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.324401,26.554467)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 681. ORTA — Germiyan
-- **Yaklaşık konum:** Uzunkuyu · Germiyan · Ildır · Gülbahçe / Germiyan
-- **Koordinat:** `38.306312, 26.501804`
-- **Değişim alanı:** yaklaşık 2.000 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→17.12.2026; ana eski görüntüde bulut/gölge boşluğu · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Geniş bitişik zemin/yüzey değişimi.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.306312,26.501804)
-- **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
-
-### 682. NORMAL — Mevki doğrulanmadı
-- **Yaklaşık konum:** Çeşme merkez · Alaçatı · Ilıca / Mevki doğrulanmadı
-- **Koordinat:** `38.337516, 26.527539`
-- **Değişim alanı:** yaklaşık 1.200 m²
-- **Görüntü aralığı:** 04.12.2026 → 17.12.2026
-- **Sinyal:** Zaman serisi 24.11.2026→04.12.2026; en yeni 17.12.2026 görüntüsünde bulut/gölge, son açık kanıt · Bitişik yüzey/toprak değişimi adayı
-- **Öncelik nedeni:** Eşik üstü uydu değişimi; normal saha sırası.
-- **Rota:** [Google Maps'te aç](https://www.google.com/maps/dir/?api=1&destination=38.337516,26.527539)
 - **Saha talimatı:** Konumu yerinde kontrol et. Kazı, temel, şantiye kurulumu veya aktif inşaat görülürse fotoğraf çek; firma/tabela ve mümkünse doğru adres bilgisini kaydet.
 
 ## Bugünün yeni internet / sosyal medya bulguları
