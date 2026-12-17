@@ -1,6 +1,6 @@
 {
-  "rapor_tarihi": "2026-12-16",
-  "olusturma": "2026-12-16 22:09 +0300",
+  "rapor_tarihi": "2026-12-17",
+  "olusturma": "2026-12-17 18:01 +0300",
   "alarm": false,
   "saha_gorevi": false,
   "ana_uretim_esigi_m2": 250,
@@ -17,26 +17,26 @@
   "saha_kaniti": {
     "kontrol": 4,
     "dogrulanmis_santiye_kazi": 0,
-    "rapor_kontrol": 4,
+    "rapor_kontrol": 3,
     "rapor_dogrulanmis_santiye_kazi": 0,
     "mikro_manuel_kontrol": 1,
     "mikro_manuel_dogrulanmis_santiye_kazi": 0,
-    "mikro_rapora_zaten_dahil": true,
+    "mikro_rapora_zaten_dahil": false,
     "politika_icin_yeterli": false,
     "asgari_kontrol": 5,
     "asgari_dogrulanmis_santiye_kazi": 3,
     "mikro_konum_notu": "MİKRO manuel saha eşleşmesi şantiye/kazı sınıfı kalibrasyonuna dahil edilir; GPS/EXIF yoksa koordinat hassasiyeti bağımsız doğrulanmış sayılmaz."
   },
   "veri_tazeligi": {
-    "gunluk_rapor_tarihi": "2026-12-16",
-    "kapasite_denetim_tarihi": "2026-12-16",
+    "gunluk_rapor_tarihi": "2026-12-17",
+    "kapasite_denetim_tarihi": "2026-12-17",
     "ayni_gun": true
   },
   "bolgeler": {
     "cesme": {
       "durum": "ok",
-      "latest_item": "S2A_T35SMC_20261204T090418_L2A",
-      "ham_800_10000": 384,
+      "latest_item": "S2B_T35SMC_20261217T090406_L2A",
+      "ham_800_10000": 175,
       "raporda_800_10000": 6,
       "raporda_10000_ustu": 7,
       "mevcut_post_dedupe_hedefi": 8,
@@ -48,10 +48,10 @@
     },
     "uzunkuyu": {
       "durum": "ok",
-      "latest_item": "S2A_T35SMC_20261204T090418_L2A",
-      "ham_800_10000": 447,
+      "latest_item": "S2B_T35SMC_20261217T090406_L2A",
+      "ham_800_10000": 170,
       "raporda_800_10000": 6,
-      "raporda_10000_ustu": 11,
+      "raporda_10000_ustu": 15,
       "mevcut_post_dedupe_hedefi": 8,
       "diagnostik_15eylul_senaryosu": 10,
       "senaryoya_eksik": 4,
