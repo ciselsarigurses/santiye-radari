@@ -20774,6 +20774,22 @@
   "ana_saha_geri_bildirim_notu": "Doğrulanmış negatif saha sonuçları aynı/eski Sentinel kanıtında günlük rota uygunluğunu kapatır; mevcut müşteriler pozitif şantiye referansı olarak korunur fakat müşteri statüsü değişmedikçe yeni-müşteri rotasına alınmaz. Alarm/görev silinmez.",
   "kor_alan_saha_devriyesi": [
     {
+      "bolge_anahtari": "cesme",
+      "bolge": "Çeşme merkez · Alaçatı · Ilıca",
+      "mahalle": "Ilıca",
+      "enlem": 38.329828,
+      "boylam": 26.344492,
+      "alan_m2": 400,
+      "neden": "BULUT_GOLGE_KALICI",
+      "referans_sahne_sayisi": 6,
+      "kalan_kor_yuzde": 0.979,
+      "kaynak_tipi": "BILINEN_KARA_KORLUGU",
+      "alarm": false,
+      "durum": "KAPSAMA_KONTROLU",
+      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.329828,26.344492",
+      "saha_gorevi": false
+    },
+    {
       "bolge_anahtari": "uzunkuyu",
       "bolge": "Uzunkuyu · Germiyan · Ildır · Gülbahçe",
       "mahalle": "Şifne",
@@ -20786,22 +20802,8 @@
       "kaynak_tipi": "BILINEN_KARA_KORLUGU",
       "alarm": false,
       "durum": "KAPSAMA_KONTROLU",
-      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.348099,26.450630"
-    },
-    {
-      "bolge_anahtari": "cesme",
-      "bolge": "Çeşme merkez · Alaçatı · Ilıca",
-      "mahalle": "Alaçatı",
-      "enlem": 38.282524,
-      "boylam": 26.405851,
-      "alan_m2": 300,
-      "neden": "KARISIK_GECERSIZLIK",
-      "referans_sahne_sayisi": 6,
-      "kalan_kor_yuzde": 0.979,
-      "kaynak_tipi": "BILINEN_KARA_KORLUGU",
-      "alarm": false,
-      "durum": "KAPSAMA_KONTROLU",
-      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.282524,26.405851"
+      "harita": "https://www.google.com/maps/dir/?api=1&destination=38.348099,26.450630",
+      "saha_gorevi": false
     }
   ],
   "operasyon_odak_disinda_devriye": [],
@@ -21049,7 +21051,7 @@
     "not": "Önceden hesaplanan taze-kazı retention, MİKRO→ANA, temporal-lokal ve kuru-zemin shortlist'i silinmez. YIKIM_TEMIZLIK sonucu, sonraki yeni Sentinel sahnesinde aynı noktadaki 250 m²+ mevcut görevi güçlendirir; yalnız boş rota kapasitesini kullanır veya korunmayan backlog ile yer değiştirir. Yeni alarm/görev üretmez."
   },
   "kor_alan_saha_devriyesi_rotasyon_tarihi": "2026-12-17",
-  "kor_alan_saha_devriyesi_notu": "Alarm/görev değildir; tarihsel Sentinel verisinde kara olduğu doğrulanmış kalıcı gözlem boşluklarından günlük en fazla iki insan kontrol noktası seçilir. Aktif radar görevlerinden >=150 m, birbirinden >=250 m uzakta tutulur. Çeşme ve Uzunkuyu çekirdekleri korunurken ortak Sentinel şeridi kalıcı biçimde aç kalmasın diye Çeşme yerel takvim gününe bağlı üç günlük dönüşüm uygulanır: bir gün Çeşme slotu ortak şeridi örnekler, bir gün iki çekirdek aynen korunur, bir gün Uzunkuyu slotu ortak şeridi örnekler. Güvenli örtüşme adayı yoksa mevcut çekirdek seçimine geri dönülür; kuru-zemin kalibrasyonunda temsil edilen mahalleler güvenli alternatif varsa tekrar seçilmez.",
+  "kor_alan_saha_devriyesi_notu": "Alarm/görev değildir; tarihsel Sentinel verisinde kara olduğu doğrulanmış kalıcı gözlem boşluklarından Çeşme yerel takvim gününe göre günlük rotasyonla en fazla iki insan kontrol noktası seçilir. Aktif radar görevlerinden >=150 m, birbirinden >=250 m uzakta tutulur ve güvenli alternatif varsa farklı mahallelerden seçilir.",
   "gulbahce_kor_alan_devriye_korumasi": {
     "alarm": false,
     "saha_gorevi": false,
@@ -21059,12 +21061,12 @@
     "yedek_patrol_yaricap_m": 3000,
     "idari_kadastral_sinir_degildir": true,
     "uygulandi": false,
-    "uygun_aday_sayisi": 4,
-    "cekirdek_uygun_aday_sayisi": 1,
+    "uygun_aday_sayisi": 3,
+    "cekirdek_uygun_aday_sayisi": 0,
     "yedek_uygun_aday_sayisi": 3,
     "neden": "GENEL_DOGU_ROTASYONU",
     "guncel_sahne_kor_kaynak_tarihi": "17.12.2026",
-    "guncel_sahne_kor_uygun_aday_sayisi": 0,
+    "guncel_sahne_kor_uygun_aday_sayisi": 1,
     "guncel_sahne_korlugu_kullanildi": false,
     "guncel_sahne_rotasyon_kurali": "SAHNE_TARIHINDEN_ITIBAREN_KUCUKTEN_BUYUGE_2_GUNLUK",
     "guncel_sahne_rotasyon_offset": null,
@@ -21076,8 +21078,8 @@
     "guncel_sahne_acil_kor_istisnasi": false,
     "guncel_sahne_kalici_gorunurluk_borcu": false,
     "guncel_sahne_yas_gun": 0,
-    "guncel_sahne_acil_kor_uygun_aday_sayisi": 0,
-    "guncel_sahne_ara_gun_rotasyon_offset": null,
+    "guncel_sahne_acil_kor_uygun_aday_sayisi": 1,
+    "guncel_sahne_ara_gun_rotasyon_offset": 0,
     "guncel_sahne_ara_gun_hedefi_zaten_kapsaniyor": false,
     "guncel_sahne_kalici_kor_rotasyon_offset": null
   },
@@ -21086,11 +21088,11 @@
     "saha_gorevi": false,
     "rotasyon_tarihi": "2026-12-17",
     "eslesme_yaricapi_m": 25,
-    "inceleme_guncel": false,
+    "inceleme_guncel": true,
     "arka_plan_kume_sayisi": 9,
     "uygulandi": false,
     "elendi": 0,
-    "neden": "GUNCEL_SAHNE_INCELEMESI_ESLESMIYOR"
+    "neden": "DEGISIKLIK_YOK"
   },
   "temporal_lokal_erken_izleme": [
     {
