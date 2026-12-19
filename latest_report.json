@@ -20592,6 +20592,9 @@
       "uydu_kanit_yasi_gun": 2,
       "uydu_onceligi": "NORMAL",
       "erken_parsel": true,
+      "parsel_sorgu": "https://parselsorgu.tkgm.gov.tr/#ara/cografi/38.324944/26.405508",
+      "ada_parsel_durumu": "MANUEL_DOGRULAMA_GEREKLI",
+      "parsel_notu": "Radar koordinatı yaklaşık değişim merkezidir; TKGM Parsel Sorgu haritasında manuel kontrol edilmelidir. Ada/parsel otomatik çıkarılmadı veya doğrulanmadı.",
       "gunluk_sira": 1
     },
     {
@@ -20622,6 +20625,9 @@
       "uydu_kanit_yasi_gun": 2,
       "uydu_onceligi": "NORMAL",
       "erken_parsel": true,
+      "parsel_sorgu": "https://parselsorgu.tkgm.gov.tr/#ara/cografi/38.302784/26.324230",
+      "ada_parsel_durumu": "MANUEL_DOGRULAMA_GEREKLI",
+      "parsel_notu": "Radar koordinatı yaklaşık değişim merkezidir; TKGM Parsel Sorgu haritasında manuel kontrol edilmelidir. Ada/parsel otomatik çıkarılmadı veya doğrulanmadı.",
       "gunluk_sira": 2
     },
     {
@@ -20652,6 +20658,9 @@
       "uydu_kanit_yasi_gun": 2,
       "uydu_onceligi": "NORMAL",
       "erken_parsel": true,
+      "parsel_sorgu": "https://parselsorgu.tkgm.gov.tr/#ara/cografi/38.315628/26.577708",
+      "ada_parsel_durumu": "MANUEL_DOGRULAMA_GEREKLI",
+      "parsel_notu": "Radar koordinatı yaklaşık değişim merkezidir; TKGM Parsel Sorgu haritasında manuel kontrol edilmelidir. Ada/parsel otomatik çıkarılmadı veya doğrulanmadı.",
       "gunluk_sira": 3
     }
   ],
