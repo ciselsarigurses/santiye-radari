@@ -1,5 +1,5 @@
 {
-  "rapor_tarihi": "2026-12-18",
+  "rapor_tarihi": "2026-12-19",
   "amac": "Güncel 250 m²+ ana Sentinel adaylarının bağlı bileşeninin analiz bbox kenarına değip değmediğini ölçerek alan/merkez koordinatı kırpma riskini görünür kılmak.",
   "politika": "DIAGNOSTIK_ONLY: 250 m² ana eşik, alarm ve saha görevi değişmez. Kenar teması bbox genişletme/yeniden ölçüm kanıtıdır; tek başına yeni alarm değildir.",
   "ana_uretim_esigi_m2": 250,
@@ -33,7 +33,7 @@
       "adaylar": [
         {
           "gorev_id": "UD478ABA2DA",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.3443,
           "boylam": 26.520785,
@@ -55,7 +55,7 @@
         },
         {
           "gorev_id": "UF9B04C16EF",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Uzunkuyu",
           "enlem": 38.291568,
           "boylam": 26.518381,
@@ -77,7 +77,7 @@
         },
         {
           "gorev_id": "U935ECCC109",
-          "oncelik": "ERKEN",
+          "oncelik": "GECİKEN",
           "mahalle": "Çiftlikköy",
           "enlem": 38.283518,
           "boylam": 26.261955,
@@ -99,7 +99,7 @@
         },
         {
           "gorev_id": "U8A11A9BE7E",
-          "oncelik": "ERKEN",
+          "oncelik": "GECİKEN",
           "mahalle": "Çiftlikköy",
           "enlem": 38.274383,
           "boylam": 26.269167,
@@ -143,7 +143,7 @@
         },
         {
           "gorev_id": "U09DD9217EE",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Çiftlikköy",
           "enlem": 38.272936,
           "boylam": 26.27844,
@@ -165,7 +165,7 @@
         },
         {
           "gorev_id": "U155A0DF683",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Çeşme",
           "enlem": 38.333446,
           "boylam": 26.300305,
@@ -187,7 +187,7 @@
         },
         {
           "gorev_id": "UBAE5ECC7B3",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.265519,
           "boylam": 26.300992,
@@ -209,7 +209,7 @@
         },
         {
           "gorev_id": "U25755F270C",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Çeşme",
           "enlem": 38.328833,
           "boylam": 26.302251,
@@ -231,7 +231,7 @@
         },
         {
           "gorev_id": "U6ED2639AEA",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Çeşme",
           "enlem": 38.333537,
           "boylam": 26.305685,
@@ -253,7 +253,7 @@
         },
         {
           "gorev_id": "U68B62B8E98",
-          "oncelik": "ERKEN",
+          "oncelik": "GECİKEN",
           "mahalle": "Dalyan",
           "enlem": 38.353254,
           "boylam": 26.304426,
@@ -275,7 +275,7 @@
         },
         {
           "gorev_id": "UDA3A5A8E38",
-          "oncelik": "ERKEN",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.29401,
           "boylam": 26.321826,
@@ -341,7 +341,7 @@
         },
         {
           "gorev_id": "U1D216DE2D9",
-          "oncelik": "ERKEN",
+          "oncelik": "GECİKEN",
           "mahalle": "Ovacık",
           "enlem": 38.264524,
           "boylam": 26.361664,
@@ -363,7 +363,7 @@
         },
         {
           "gorev_id": "U7C4451B997",
-          "oncelik": "ERKEN",
+          "oncelik": "GECİKEN",
           "mahalle": "Alaçatı",
           "enlem": 38.275197,
           "boylam": 26.381468,
@@ -407,7 +407,7 @@
         },
         {
           "gorev_id": "U41EFCFCEB3",
-          "oncelik": "ERKEN",
+          "oncelik": "GECİKEN",
           "mahalle": "Alaçatı",
           "enlem": 38.297809,
           "boylam": 26.38639,
@@ -429,7 +429,7 @@
         },
         {
           "gorev_id": "U9520E7D2E9",
-          "oncelik": "ERKEN",
+          "oncelik": "GECİKEN",
           "mahalle": "Alaçatı",
           "enlem": 38.299166,
           "boylam": 26.380895,
@@ -469,7 +469,7 @@
       "adaylar": [
         {
           "gorev_id": "UAD01A13F7D",
-          "oncelik": "ERKEN",
+          "oncelik": "GECİKEN",
           "mahalle": "Özbek",
           "enlem": 38.379032,
           "boylam": 26.679256,
@@ -491,7 +491,7 @@
         },
         {
           "gorev_id": "UDF086F8DDC",
-          "oncelik": "ORTA",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.427603,
           "boylam": 26.577135,
@@ -513,7 +513,7 @@
         },
         {
           "gorev_id": "UCEB1B70561",
-          "oncelik": "ORTA",
+          "oncelik": "GECİKEN",
           "mahalle": "Gülbahçe",
           "enlem": 38.323768,
           "boylam": 26.65052,
@@ -557,7 +557,7 @@
         },
         {
           "gorev_id": "U48AAF45A2F",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.27972,
           "boylam": 26.508559,
@@ -579,7 +579,7 @@
         },
         {
           "gorev_id": "UCB05741279",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.381565,
           "boylam": 26.615144,
@@ -601,7 +601,7 @@
         },
         {
           "gorev_id": "U9A8DD556B4",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.281619,
           "boylam": 26.513825,
@@ -623,7 +623,7 @@
         },
         {
           "gorev_id": "U51D498264B",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.341948,
           "boylam": 26.523099,
@@ -645,7 +645,7 @@
         },
         {
           "gorev_id": "UC16CE369C8",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.342853,
           "boylam": 26.530082,
@@ -667,7 +667,7 @@
         },
         {
           "gorev_id": "UD5689C8C26",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.340772,
           "boylam": 26.533402,
@@ -689,7 +689,7 @@
         },
         {
           "gorev_id": "U98AE73C4F1",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.334893,
           "boylam": 26.53386,
@@ -711,7 +711,7 @@
         },
         {
           "gorev_id": "U8CDAB662BF",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.326301,
           "boylam": 26.537066,
@@ -733,7 +733,7 @@
         },
         {
           "gorev_id": "UDDBBFE8317",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.33634,
           "boylam": 26.53718,
@@ -755,7 +755,7 @@
         },
         {
           "gorev_id": "U1FA133E42A",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.324853,
           "boylam": 26.54382,
@@ -777,7 +777,7 @@
         },
         {
           "gorev_id": "UA82EF58FF1",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Uzunkuyu",
           "enlem": 38.281257,
           "boylam": 26.580341,
@@ -799,7 +799,7 @@
         },
         {
           "gorev_id": "U8704D963BA",
-          "oncelik": "ERKEN",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.329738,
           "boylam": 26.578967,
@@ -887,7 +887,7 @@
         },
         {
           "gorev_id": "UEC7C9665CD",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.316261,
           "boylam": 26.569579,
@@ -909,7 +909,7 @@
         },
         {
           "gorev_id": "U258148ED01",
-          "oncelik": "ORTA",
+          "oncelik": "GECİKEN",
           "mahalle": "Uzunkuyu",
           "enlem": 38.300975,
           "boylam": 26.560993,
@@ -931,7 +931,7 @@
         },
         {
           "gorev_id": "UAB33E83248",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Uzunkuyu",
           "enlem": 38.289307,
           "boylam": 26.567748,
@@ -953,7 +953,7 @@
         },
         {
           "gorev_id": "U16F3A3BDBA",
-          "oncelik": "ERKEN",
+          "oncelik": "GECİKEN",
           "mahalle": "Uzunkuyu",
           "enlem": 38.285418,
           "boylam": 26.568549,
@@ -975,7 +975,7 @@
         },
         {
           "gorev_id": "U0723FC3004",
-          "oncelik": "YÜKSEK",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.334984,
           "boylam": 26.567061,
