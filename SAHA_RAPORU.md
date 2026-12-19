@@ -11,11 +11,9 @@
 
 ## Günün ilk 3 kontrolü
 
-> Bu bölüm yeni alarm üretmez. Taze ERKEN/PARSEL sinyalini gecikmiş backlog'un önünde tutar; gecikenlerde küçük-güçlü ve parsel ölçeğini geniş yüzey hareketlerinden önce kontrol ettirir. İki uydu bölgesi dengesi yalnız daha yüksek öncelikli adayı düşürmeden uygulanır.
+> **Temel/kepçe çoklu-kanıt kapısı aktif.** Genel BSI/toprak değişimi tek başına saha rotası üretmez; 250 m²+ aynı-sahne temel/kepçe desteği gerekir. TEKRAR_GIT insan kararı korunur.
 
-1. **PARSEL — Reisdere** · yaklaşık 800 m² · Görev `U466E9AF29F` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.324944,26.405508)
-2. **PARSEL — Musalla** · yaklaşık 900 m² · Görev `U219C469CD5` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.302784,26.324230)
-3. **PARSEL — Mevki doğrulanmadı** · yaklaşık 1.000 m² · Görev `U1E2F1EC676` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.315628,26.577708)
+Bugün çoklu-kanıt kapısını geçen operasyonel temel/kepçe noktası yok.
 
 ## Ek kuru zemin kalibrasyon kontrolü
 
