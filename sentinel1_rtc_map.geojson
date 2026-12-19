@@ -1,7 +1,7 @@
 {
   "alarm": false,
   "ana_sentinel_esigi_m2": 250,
-  "feature_count": 19,
+  "feature_count": 20,
   "features": [
     {
       "geometry": {
@@ -576,6 +576,44 @@
     {
       "geometry": {
         "coordinates": [
+          26.552178,
+          38.285961
+        ],
+        "type": "Point"
+      },
+      "id": "uzunkuyu:38.285961:26.552178",
+      "properties": {
+        "alan_m2": 200,
+        "alarm": false,
+        "arka_plan": false,
+        "bolge": "uzunkuyu",
+        "eski_tarih": "2026-12-11",
+        "harita_katmani": "SAR_MIKRO_DIAGNOSTIK",
+        "hedef_katmani": "MIKRO_DIAGNOSTIK",
+        "kaynak": "micro_site_decision_review.json",
+        "mahalle_yaklasik": "Uzunkuyu",
+        "mikro_guclu_diagnostik": true,
+        "mikro_saha_dogrulandi": false,
+        "neden": "MIKRO_GUCLU_DIAGNOSTIK",
+        "onceki_sar_lokal_degisim_skor_db": null,
+        "saha_dogrulanmis_yikim_onculu": false,
+        "saha_gorevi": false,
+        "saha_oncul_gorev_id": null,
+        "saha_oncul_son_tarih": null,
+        "sar_cevre_degisim_konservatif_db": 0.136,
+        "sar_cevre_degisim_tepe_db": 0.81,
+        "sar_kaynak_tipi": "BOLGESEL_RTC",
+        "sar_lokal_degisim_skor_db": 0.707,
+        "sar_mekansal_ayrim": "KARISIK_DUSUK_LOKALLIK",
+        "sar_polarizasyon_uyumu": "CIFT_POL_ZAYIF",
+        "temporal_durum": null,
+        "yeni_tarih": "2026-12-17"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           26.668036,
           38.286503
         ],
@@ -729,7 +767,7 @@
   "layer_counts": {
     "SAR_DUSUK_KANIT_ARKA_PLAN": 16,
     "SAR_GENIS_YUZEY_ARKA_PLAN": 1,
-    "SAR_MIKRO_DIAGNOSTIK": 2
+    "SAR_MIKRO_DIAGNOSTIK": 3
   },
   "mikro_aralik_m2": [
     150,
@@ -740,7 +778,7 @@
   "region_counts": {
     "cesme": 10,
     "gulbahce": 1,
-    "uzunkuyu": 8
+    "uzunkuyu": 9
   },
   "rtc_pair_dates": {
     "cesme": {
