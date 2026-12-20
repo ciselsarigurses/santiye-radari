@@ -1,5 +1,5 @@
 {
-  "rapor_tarihi": "2026-12-19",
+  "rapor_tarihi": "2026-12-20",
   "amac": "Güncel 250 m²+ ana Sentinel adaylarının bağlı bileşeninin analiz bbox kenarına değip değmediğini ölçerek alan/merkez koordinatı kırpma riskini görünür kılmak.",
   "politika": "DIAGNOSTIK_ONLY: 250 m² ana eşik, alarm ve saha görevi değişmez. Kenar teması bbox genişletme/yeniden ölçüm kanıtıdır; tek başına yeni alarm değildir.",
   "ana_uretim_esigi_m2": 250,
@@ -121,7 +121,7 @@
         },
         {
           "gorev_id": "U106AEE2D1D",
-          "oncelik": "PARSEL",
+          "oncelik": "GECİKEN",
           "mahalle": "Çiftlikköy",
           "enlem": 38.273569,
           "boylam": 26.269625,
@@ -297,7 +297,7 @@
         },
         {
           "gorev_id": "U219C469CD5",
-          "oncelik": "PARSEL",
+          "oncelik": "GECİKEN",
           "mahalle": "Musalla",
           "enlem": 38.302784,
           "boylam": 26.32423,
@@ -319,7 +319,7 @@
         },
         {
           "gorev_id": "UB4A865D460",
-          "oncelik": "PARSEL",
+          "oncelik": "GECİKEN",
           "mahalle": "Ovacık",
           "enlem": 38.262987,
           "boylam": 26.361549,
@@ -385,7 +385,7 @@
         },
         {
           "gorev_id": "U466E9AF29F",
-          "oncelik": "PARSEL",
+          "oncelik": "GECİKEN",
           "mahalle": "Reisdere",
           "enlem": 38.324944,
           "boylam": 26.405508,
@@ -535,7 +535,7 @@
         },
         {
           "gorev_id": "U231D2BF9BD",
-          "oncelik": "PARSEL",
+          "oncelik": "GECİKEN",
           "mahalle": "Ildır",
           "enlem": 38.383374,
           "boylam": 26.496882,
@@ -821,7 +821,7 @@
         },
         {
           "gorev_id": "U1E2F1EC676",
-          "oncelik": "PARSEL",
+          "oncelik": "GECİKEN",
           "mahalle": "Mevki doğrulanmadı",
           "enlem": 38.315628,
           "boylam": 26.577708,
