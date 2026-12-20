@@ -16,3 +16,10 @@
 1. **GECİKEN — Mevki doğrulanmadı** · yaklaşık 300 m² · Görev `U6097DE3C3D` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.281257,26.308089) · [Parsel Sorgu'da aç](https://parselsorgu.tkgm.gov.tr/#ara/cografi/38.281257/26.308089)
 2. **GECİKEN — Mevki doğrulanmadı** · yaklaşık 300 m² · Görev `U2C02CF22E0` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.291478,26.320681) · [Parsel Sorgu'da aç](https://parselsorgu.tkgm.gov.tr/#ara/cografi/38.291478/26.320681)
 3. **GECİKEN — Mevki doğrulanmadı** · yaklaşık 400 m² · Görev `UE96A2A2648` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.423262,26.547140) · [Parsel Sorgu'da aç](https://parselsorgu.tkgm.gov.tr/#ara/cografi/38.423262/26.547140)
+
+## Kör alan saha devriyesi
+
+> **Alarm değildir.** Tarihsel Sentinel görüntülerinde kara olduğu doğrulanmış fakat bulut/gölge veya geçersizlik nedeniyle halen gözlemsiz kalan alanlardan günlük en fazla iki nokta seçilir. Aktif radar görevlerinin en az 150 m dışındadır, iki uydu kutusunda aynı kör alanı iki kez göstermemek için 250 m mekânsal ayrım uygulanır ve güvenli alternatif varsa iki nokta farklı mahallelerden seçilir. Aynı görüntü günlerce değişmezse noktalar Çeşme yerel takvim gününe göre günlük rotasyonla değişir.
+
+1. **KÖR ALAN — Mevki doğrulanmadı** · yaklaşık 400 m² · kalıcı bulut/gölge · 6 açık kara referans sahnesi · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.183211,26.438248) · [Parsel Sorgu'da aç](https://parselsorgu.tkgm.gov.tr/#ara/cografi/38.183211/26.438248)
+   - Saha notu: Bu bir şantiye alarmı değildir. Noktaya giderken çevrede yeni hafriyat, kazı, temel veya şantiye kurulumu görülürse fotoğraf ve konumla normal saha kaydı aç.
