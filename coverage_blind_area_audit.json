@@ -1,5 +1,5 @@
 {
-  "olusturma": "2026-12-17 18:06 +0300",
+  "olusturma": "2026-12-22 18:52 +0300",
   "amac": "Son açık Sentinel tarihlerinde SCL=4/5 ile kara olduğu bağımsız olarak kanıtlanan piksellerde, ana çift ve mevcut eski/yeni bulut-gölge zaman-serisi tamamlamalarından sonra gözlemsiz kalan alanı ve üretime dokunmadan çoklu uygun yedek sahnelerin yalnız kapsama bakımından sağlayabileceği ek geri kazanımı ölçmek; alarm veya görev üretmez.",
   "minimum_alan_m2": 250,
   "kara_referans_sahne_tavani": 8,
@@ -21,55 +21,40 @@
         "23.10.2026"
       ],
       "analiz_piksel_m_yaklasik": 10.0,
-      "kara_referans_sahne_sayisi": 6,
+      "kara_referans_sahne_sayisi": 5,
       "kara_referans_tarihleri": [
         "04.12.2026",
         "24.11.2026",
         "14.11.2026",
         "07.11.2026",
-        "23.10.2026",
-        "18.10.2026"
+        "23.10.2026"
       ],
-      "kara_hedef_piksel": 3433809,
-      "su_referansli_piksel": 4049712,
-      "cozumlenmemis_yuzey_piksel": 1391,
-      "cozumlenmemis_yuzey_yuzde": 0.0186,
-      "cozumlenmemis_250m2_ustu_kume": 24,
-      "ana_cift_kor_piksel": 73377,
-      "ana_cift_kor_yuzde": 2.1369,
-      "zaman_serisiyle_geri_kazanilan_piksel": 39761,
-      "zaman_serisiyle_geri_kazanilan_yuzde": 1.1579,
-      "kalan_kor_piksel": 33616,
-      "kalan_kor_yuzde": 0.979,
-      "kalan_250m2_ustu_kume": 1378,
+      "kara_hedef_piksel": 3429025,
+      "su_referansli_piksel": 4051701,
+      "cozumlenmemis_yuzey_piksel": 4186,
+      "cozumlenmemis_yuzey_yuzde": 0.0559,
+      "cozumlenmemis_250m2_ustu_kume": 56,
+      "ana_cift_kor_piksel": 68845,
+      "ana_cift_kor_yuzde": 2.0077,
+      "zaman_serisiyle_geri_kazanilan_piksel": 39753,
+      "zaman_serisiyle_geri_kazanilan_yuzde": 1.1593,
+      "kalan_kor_piksel": 29092,
+      "kalan_kor_yuzde": 0.8484,
+      "kalan_250m2_ustu_kume": 1299,
       "en_buyuk_kalan_kor_alan_m2": 222821,
-      "coklu_yedek_toplam_geri_kazanilan_piksel": 43248,
-      "coklu_yedek_ek_geri_kazanilan_piksel": 3487,
-      "coklu_yedek_ek_geri_kazanilan_yuzde": 0.1015,
-      "coklu_yedek_sonrasi_kalan_kor_piksel": 30129,
-      "coklu_yedek_sonrasi_kalan_kor_yuzde": 0.8774,
-      "coklu_yedek_sonrasi_250m2_ustu_kume": 1362,
-      "coklu_yedek_sonrasi_en_buyuk_kor_alan_m2": 184618,
+      "coklu_yedek_toplam_geri_kazanilan_piksel": 43224,
+      "coklu_yedek_ek_geri_kazanilan_piksel": 3471,
+      "coklu_yedek_ek_geri_kazanilan_yuzde": 0.1012,
+      "coklu_yedek_sonrasi_kalan_kor_piksel": 25621,
+      "coklu_yedek_sonrasi_kalan_kor_yuzde": 0.7472,
+      "coklu_yedek_sonrasi_250m2_ustu_kume": 1277,
+      "coklu_yedek_sonrasi_en_buyuk_kor_alan_m2": 102810,
       "ornekler": [
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
           "enlem": 38.358681,
           "boylam": 26.52502,
           "alan_m2": 222821,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.206999,
-          "boylam": 26.528569,
-          "alan_m2": 184618,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.196236,
-          "boylam": 26.525135,
-          "alan_m2": 118511,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
@@ -81,9 +66,9 @@
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.183844,
-          "boylam": 26.527997,
-          "alan_m2": 101210,
+          "enlem": 38.183573,
+          "boylam": 26.527768,
+          "alan_m2": 79208,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
@@ -108,13 +93,6 @@
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.229521,
-          "boylam": 26.519754,
-          "alan_m2": 54605,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
           "mahalle_yaklasik": "Musalla",
           "enlem": 38.317798,
           "boylam": 26.291948,
@@ -122,11 +100,18 @@
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
-          "mahalle_yaklasik": "Reisdere",
-          "enlem": 38.297809,
-          "boylam": 26.412376,
-          "alan_m2": 39904,
-          "neden": "KARISIK_GECERSIZLIK"
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.22934,
+          "boylam": 26.51964,
+          "alan_m2": 48205,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.196055,
+          "boylam": 26.524906,
+          "alan_m2": 43204,
+          "neden": "BULUT_GOLGE_KALICI"
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
@@ -134,13 +119,27 @@
           "boylam": 26.528912,
           "alan_m2": 39704,
           "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.208446,
+          "boylam": 26.52834,
+          "alan_m2": 39204,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Alaçatı",
+          "enlem": 38.263982,
+          "boylam": 26.37872,
+          "alan_m2": 37804,
+          "neden": "KARISIK_GECERSIZLIK"
         }
       ],
       "kor_alan_devriye_ornekleri": [
         {
-          "mahalle_yaklasik": "Ildır",
-          "enlem": 38.37044,
-          "boylam": 26.471789,
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.332723,
+          "boylam": 26.38765,
           "alan_m2": 300,
           "neden": "BULUT_GOLGE_KALICI"
         },
@@ -153,8 +152,15 @@
         },
         {
           "mahalle_yaklasik": "Dalyan",
-          "enlem": 38.346471,
-          "boylam": 26.322856,
+          "enlem": 38.341406,
+          "boylam": 26.288285,
+          "alan_m2": 400,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Dalyan",
+          "enlem": 38.346652,
+          "boylam": 26.321712,
           "alan_m2": 400,
           "neden": "BULUT_GOLGE_KALICI"
         },
@@ -166,23 +172,23 @@
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
-          "mahalle_yaklasik": "Dalyan",
-          "enlem": 38.351898,
-          "boylam": 26.3232,
-          "alan_m2": 400,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Dalyan",
-          "enlem": 38.372249,
-          "boylam": 26.28611,
-          "alan_m2": 400,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
           "mahalle_yaklasik": "Germiyan",
           "enlem": 38.337335,
           "boylam": 26.524791,
+          "alan_m2": 400,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Ildır",
+          "enlem": 38.363927,
+          "boylam": 26.465264,
+          "alan_m2": 400,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Ildır",
+          "enlem": 38.37261,
+          "boylam": 26.473048,
           "alan_m2": 400,
           "neden": "BULUT_GOLGE_KALICI"
         },
@@ -201,23 +207,9 @@
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
-          "mahalle_yaklasik": "Ildır",
-          "enlem": 38.393504,
-          "boylam": 26.466409,
-          "alan_m2": 400,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
           "mahalle_yaklasik": "Ilıca",
           "enlem": 38.31816,
           "boylam": 26.347812,
-          "alan_m2": 400,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Ilıca",
-          "enlem": 38.329828,
-          "boylam": 26.344492,
           "alan_m2": 400,
           "neden": "BULUT_GOLGE_KALICI"
         },
@@ -236,9 +228,9 @@
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.183211,
-          "boylam": 26.438248,
+          "mahalle_yaklasik": "Çeşme",
+          "enlem": 38.327567,
+          "boylam": 26.297786,
           "alan_m2": 400,
           "neden": "BULUT_GOLGE_KALICI"
         },
@@ -285,16 +277,16 @@
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
-          "mahalle_yaklasik": "Çeşme",
-          "enlem": 38.322411,
-          "boylam": 26.299618,
+          "mahalle_yaklasik": "Dalyan",
+          "enlem": 38.354973,
+          "boylam": 26.284507,
           "alan_m2": 800,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
           "mahalle_yaklasik": "Çeşme",
-          "enlem": 38.327115,
-          "boylam": 26.299732,
+          "enlem": 38.322411,
+          "boylam": 26.299618,
           "alan_m2": 800,
           "neden": "BULUT_GOLGE_KALICI"
         },
@@ -321,15 +313,15 @@
         },
         {
           "mahalle_yaklasik": "Alaçatı",
-          "enlem": 38.261087,
-          "boylam": 26.390626,
+          "enlem": 38.262625,
+          "boylam": 26.377805,
           "alan_m2": 400,
           "neden": "KARISIK_GECERSIZLIK"
         },
         {
           "mahalle_yaklasik": "Alaçatı",
-          "enlem": 38.262625,
-          "boylam": 26.377805,
+          "enlem": 38.269228,
+          "boylam": 26.376774,
           "alan_m2": 400,
           "neden": "KARISIK_GECERSIZLIK"
         },
@@ -344,6 +336,13 @@
           "mahalle_yaklasik": "Ilıca",
           "enlem": 38.306854,
           "boylam": 26.368418,
+          "alan_m2": 400,
+          "neden": "KARISIK_GECERSIZLIK"
+        },
+        {
+          "mahalle_yaklasik": "Ilıca",
+          "enlem": 38.309025,
+          "boylam": 26.361091,
           "alan_m2": 400,
           "neden": "KARISIK_GECERSIZLIK"
         },
@@ -363,8 +362,8 @@
         },
         {
           "mahalle_yaklasik": "Musalla",
-          "enlem": 38.305678,
-          "boylam": 26.28176,
+          "enlem": 38.305859,
+          "boylam": 26.281302,
           "alan_m2": 400,
           "neden": "KARISIK_GECERSIZLIK"
         },
@@ -384,8 +383,8 @@
         },
         {
           "mahalle_yaklasik": "Reisdere",
-          "enlem": 38.298985,
-          "boylam": 26.406538,
+          "enlem": 38.296272,
+          "boylam": 26.410201,
           "alan_m2": 400,
           "neden": "KARISIK_GECERSIZLIK"
         },
@@ -412,15 +411,15 @@
         },
         {
           "mahalle_yaklasik": "Şifne",
-          "enlem": 38.34032,
-          "boylam": 26.425884,
+          "enlem": 38.332723,
+          "boylam": 26.41375,
           "alan_m2": 400,
           "neden": "KARISIK_GECERSIZLIK"
         },
         {
           "mahalle_yaklasik": "Şifne",
-          "enlem": 38.344933,
-          "boylam": 26.434241,
+          "enlem": 38.332994,
+          "boylam": 26.401387,
           "alan_m2": 400,
           "neden": "KARISIK_GECERSIZLIK"
         },
@@ -442,20 +441,6 @@
       "coklu_yedek_sonrasi_ornekler": [
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.206999,
-          "boylam": 26.528569,
-          "alan_m2": 184618,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.196236,
-          "boylam": 26.525135,
-          "alan_m2": 118511,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
           "enlem": 38.359495,
           "boylam": 26.510367,
           "alan_m2": 102810,
@@ -463,9 +448,9 @@
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.183844,
-          "boylam": 26.527997,
-          "alan_m2": 101210,
+          "enlem": 38.183573,
+          "boylam": 26.527768,
+          "alan_m2": 79208,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
@@ -483,13 +468,6 @@
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.229521,
-          "boylam": 26.519754,
-          "alan_m2": 54605,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
           "mahalle_yaklasik": "Musalla",
           "enlem": 38.317798,
           "boylam": 26.291948,
@@ -497,17 +475,24 @@
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
-          "mahalle_yaklasik": "Reisdere",
-          "enlem": 38.297809,
-          "boylam": 26.412376,
-          "alan_m2": 39904,
-          "neden": "KARISIK_GECERSIZLIK"
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.22934,
+          "boylam": 26.51964,
+          "alan_m2": 48205,
+          "neden": "BULUT_GOLGE_KALICI"
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.21324,
-          "boylam": 26.528111,
-          "alan_m2": 38204,
+          "enlem": 38.196055,
+          "boylam": 26.524906,
+          "alan_m2": 43204,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.208446,
+          "boylam": 26.52834,
+          "alan_m2": 39204,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
@@ -523,91 +508,105 @@
           "boylam": 26.509566,
           "alan_m2": 31603,
           "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.363475,
+          "boylam": 26.528912,
+          "alan_m2": 30803,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Germiyan",
+          "enlem": 38.341858,
+          "boylam": 26.496172,
+          "alan_m2": 27203,
+          "neden": "BULUT_GOLGE_KALICI"
         }
       ],
       "cozumlenmemis_yuzey_ornekleri": [
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.197321,
-          "boylam": 26.526852,
-          "alan_m2": 41704,
+          "enlem": 38.204647,
+          "boylam": 26.52834,
+          "alan_m2": 104010,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.203562,
-          "boylam": 26.527653,
-          "alan_m2": 31203,
+          "enlem": 38.19723,
+          "boylam": 26.526394,
+          "alan_m2": 76007,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.214777,
-          "boylam": 26.529485,
-          "alan_m2": 25802,
+          "enlem": 38.213873,
+          "boylam": 26.528912,
+          "alan_m2": 56205,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.18511,
-          "boylam": 26.52937,
-          "alan_m2": 25602,
+          "enlem": 38.18502,
+          "boylam": 26.529141,
+          "alan_m2": 47605,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.199673,
-          "boylam": 26.429319,
+          "enlem": 38.209803,
+          "boylam": 26.529141,
+          "alan_m2": 45204,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.194879,
+          "boylam": 26.524219,
+          "alan_m2": 27203,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.199582,
+          "boylam": 26.429662,
+          "alan_m2": 7601,
+          "neden": "KARISIK_GECERSIZLIK"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.229792,
+          "boylam": 26.519869,
+          "alan_m2": 6401,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.209351,
+          "boylam": 26.411689,
+          "alan_m2": 5200,
+          "neden": "KARISIK_GECERSIZLIK"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.192527,
+          "boylam": 26.458395,
+          "alan_m2": 4400,
+          "neden": "KARISIK_GECERSIZLIK"
+        },
+        {
+          "mahalle_yaklasik": "Çeşme",
+          "enlem": 38.332632,
+          "boylam": 26.293894,
+          "alan_m2": 3200,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.201753,
+          "boylam": 26.424396,
           "alan_m2": 2400,
-          "neden": "KARISIK_GECERSIZLIK"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.426337,
-          "boylam": 26.339799,
-          "alan_m2": 1600,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.200848,
-          "boylam": 26.429548,
-          "alan_m2": 1200,
-          "neden": "KARISIK_GECERSIZLIK"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.425523,
-          "boylam": 26.353307,
-          "alan_m2": 800,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Ildır",
-          "enlem": 38.375233,
-          "boylam": 26.464348,
-          "alan_m2": 800,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Ildır",
-          "enlem": 38.363656,
-          "boylam": 26.463203,
-          "alan_m2": 800,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Dalyan",
-          "enlem": 38.343486,
-          "boylam": 26.317018,
-          "alan_m2": 800,
-          "neden": "KARISIK_GECERSIZLIK"
-        },
-        {
-          "mahalle_yaklasik": "Dalyan",
-          "enlem": 38.34222,
-          "boylam": 26.317476,
-          "alan_m2": 800,
           "neden": "BULUT_GOLGE_KALICI"
         }
       ],
@@ -629,48 +628,40 @@
         "23.10.2026"
       ],
       "analiz_piksel_m_yaklasik": 10.0,
-      "kara_referans_sahne_sayisi": 6,
+      "kara_referans_sahne_sayisi": 5,
       "kara_referans_tarihleri": [
         "04.12.2026",
         "24.11.2026",
         "14.11.2026",
         "07.11.2026",
-        "23.10.2026",
-        "18.10.2026"
+        "23.10.2026"
       ],
-      "kara_hedef_piksel": 4652810,
-      "su_referansli_piksel": 889465,
-      "cozumlenmemis_yuzey_piksel": 10601,
-      "cozumlenmemis_yuzey_yuzde": 0.1909,
-      "cozumlenmemis_250m2_ustu_kume": 50,
-      "ana_cift_kor_piksel": 202998,
-      "ana_cift_kor_yuzde": 4.3629,
-      "zaman_serisiyle_geri_kazanilan_piksel": 95159,
-      "zaman_serisiyle_geri_kazanilan_yuzde": 2.0452,
-      "kalan_kor_piksel": 107839,
-      "kalan_kor_yuzde": 2.3177,
-      "kalan_250m2_ustu_kume": 671,
-      "en_buyuk_kalan_kor_alan_m2": 3861079,
-      "coklu_yedek_toplam_geri_kazanilan_piksel": 149630,
-      "coklu_yedek_ek_geri_kazanilan_piksel": 54471,
-      "coklu_yedek_ek_geri_kazanilan_yuzde": 1.1707,
-      "coklu_yedek_sonrasi_kalan_kor_piksel": 53368,
-      "coklu_yedek_sonrasi_kalan_kor_yuzde": 1.147,
-      "coklu_yedek_sonrasi_250m2_ustu_kume": 583,
-      "coklu_yedek_sonrasi_en_buyuk_kor_alan_m2": 443678,
+      "kara_hedef_piksel": 4643268,
+      "su_referansli_piksel": 890250,
+      "cozumlenmemis_yuzey_piksel": 19358,
+      "cozumlenmemis_yuzey_yuzde": 0.3486,
+      "cozumlenmemis_250m2_ustu_kume": 74,
+      "ana_cift_kor_piksel": 193664,
+      "ana_cift_kor_yuzde": 4.1709,
+      "zaman_serisiyle_geri_kazanilan_piksel": 95151,
+      "zaman_serisiyle_geri_kazanilan_yuzde": 2.0492,
+      "kalan_kor_piksel": 98513,
+      "kalan_kor_yuzde": 2.1216,
+      "kalan_250m2_ustu_kume": 664,
+      "en_buyuk_kalan_kor_alan_m2": 3860679,
+      "coklu_yedek_toplam_geri_kazanilan_piksel": 149610,
+      "coklu_yedek_ek_geri_kazanilan_piksel": 54459,
+      "coklu_yedek_ek_geri_kazanilan_yuzde": 1.1729,
+      "coklu_yedek_sonrasi_kalan_kor_piksel": 44054,
+      "coklu_yedek_sonrasi_kalan_kor_yuzde": 0.9488,
+      "coklu_yedek_sonrasi_250m2_ustu_kume": 574,
+      "coklu_yedek_sonrasi_en_buyuk_kor_alan_m2": 195734,
       "ornekler": [
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
           "enlem": 38.3282,
           "boylam": 26.561451,
-          "alan_m2": 3861079,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.209079,
-          "boylam": 26.532372,
-          "alan_m2": 443678,
+          "alan_m2": 3860679,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
@@ -681,20 +672,6 @@
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
-          "mahalle_yaklasik": "Uzunkuyu",
-          "enlem": 38.264343,
-          "boylam": 26.573014,
-          "alan_m2": 333059,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.188095,
-          "boylam": 26.532944,
-          "alan_m2": 237042,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
           "enlem": 38.358681,
           "boylam": 26.525045,
@@ -702,10 +679,10 @@
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.190718,
-          "boylam": 26.553437,
-          "alan_m2": 179432,
+          "mahalle_yaklasik": "Uzunkuyu",
+          "enlem": 38.265157,
+          "boylam": 26.572899,
+          "alan_m2": 196535,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
@@ -717,16 +694,16 @@
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.244445,
-          "boylam": 26.588469,
-          "alan_m2": 163429,
+          "enlem": 38.250776,
+          "boylam": 26.637354,
+          "alan_m2": 135524,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.250776,
-          "boylam": 26.637354,
-          "alan_m2": 135524,
+          "enlem": 38.24544,
+          "boylam": 26.58721,
+          "alan_m2": 131123,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
@@ -738,9 +715,30 @@
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.196236,
-          "boylam": 26.525159,
-          "alan_m2": 119121,
+          "enlem": 38.186919,
+          "boylam": 26.530197,
+          "alan_m2": 121721,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.211612,
+          "boylam": 26.535692,
+          "alan_m2": 119621,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.356691,
+          "boylam": 26.534433,
+          "alan_m2": 114020,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.272212,
+          "boylam": 26.641132,
+          "alan_m2": 113720,
           "neden": "BULUT_GOLGE_KALICI"
         }
       ],
@@ -789,8 +787,15 @@
         },
         {
           "mahalle_yaklasik": "Ildır",
-          "enlem": 38.37044,
-          "boylam": 26.47158,
+          "enlem": 38.363927,
+          "boylam": 26.465284,
+          "alan_m2": 400,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Ildır",
+          "enlem": 38.37261,
+          "boylam": 26.472954,
           "alan_m2": 400,
           "neden": "BULUT_GOLGE_KALICI"
         },
@@ -805,13 +810,6 @@
           "mahalle_yaklasik": "Ildır",
           "enlem": 38.377947,
           "boylam": 26.483029,
-          "alan_m2": 400,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Ildır",
-          "enlem": 38.393504,
-          "boylam": 26.466429,
           "alan_m2": 400,
           "neden": "BULUT_GOLGE_KALICI"
         },
@@ -833,6 +831,13 @@
           "mahalle_yaklasik": "Mevki doğrulanmadı",
           "enlem": 38.182397,
           "boylam": 26.488753,
+          "alan_m2": 400,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Uzunkuyu",
+          "enlem": 38.268775,
+          "boylam": 26.53615,
           "alan_m2": 400,
           "neden": "BULUT_GOLGE_KALICI"
         },
@@ -866,8 +871,8 @@
         },
         {
           "mahalle_yaklasik": "Özbek",
-          "enlem": 38.357867,
-          "boylam": 26.67937,
+          "enlem": 38.358229,
+          "boylam": 26.675478,
           "alan_m2": 400,
           "neden": "BULUT_GOLGE_KALICI"
         },
@@ -893,13 +898,6 @@
           "neden": "KARISIK_GECERSIZLIK"
         },
         {
-          "mahalle_yaklasik": "Uzunkuyu",
-          "enlem": 38.28795,
-          "boylam": 26.564886,
-          "alan_m2": 3201,
-          "neden": "KARISIK_GECERSIZLIK"
-        },
-        {
           "mahalle_yaklasik": "Germiyan",
           "enlem": 38.341858,
           "boylam": 26.496195,
@@ -909,38 +907,10 @@
       ],
       "coklu_yedek_sonrasi_ornekler": [
         {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.209079,
-          "boylam": 26.532372,
-          "alan_m2": 443678,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
           "mahalle_yaklasik": "Uzunkuyu",
-          "enlem": 38.264343,
-          "boylam": 26.573014,
-          "alan_m2": 332258,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.188095,
-          "boylam": 26.532944,
-          "alan_m2": 236242,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.190718,
-          "boylam": 26.553437,
-          "alan_m2": 179432,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.245168,
-          "boylam": 26.589156,
-          "alan_m2": 153827,
+          "enlem": 38.265157,
+          "boylam": 26.572899,
+          "alan_m2": 195734,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
@@ -966,23 +936,23 @@
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.196236,
-          "boylam": 26.525159,
-          "alan_m2": 119121,
+          "enlem": 38.24562,
+          "boylam": 26.587439,
+          "alan_m2": 121521,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.252223,
-          "boylam": 26.580913,
-          "alan_m2": 110819,
+          "enlem": 38.186196,
+          "boylam": 26.529281,
+          "alan_m2": 120921,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
-          "mahalle_yaklasik": "Uzunkuyu",
-          "enlem": 38.276373,
-          "boylam": 26.559161,
-          "alan_m2": 110719,
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.211612,
+          "boylam": 26.535692,
+          "alan_m2": 119621,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
@@ -991,21 +961,77 @@
           "boylam": 26.656702,
           "alan_m2": 110419,
           "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.252223,
+          "boylam": 26.580913,
+          "alan_m2": 106019,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.359495,
+          "boylam": 26.510391,
+          "alan_m2": 102818,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.190718,
+          "boylam": 26.553323,
+          "alan_m2": 99718,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.272212,
+          "boylam": 26.641132,
+          "alan_m2": 92916,
+          "neden": "BULUT_GOLGE_KALICI"
         }
       ],
       "cozumlenmemis_yuzey_ornekleri": [
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.187372,
-          "boylam": 26.535005,
-          "alan_m2": 268547,
+          "enlem": 38.187552,
+          "boylam": 26.535806,
+          "alan_m2": 405471,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.263982,
-          "boylam": 26.576448,
-          "alan_m2": 266747,
+          "enlem": 38.263801,
+          "boylam": 26.57496,
+          "alan_m2": 401271,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.207903,
+          "boylam": 26.530426,
+          "alan_m2": 319556,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.245259,
+          "boylam": 26.588813,
+          "alan_m2": 84915,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.214054,
+          "boylam": 26.529166,
+          "alan_m2": 80014,
+          "neden": "BULUT_GOLGE_KALICI"
+        },
+        {
+          "mahalle_yaklasik": "Mevki doğrulanmadı",
+          "enlem": 38.19723,
+          "boylam": 26.526304,
+          "alan_m2": 77214,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
@@ -1017,37 +1043,16 @@
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.208808,
-          "boylam": 26.531914,
-          "alan_m2": 53209,
+          "enlem": 38.253309,
+          "boylam": 26.582631,
+          "alan_m2": 56810,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.253399,
-          "boylam": 26.582745,
-          "alan_m2": 52009,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.245168,
-          "boylam": 26.587897,
-          "alan_m2": 49809,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.214687,
-          "boylam": 26.529853,
-          "alan_m2": 47208,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.197321,
-          "boylam": 26.526877,
-          "alan_m2": 42407,
+          "mahalle_yaklasik": "Uzunkuyu",
+          "enlem": 38.276373,
+          "boylam": 26.558932,
+          "alan_m2": 55610,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
@@ -1059,23 +1064,16 @@
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.188457,
-          "boylam": 26.543591,
-          "alan_m2": 32006,
+          "enlem": 38.192979,
+          "boylam": 26.557101,
+          "alan_m2": 30205,
           "neden": "BULUT_GOLGE_KALICI"
         },
         {
           "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.203562,
-          "boylam": 26.527678,
-          "alan_m2": 31205,
-          "neden": "BULUT_GOLGE_KALICI"
-        },
-        {
-          "mahalle_yaklasik": "Mevki doğrulanmadı",
-          "enlem": 38.217129,
-          "boylam": 26.532715,
-          "alan_m2": 22804,
+          "enlem": 38.194879,
+          "boylam": 26.524129,
+          "alan_m2": 26905,
           "neden": "BULUT_GOLGE_KALICI"
         }
       ],
