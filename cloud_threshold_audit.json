@@ -8,7 +8,7 @@
   "lokal_kara_min_yuzde": 50.0,
   "alarm_uretmez": true,
   "saha_gorevi_uretmez": true,
-  "dikkat_hedef_aday_sayisi": 5,
+  "dikkat_hedef_aday_sayisi": 0,
   "uyarilar": [],
   "hedefler": [
     {
@@ -22,29 +22,13 @@
         26.53,
         38.43
       ],
-      "production_item": "S2A_T35SMC_20261204T090418_L2A",
-      "production_date": "04.12.2026 09:09Z",
+      "production_item": "S2B_T35SMC_20261217T090406_L2A",
+      "production_date": "17.12.2026 09:09Z",
       "newer_candidates": [
         {
-          "item": "S2A_T35SMC_20261214T090303_L2A",
-          "tarih": "14.12.2026 09:09Z",
-          "global_bulut": 79.52,
-          "aoi_kapali": 97.38,
-          "aoi_yeterince_acik": false,
-          "lokal_kara_pencere": {
-            "kapali_yuzde": 0.28,
-            "kara_yuzde": 100.0,
-            "merkez_enlem": 38.348596,
-            "merkez_boylam": 26.518552,
-            "yaklasik_pencere_m": 2000,
-            "adim_m": 1000
-          },
-          "lokal_kara_pencere_yeterince_acik": true
-        },
-        {
-          "item": "S2C_T35SMC_20261212T090654_L2A",
-          "tarih": "12.12.2026 09:09Z",
-          "global_bulut": 99.1,
+          "item": "S2C_T35SMC_20261222T090711_L2A",
+          "tarih": "22.12.2026 09:09Z",
+          "global_bulut": 96.56,
           "aoi_kapali": 100.0,
           "aoi_yeterince_acik": false,
           "lokal_kara_pencere": {
@@ -56,22 +40,6 @@
             "adim_m": 1000
           },
           "lokal_kara_pencere_yeterince_acik": false
-        },
-        {
-          "item": "S2B_T35SMC_20261207T090356_L2A",
-          "tarih": "07.12.2026 09:09Z",
-          "global_bulut": 50.84,
-          "aoi_kapali": 45.72,
-          "aoi_yeterince_acik": false,
-          "lokal_kara_pencere": {
-            "kapali_yuzde": 0.0,
-            "kara_yuzde": 100.0,
-            "merkez_enlem": 38.203878,
-            "merkez_boylam": 26.506189,
-            "yaklasik_pencere_m": 2000,
-            "adim_m": 1000
-          },
-          "lokal_kara_pencere_yeterince_acik": true
         }
       ]
     },
@@ -86,29 +54,13 @@
         26.68,
         38.43
       ],
-      "production_item": "S2A_T35SMC_20261204T090418_L2A",
-      "production_date": "04.12.2026 09:09Z",
+      "production_item": "S2B_T35SMC_20261217T090406_L2A",
+      "production_date": "17.12.2026 09:09Z",
       "newer_candidates": [
         {
-          "item": "S2A_T35SMC_20261214T090303_L2A",
-          "tarih": "14.12.2026 09:09Z",
-          "global_bulut": 79.52,
-          "aoi_kapali": 82.69,
-          "aoi_yeterince_acik": false,
-          "lokal_kara_pencere": {
-            "kapali_yuzde": 0.16,
-            "kara_yuzde": 100.0,
-            "merkez_enlem": 38.348596,
-            "merkez_boylam": 26.518725,
-            "yaklasik_pencere_m": 2000,
-            "adim_m": 1000
-          },
-          "lokal_kara_pencere_yeterince_acik": true
-        },
-        {
-          "item": "S2C_T35SMC_20261212T090654_L2A",
-          "tarih": "12.12.2026 09:09Z",
-          "global_bulut": 99.1,
+          "item": "S2C_T35SMC_20261222T090711_L2A",
+          "tarih": "22.12.2026 09:09Z",
+          "global_bulut": 96.56,
           "aoi_kapali": 100.0,
           "aoi_yeterince_acik": false,
           "lokal_kara_pencere": {
@@ -120,22 +72,6 @@
             "adim_m": 1000
           },
           "lokal_kara_pencere_yeterince_acik": false
-        },
-        {
-          "item": "S2B_T35SMC_20261207T090356_L2A",
-          "tarih": "07.12.2026 09:09Z",
-          "global_bulut": 50.84,
-          "aoi_kapali": 42.95,
-          "aoi_yeterince_acik": false,
-          "lokal_kara_pencere": {
-            "kapali_yuzde": 0.0,
-            "kara_yuzde": 100.0,
-            "merkez_enlem": 38.203878,
-            "merkez_boylam": 26.507271,
-            "yaklasik_pencere_m": 2000,
-            "adim_m": 1000
-          },
-          "lokal_kara_pencere_yeterince_acik": true
         }
       ]
     },
@@ -150,49 +86,17 @@
         26.668464,
         38.350868
       ],
-      "production_item": "S2A_T35SMC_20261204T090418_L2A",
-      "production_date": "04.12.2026 09:09Z",
+      "production_item": "S2B_T35SMC_20261217T090406_L2A",
+      "production_date": "17.12.2026 09:09Z",
       "newer_candidates": [
         {
-          "item": "S2A_T35SMC_20261214T090303_L2A",
-          "tarih": "14.12.2026 09:09Z",
-          "global_bulut": 79.52,
-          "aoi_kapali": 25.25,
-          "aoi_yeterince_acik": false,
-          "lokal_kara_pencere": {
-            "kapali_yuzde": 1.17,
-            "kara_yuzde": 98.92,
-            "merkez_enlem": 38.33278,
-            "merkez_boylam": 26.634108,
-            "yaklasik_pencere_m": 2000,
-            "adim_m": 1000
-          },
-          "lokal_kara_pencere_yeterince_acik": true
-        },
-        {
-          "item": "S2C_T35SMC_20261212T090654_L2A",
-          "tarih": "12.12.2026 09:09Z",
-          "global_bulut": 99.1,
+          "item": "S2C_T35SMC_20261222T090711_L2A",
+          "tarih": "22.12.2026 09:09Z",
+          "global_bulut": 96.56,
           "aoi_kapali": 100.0,
           "aoi_yeterince_acik": false,
           "lokal_kara_pencere": {
             "kapali_yuzde": 100.0,
-            "kara_yuzde": 100.0,
-            "merkez_enlem": 38.323736,
-            "merkez_boylam": 26.634108,
-            "yaklasik_pencere_m": 2000,
-            "adim_m": 1000
-          },
-          "lokal_kara_pencere_yeterince_acik": false
-        },
-        {
-          "item": "S2B_T35SMC_20261207T090356_L2A",
-          "tarih": "07.12.2026 09:09Z",
-          "global_bulut": 50.84,
-          "aoi_kapali": 34.95,
-          "aoi_yeterince_acik": false,
-          "lokal_kara_pencere": {
-            "kapali_yuzde": 29.36,
             "kara_yuzde": 100.0,
             "merkez_enlem": 38.323736,
             "merkez_boylam": 26.634108,
