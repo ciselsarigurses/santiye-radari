@@ -20830,7 +20830,7 @@
     "kanit_durumu": "MANUEL_LINK_KANIT_DEGIL",
     "oncelik_etkisi": "YOK_DOGRULANANA_KADAR"
   },
-  "temel_kazi_kapisi_arka_plan_sayi": 3,
+  "temel_kazi_kapisi_arka_plan_sayi": 0,
   "temel_kazi_kapisi_aktif": true,
   "temporal_lokal_erken_izleme": [
     {
