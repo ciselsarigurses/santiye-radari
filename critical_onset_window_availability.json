@@ -1,6 +1,6 @@
 {
   "surum": 1,
-  "olusturma_utc": "2026-12-26T23:56:26+00:00",
+  "olusturma_utc": "2026-12-27T06:21:52+00:00",
   "amac": "15-17 Eylül 2026 kazı başlangıç penceresinde yalnız gerçekten mevcut Sentinel tarihleriyle temporal karşılaştırma yapılabilirliğini kaydetmek",
   "alarm": false,
   "saha_gorevi": false,
@@ -199,13 +199,8 @@
       },
       "sentinel1": {
         "durum": "ok",
-        "metadata_kaynagi": "Copernicus Data Space STAC",
-        "kaynak_hatalari": [
-          {
-            "kaynak": "Microsoft Planetary Computer",
-            "hata": "HTTPError"
-          }
-        ],
+        "metadata_kaynagi": "Microsoft Planetary Computer",
+        "kaynak_hatalari": [],
         "mevcut_tarihler": [],
         "eksik_tarihler": [
           "2026-09-13",
