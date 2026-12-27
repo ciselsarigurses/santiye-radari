@@ -13,13 +13,12 @@
   "coverage_son_tarih": "17.12.2026",
   "coverage_son_item": "S2B_T35SMC_20261217T090406_L2A",
   "ayni_sentinel_sahnesi": true,
-  "kara_referans_sahne_sayisi": 5,
+  "kara_referans_sahne_sayisi": 4,
   "kara_referans_tarihleri": [
     "04.12.2026",
     "24.11.2026",
     "14.11.2026",
-    "07.11.2026",
-    "23.10.2026"
+    "07.11.2026"
   ],
   "ikili_sahne_korlugu_250plus_diagnostik": 1,
   "guncel_sahne_mikro_kor_150_249": 0,
@@ -55,7 +54,7 @@
   ],
   "tarihsel_su_kalite_kor_150plus": 0,
   "cozulmemis_yuzey_kalite_kor_150plus": 1,
-  "tarihsel_kara_guncel_su_150plus": 19,
+  "tarihsel_kara_guncel_su_150plus": 17,
   "tarihsel_su_ornekleri": [],
   "cozulmemis_yuzey_ornekleri": [
     {
@@ -133,8 +132,8 @@
       "saha_gorevi": false
     },
     {
-      "enlem": 38.333537,
-      "boylam": 26.654184,
+      "enlem": 38.349003,
+      "boylam": 26.640789,
       "alan_m2": 800,
       "neden": "GUNCEL_SCL_SU",
       "yuzey_kaniti": "TARIHSEL_KARA_GUNCEL_SU",
