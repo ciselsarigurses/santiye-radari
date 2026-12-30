@@ -20735,7 +20735,7 @@
     "kanit_durumu": "MANUEL_LINK_KANIT_DEGIL",
     "oncelik_etkisi": "YOK_DOGRULANANA_KADAR"
   },
-  "temel_kazi_kapisi_arka_plan_sayi": 3,
+  "temel_kazi_kapisi_arka_plan_sayi": 0,
   "temel_kazi_kapisi_aktif": true,
   "kor_alan_saha_devriyesi_rotasyon_tarihi": "2026-12-30",
   "kor_alan_saha_devriyesi_notu": "Alarm/görev değildir. Gülbahçe duty gününde en yeni Sentinel sahnesinde tarihsel kara kanıtlı gerçek 250-6500 m² kalite körlüğü varsa doğu devriye slotu önce bu güncel körlüğe ayrılır. Yeni sahnenin ilk duty gününde küçük/kompakt güvenli körlük öne alınır; aynı sahne sürerse kalan güvenli kümeler iki günlük duty döngüsünde sırayla izlenir. Uygun güncel körlük yoksa mevcut tarihsel kör-alan rotasyonu korunur. Aktif radar görevlerinden >=150 m ve diğer bölge devriyesinden >=250 m ayrım korunur.",
