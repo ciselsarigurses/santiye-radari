@@ -11,13 +11,17 @@
 
 ## Günün ilk 3 kontrolü
 
-> **Temel/kepçe çoklu-kanıt kapısı aktif.** Genel BSI/toprak değişimi tek başına saha rotası üretmez; 250 m²+ aynı-sahne temel/kepçe desteği gerekir. TEKRAR_GIT insan kararı korunur.
+> Bu bölüm yeni alarm üretmez. Taze ERKEN/PARSEL sinyalini gecikmiş backlog'un önünde tutar; gecikenlerde küçük-güçlü ve parsel ölçeğini geniş yüzey hareketlerinden önce kontrol ettirir. İki uydu bölgesi dengesi yalnız daha yüksek öncelikli adayı düşürmeden uygulanır.
 
-Bugün çoklu-kanıt kapısını geçen operasyonel temel/kepçe noktası yok.
+1. **GECİKEN — Mevki doğrulanmadı** · yaklaşık 300 m² · Görev `U2C02CF22E0` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.291478,26.320681)
+2. **GECİKEN — Alaçatı** · yaklaşık 300 m² · Görev `U3EEA512766` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.287860,26.367845)
+3. **GECİKEN — Mevki doğrulanmadı** · yaklaşık 400 m² · Görev `U401A80D705` · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.343848,26.560650)
 
-## Kör alan saha devriyesi
+## Ek kuru zemin kalibrasyon kontrolü
 
-> **Alarm değildir.** Tarihsel Sentinel görüntülerinde kara olduğu doğrulanmış fakat bulut/gölge veya geçersizlik nedeniyle halen gözlemsiz kalan alanlardan günlük en fazla iki nokta seçilir. Aktif radar görevlerinin en az 150 m dışındadır, iki uydu kutusunda aynı kör alanı iki kez göstermemek için 250 m mekânsal ayrım uygulanır ve güvenli alternatif varsa iki nokta farklı mahallelerden seçilir. Aynı görüntü günlerce değişmezse noktalar Çeşme yerel takvim gününe göre günlük rotasyonla değişir.
+> **Alarm veya görev değildir.** Mevcut Sentinel üretim maskesinin dışında kalan kuru-zemin diagnostiklerinden, aktif radar görevlerinden en az 120 m uzakta olan ve uydu bölgesi başına en fazla bir tane seçilen güçlü örneklerdir. Toplam en fazla iki nokta gösterilir; amaç sahada bakıp gerçek hafriyat mı yanlış pozitif mi olduğunu öğrenerek algoritmayı iki bölgede de kalibre etmektir.
 
-1. **KÖR ALAN — Alaçatı** · yaklaşık 300 m² · karışık geçersizlik · 4 açık kara referans sahnesi · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.282524,26.405851) · [Parsel Sorgu'da aç](https://parselsorgu.tkgm.gov.tr/#ara/cografi/38.282524/26.405851)
-   - Saha notu: Bu bir şantiye alarmı değildir. Noktaya giderken çevrede yeni hafriyat, kazı, temel veya şantiye kurulumu görülürse fotoğraf ve konumla normal saha kaydı aç.
+1. **KALİBRASYON — Uzunkuyu** · yaklaşık 300 m² · 04.12.2026 → 17.12.2026 · BSI Δ 0.157 · RGB Δ 0.179 · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.298352,26.576220)
+   - Saha notu: Kazı/temel/şantiye varsa fotoğraf ve kısa not al; tarla sürümü, yol, bahçe temizliği veya başka bir neden ise onu yaz.
+2. **KALİBRASYON — Germiyan** · yaklaşık 800 m² · 04.12.2026 → 17.12.2026 · BSI Δ 0.144 · RGB Δ 0.176 · [Yol tarifi](https://www.google.com/maps/dir/?api=1&destination=38.299076,26.497203)
+   - Saha notu: Kazı/temel/şantiye varsa fotoğraf ve kısa not al; tarla sürümü, yol, bahçe temizliği veya başka bir neden ise onu yaz.
